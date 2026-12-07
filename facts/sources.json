@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "f001",
+      "url": "https://en.wikipedia.org/wiki/Dog",
+      "note": "Dogs have roughly forty times more smell-sensitive receptors than humans, ranging from about 125 million to nearly 300 million in some dog breeds, such as bloodhounds."
+    },
+    {
+      "id": "f002",
+      "url": "https://en.wikipedia.org/wiki/Dog_sense_of_smell",
+      "note": "Whereas in humans, 5% of the brain is dedicated to odors, in dogs this figure is 33%."
+    },
+    {
+      "id": "f003",
+      "url": "https://www.nationalgeographic.com/animals/mammals/facts/domestic-dog",
+      "note": "Because the domestic dog’s sense of smell is between 10,000 and 100,000 better than our own"
+    },
+    {
+      "id": "f004",
+      "url": "https://en.wikipedia.org/wiki/Dog_sense_of_smell",
+      "note": "The wet nose, or rhinarium, is essential for determining the direction of the air current containing the smell.... The dog has mobile nostrils that help it determine the direction of the scent."
+    },
+    {
+      "id": "f005",
+      "url": "https://en.wikipedia.org/wiki/Dog_sense_of_smell",
+      "note": "When dogs sniff, they start by using only their right nostril. If they are comfortable with the smell, they then begin using their left nostril."
+    },
+    {
+      "id": "f006",
+      "url": "https://www.akc.org/expert-advice/health/can-dogs-see-color/",
+      "note": "Dogs are dichromatic, and have only two types.... Humans and a few other primate species are trichromatic, which means they have three kinds of cones.... Dogs can make out yellow and blue, and combinations of those colors... these colors are difficult for dogs to see"
+    },
+    {
+      "id": "f007",
+      "url": "https://www.akc.org/expert-advice/health/can-dogs-see-in-the-dark/",
+      "note": "The tapetum is a special layer of reflective cells behind the retina that acts as a mirror within the eye, reflecting the light that enters it and giving the retina another opportunity to register that light.... Human eyes don’t have the tapetum."
+    },
+    {
+      "id": "f008",
+      "url": "https://en.wikipedia.org/wiki/Dog_anatomy",
+      "note": "Some long-muzzled breeds, in particular, the sighthounds, have a field of vision up to 270° (compared to 180° for humans)."
+    },
+    {
+      "id": "f009",
+      "url": "https://en.wikipedia.org/wiki/Dog_anatomy",
+      "note": "Dogs have ear mobility that allows them to rapidly pinpoint the exact location of a sound. Eighteen or more muscles can tilt, rotate, raise, or lower a dog's ear."
+    },
+    {
+      "id": "f010",
+      "url": "https://en.wikipedia.org/wiki/Dog",
+      "note": "They can pick up the slightest sounds from about 400 m (1,300 ft) compared to 90 m (300 ft) for humans."
+    },
+    {
+      "id": "f011",
+      "url": "https://en.wikipedia.org/wiki/Dog_anatomy",
+      "note": "up to 45–60 kHz (compared to 13–20 kHz for humans), which means that dogs can detect sounds beyond the upper limit of the human auditory spectrum."
+    },
+    {
+      "id": "f012",
+      "url": "https://en.wikipedia.org/wiki/Dog_anatomy",
+      "note": "Dogs also have taste buds that are tuned for water, which is something they share with other carnivores but is not found in humans.... This taste sense is found at the tip of the dog's tongue, which is the part of the tongue that they curl to lap water."
+    },
+    {
+      "id": "f013",
+      "url": "https://www.akc.org/expert-advice/health/why-do-dogs-have-whiskers/",
+      "note": "a better name for them is “feelers” because vibrissae really are sophisticated devices that help the dog feel its way through the world.... at the base of each vibrissa is a high concentration of touch-sensitive neurons so that the slightest pressure on that stiff hair will produce a neural response."
+    },
+    {
+      "id": "f014",
+      "url": "https://www.akc.org/expert-advice/health/why-do-dogs-have-whiskers/",
+      "note": "These special hairs are so sensitive that they also register slight changes in air currents.... The resulting neural response is enough to inform him that something is near well before he touches it."
+    },
+    {
+      "id": "f015",
+      "url": "https://en.wikipedia.org/wiki/Dog",
+      "note": "Dogs' senses include vision, hearing, smell, taste, touch, and magnetoreception.... One study suggests that dogs can feel small variations in Earth's magnetic field."
+    },
+    {
+      "id": "f016",
+      "url": "https://www.akc.org/expert-advice/health/how-many-teeth-do-dogs-have/",
+      "note": "A puppy has 28 deciduous teeth, also known as milk teeth, which begin to appear two weeks after birth... puppies start out with temporary teeth that eventually fall out to make way for their adult teeth."
+    },
+    {
+      "id": "f017",
+      "url": "https://www.akc.org/expert-advice/health/how-many-teeth-do-dogs-have/",
+      "note": "there will be a total of 42 adult permanent teeth... total of 12 incisors... These four teeth... these 16 teeth... four molars on the top of your dog’s mouth and six on the bottom... used for grinding and chewing"
+    },
+    {
+      "id": "f018",
+      "url": "https://www.akc.org/expert-advice/health/how-many-teeth-do-dogs-have/",
+      "note": "sometimes referred to as “fangs.” These four teeth, two on top and two on the bottom, are used to puncture and hold on to something and are what make dogs so good at tug-of-war."
+    },
+    {
+      "id": "f019",
+      "url": "https://www.akc.org/expert-advice/health/do-dogs-dream/",
+      "note": "Scientists think so—in fact, they believe that dogs not only dream as we do, but also that they dream similarly to us, meaning that they replay moments from their day while they’re fast asleep.... Dogs often bark or twitch their legs during REM sleep"
+    },
+    {
+      "id": "f020",
+      "url": "https://en.wikipedia.org/wiki/Dog",
+      "note": "A dog's tail is the terminal appendage of the vertebral column, which is made up of a string of 5 to 23 vertebrae enclosed in muscles and skin... The tail also helps the dog maintain balance"
+    },
+    {
+      "id": "f021",
+      "url": "https://www.akc.org/expert-advice/health/why-do-dogs-sleep-so-much/",
+      "note": "Dogs tend to spend as much as half of their days asleep, 30% awake but relaxing, and just 20% percent being active."
+    },
+    {
+      "id": "f022",
+      "url": "https://www.akc.org/expert-advice/health/do-dogs-sweat/",
+      "note": "Sweating contributes very little to temperature regulation in dogs. Instead, panting does most of the work of cooling a dog down. When dogs pant, moisture evaporates from the tongue, nasal passages, and lining of the lungs."
+    },
+    {
+      "id": "f023",
+      "url": "https://www.akc.org/expert-advice/health/do-dogs-sweat/",
+      "note": "Located in your dog’s paw pads, these glands activate when your pet gets hot, helping release heat. This is why you might notice damp paw prints on the ground during especially warm weather."
+    },
+    {
+      "id": "f024",
+      "url": "https://www.akc.org/expert-advice/health/do-dogs-have-belly-buttons/",
+      "note": "Dogs do have belly buttons, even though they’re much harder to find. Like humans, dogs form theirs before birth as a result of their connection to the umbilical cord.... usually small, flat, and hidden beneath fur"
+    },
+    {
+      "id": "f025",
+      "url": "https://en.wikipedia.org/wiki/Dog_coat",
+      "note": "A dog's coat is composed of two layers: a top coat of stiff guard hairs that help repel water and shield from dirt, and an undercoat of soft down hairs, to serve as insulation.... Dogs with both under coat and top coat are said to have a double coat."
+    },
+    {
+      "id": "f026",
+      "url": "https://en.wikipedia.org/wiki/Dalmatian_dog",
+      "note": "Dalmatian puppies are born with plain white coats and their first spots usually appear within 10 days... They continue to develop until the dog is around 18 months old."
+    },
+    {
+      "id": "f027",
+      "url": "https://en.wikipedia.org/wiki/Labrador_Retriever",
+      "note": "For swimming, the Labrador is aided by fully webbed paws, an otter-like tail, and a waterproof coat."
+    },
+    {
+      "id": "f028",
+      "url": "https://en.wikipedia.org/wiki/Dog_anatomy",
+      "note": "When a dog's footpad is exposed to the cold, heat loss is prevented by an adaptation of the blood system that recirculates heat back into the body."
+    },
+    {
+      "id": "f029",
+      "url": "https://en.wikipedia.org/wiki/Dog_anatomy",
+      "note": "Dogs have disconnected shoulder bones (lacking the collar bone of the human skeleton) that allow a greater stride length for running and leaping."
+    },
+    {
+      "id": "f030",
+      "url": "https://en.wikipedia.org/wiki/Dog",
+      "note": "ranging from one of the largest breeds, the Great Dane, at 50–79 kg (110–174 lb)... one of the smallest, the Chihuahua, at 0.5–3 kg (1.1–6.6 lb)"
+    },
+    {
+      "id": "f031",
+      "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-wag-their-tails/",
+      "note": "Most people associate a wagging tail with a happy dog, but that’s not always the case. … A slow wag could mean that a dog is unsure and feeling insecure about a situation. … A tail wagging energetically from side to side, especially when accompanied with a play bow or a few licks, can be a friendly greeting."
+    },
+    {
+      "id": "f032",
+      "url": "https://en.wikipedia.org/wiki/Dog_communication",
+      "note": "One study has indicated that dogs are able to tell how big another dog is just by listening to its growl. … Twenty of the 24 test dogs looked at the image of the appropriately sized dog first and looked at it longest."
+    },
+    {
+      "id": "f033",
+      "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-a-sense-of-humor/",
+      "note": "Dogs “bow,” by putting their rear ends in the air and their front legs on the ground, as a way of indicating they want to play and that anything that follows is all in fun."
+    },
+    {
+      "id": "f034",
+      "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-a-sense-of-humor/",
+      "note": "dogs emit a very specific pant when they play … which they named the dog-laugh. In studies, when other dogs heard the dog-laugh, they responded by play-bowing, wagging their tails, or play-chasing."
+    },
+    {
+      "id": "f035",
+      "url": "https://en.wikipedia.org/wiki/Dog_communication",
+      "note": "Play sneezing is another calming signal that dogs use to indicate that they are not being aggressive, or that they are just playing. Play sneezes are not actual sneezes, but more of an expulsion of air that resembles a sneeze, and occur frequently during play."
+    },
+    {
+      "id": "f036",
+      "url": "https://www.akc.org/expert-advice/lifestyle/how-the-sounds-dogs-make-reveal-their-emotions/",
+      "note": "When researchers played different types of recorded growls over a speaker in front of a desirable bone, dogs avoided the bone in the presence of warning growls but grabbed it in the presence of play-growls."
+    },
+    {
+      "id": "f037",
+      "url": "https://www.akc.org/expert-advice/lifestyle/how-the-sounds-dogs-make-reveal-their-emotions/",
+      "note": "Although considered signs of distress, whines can also be used to communicate happiness and excitement. The difference is that a whine used to communicate distress rises in pitch toward the end of the sound, whereas a whine communicating excitement either drops in pitch toward the end of the sound or does not change in pitch."
+    },
+    {
+      "id": "f038",
+      "url": "https://www.akc.org/expert-advice/lifestyle/how-the-sounds-dogs-make-reveal-their-emotions/",
+      "note": "Another sound of contentment is the sigh, usually accompanied by the dog lying down with its head on its forepaws. When the sigh is combined with half-closed eyes, it communicates pleasure; with fully open eyes, it communicates disappointment"
+    },
+    {
+      "id": "f039",
+      "url": "https://en.wikipedia.org/wiki/Dog_communication",
+      "note": "Dogs yawn when they are tired (like humans) or under stress."
+    },
+    {
+      "id": "f040",
+      "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-wag-their-tails/",
+      "note": "since dogs’ eyes are very sensitive to movement, a moving tail is a great visual cue to other dogs. … “In some ways, tail wagging serves the same communication functions as a human smile, a polite greeting, or a nod of recognition,”"
+    },
+    {
+      "id": "f041",
+      "url": "https://en.wikipedia.org/wiki/Dog_communication",
+      "note": "Rapid barking, midrange pitch – basic alarm bark. … One or two sharp, short barks of high or midrange pitch – typical greeting sound … Stutter bark, midrange pitch – used to initiate play."
+    },
+    {
+      "id": "f042",
+      "url": "https://en.wikipedia.org/wiki/Dog_intelligence",
+      "note": "The experimenters observed that play signals were only sent when the dog was holding the attention of its partner. If the partner was distracted, the dog instead engaged in attention-getting behavior before sending a play signal."
+    },
+    {
+      "id": "f043",
+      "url": "https://www.akc.org/expert-advice/news/dogs-can-hear-your-emotions/",
+      "note": "When using only their hearing, researchers found that dogs can distinguish the positive sound of laughing from the negative sound of crying, and that negative sounds upset and arouse dogs more than positive ones."
+    },
+    {
+      "id": "f044",
+      "url": "https://www.akc.org/expert-advice/news/how-much-language-do-dogs-really-understand/",
+      "note": "Try telling your dog to “sit” or “sid” and you’ll likely get the same result … This kind of non-detailed phonetic recognition is also the way babies process speech up to the age of about 14 months … They do listen to human speech,” Dr. Magyari says."
+    },
+    {
+      "id": "f045",
+      "url": "https://www.akc.org/expert-advice/news/dogs-respond-to-baby-talk/",
+      "note": "Researchers found that dogs spent more time looking at the person who spoke in baby talk, as well as more time sitting with that individual once the recordings were over. … the combination of baby talk and dog-relevant subject matter was needed to keep their attention."
+    },
+    {
+      "id": "f046",
+      "url": "https://en.wikipedia.org/wiki/Chaser_(dog)",
+      "note": "Chaser could identify and retrieve 1,022 toys by name. … Chaser had the largest tested memory of any non-human animal."
+    },
+    {
+      "id": "f047",
+      "url": "https://en.wikipedia.org/wiki/Rico_(dog)",
+      "note": "after his owners reported that he understood more than 200 simple words. … Rico retrieved an average of 37 out of 40 items correctly."
+    },
+    {
+      "id": "f048",
+      "url": "https://en.wikipedia.org/wiki/Rico_(dog)",
+      "note": "a new object was placed alongside seven familiar objects. Rico was told to retrieve the new object, using a word that he had never heard before. … presumably using a process of elimination."
+    },
+    {
+      "id": "f049",
+      "url": "https://www.akc.org/expert-advice/news/how-much-language-do-dogs-really-understand/",
+      "note": "All six dogs successfully learned between 10 and 12 words in one week. … some dogs could learn the name of a toy after just four repetitions."
+    },
+    {
+      "id": "f050",
+      "url": "https://en.wikipedia.org/wiki/Dog_intelligence",
+      "note": "The experimenter then indicated the location of the reward by tapping the bucket, pointing to the bucket, nodding at the bucket, or simply looking at the bucket. The dogs followed these signals, performing better than chimpanzees, wolves, and human infants at this task"
+    },
+    {
+      "id": "f051",
+      "url": "https://en.wikipedia.org/wiki/Dog_intelligence",
+      "note": "Dachshund puppies were set the problem of pulling a cart by tugging on an attached piece of ribbon in order to get a reward from inside the cart. Puppies that watched an experienced dog perform this task learned the task fifteen times faster than those left to solve the problem on their own."
+    },
+    {
+      "id": "f052",
+      "url": "https://www.akc.org/expert-advice/lifestyle/dog-eye-movement-gives-insight-into-emotions/",
+      "note": "Oxytocin plays a key role in the relationship between people and dogs and is associated with love and trust. In fact, simply looking into your dog’s eyes can release the hormone in both you and your pet."
+    },
+    {
+      "id": "f053",
+      "url": "https://www.akc.org/expert-advice/news/do-dogs-prefer-praise-or-food-unlocking-the-mysteries-of-the-canine-mind/",
+      "note": "All of the 15 dogs that participated in the study were pet dogs living in the Atlanta area … most of the dogs studied had basically the same response to the car as to the horse, meaning they ranked the value of the praise and the food equally. … Two of the dogs rated the food higher, and the final four showed a preference for the praise."
+    },
+    {
+      "id": "f054",
+      "url": "https://www.akc.org/expert-advice/news/do-dogs-really-know-when-were-upset/",
+      "note": "Psychologists exposed 18 pet dogs, of varying ages and breeds … the majority of the dogs exhibited what the researchers call “emotional contagion,” that is, behavior consistent with empathy … The dogs approached whoever was crying regardless of their identity."
+    },
+    {
+      "id": "f055",
+      "url": "https://www.sciencedaily.com/releases/2026/08/260811011132.htm",
+      "note": "They scanned the brains of eight dogs while the animals viewed pictures of unfamiliar people showing either happy or neutral expressions. When the dogs saw happy faces, activity increased in the temporal cortex and caudate nucleus. … It suggests that happy human faces may have emotional significance for dogs."
+    },
+    {
+      "id": "f056",
+      "url": "https://en.wikipedia.org/wiki/Yawn",
+      "note": "The study observed that 21 of 29 dogs yawned when a stranger yawned in front of them but did not yawn when the stranger only opened his mouth."
+    },
+    {
+      "id": "f057",
+      "url": "https://en.wikipedia.org/wiki/Human%E2%80%93canine_bond",
+      "note": "Psychologists believe that the relationship between human and canine is a bidirectional attachment bond, which resembles that of the typical human caretaker/infant relationship … the safe haven effect, which describes when the canine more freely explores novel objects in the caretaker's presence."
+    },
+    {
+      "id": "f058",
+      "url": "https://en.wikipedia.org/wiki/Dog_behavior",
+      "note": "It has also been found in dogs at play, and play sessions lasted longer when there were facial mimicry signals from one dog to another."
+    },
+    {
+      "id": "f059",
+      "url": "https://www.dogstrust.org.uk/dog-advice/understanding-your-dog/body-language",
+      "note": "Dogs are social animals who do their best to avoid conflict. … If they feel anxious or afraid, they’ll often ‘whisper’ their concern at first with subtle signals like licking their lips, tucking their tail or moving away."
+    },
+    {
+      "id": "f060",
+      "url": "https://www.akc.org/expert-advice/lifestyle/do-dogs-have-self-awareness/",
+      "note": "Over the years, only a few animal species have passed the test. And dogs are not one of them. … the dogs were more interested in unfamiliar smells than their own smell and recognized when their own odor had been modified. … Whether this means that they truly have self-awareness is still debatable"
+    },
+    {
+      "id": "f061",
+      "url": "https://en.wikipedia.org/wiki/Dog",
+      "note": "Dogs were the first species to be domesticated over 14,000 years ago, before the development of agriculture, though genetic studies suggest the domestication process may have begun over 25,000 years ago."
+    },
+    {
+      "id": "f062",
+      "url": "https://en.wikipedia.org/wiki/Dog",
+      "note": "Dogs and the modern gray wolf share a common ancestor."
+    },
+    {
+      "id": "f063",
+      "url": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome",
+      "note": "a transport of diphtheria antitoxin by dog sled relay across the US territory of Alaska by 20 mushers and about 150 sled dogs across 674 miles (1,085 km) in 5 1/2 days, saving the small town of Nome"
+    },
+    {
+      "id": "f064",
+      "url": "https://en.wikipedia.org/wiki/Cave_canem",
+      "note": "Roman mosaic at the entrance to the House of the Tragic Poet in Pompeii, Italy, 1st century AD... Warning signs of this sort have been found in ancient Roman buildings such as the House of the Tragic Poet in Pompeii, which contains a mosaic with the caption cave canem"
+    },
+    {
+      "id": "f065",
+      "url": "https://en.wikipedia.org/wiki/Guide_dog",
+      "note": "In 1929, Eustis and Frank co-founded The Seeing Eye school in Nashville, Tennessee (relocated in 1931 to New Jersey)."
+    },
+    {
+      "id": "f066",
+      "url": "https://en.wikipedia.org/wiki/Hearing_dog",
+      "note": "assist people who are deaf or hard of hearing by alerting their handler to important sounds, such as doorbells, smoke alarms, ringing telephones, or alarm clocks."
+    },
+    {
+      "id": "f067",
+      "url": "https://en.wikipedia.org/wiki/Therapy_dog",
+      "note": "A therapy dog is a dog that is trained to provide affection, comfort and support to people, often in settings such as hospitals, retirement homes, nursing homes, schools, libraries, hospices, or disaster areas."
+    },
+    {
+      "id": "f068",
+      "url": "https://en.wikipedia.org/wiki/Police_dog",
+      "note": "A police dog, also known as a K-9 (phonemic abbreviation of \"canine\"), is a dog that is trained to assist police and other law enforcement officers."
+    },
+    {
+      "id": "f069",
+      "url": "https://en.wikipedia.org/wiki/Livestock_guardian_dog",
+      "note": "Livestock guardian dogs stay with the group of animals they protect as a full-time member of the flock or herd.... they blend in with them, watching for intruders within the flock."
+    },
+    {
+      "id": "f070",
+      "url": "https://en.wikipedia.org/wiki/Siberian_Husky",
+      "note": "The Siberian Husky was originally developed by the Chukchi people of the Chukchi Peninsula in eastern Siberia.... They were brought to Nome, Alaska in 1908 to serve as working sled dogs"
+    },
+    {
+      "id": "f071",
+      "url": "https://en.wikipedia.org/wiki/Border_Collie",
+      "note": "The name for the breed came from its probable place of origin along the Anglo-Scottish border.... It is kept predominantly as a sheep-herding dog or as a companion animal."
+    },
+    {
+      "id": "f072",
+      "url": "https://en.wikipedia.org/wiki/Detection_dog",
+      "note": "trained to search for many things, both animate and inanimate, including: Bed bugs... Gourmet fungi, such as truffles... Mold... Termites"
+    },
+    {
+      "id": "f073",
+      "url": "https://en.wikipedia.org/wiki/Lagotto_Romagnolo",
+      "note": "The Lagotto originated in the once-extensive marshlands and lagoons of the Delta del Po... it came to be more often used to hunt for truffles"
+    },
+    {
+      "id": "f074",
+      "url": "https://en.wikipedia.org/wiki/Newfoundland_(dog)",
+      "note": "They were originally bred and used as working dogs for fishermen in Newfoundland. They excel at water rescue and lifesaving, because of their muscular build, thick double coat, webbed paws, and swimming abilities."
+    },
+    {
+      "id": "f075",
+      "url": "https://en.wikipedia.org/wiki/Labrador_Retriever",
+      "note": "It was developed in the United Kingdom from St. John's water dogs imported from the Colony of Newfoundland, and was named after the Labrador region in that colony."
+    },
+    {
+      "id": "f076",
+      "url": "https://en.wikipedia.org/wiki/Dachshund",
+      "note": "The name Dachshund is of German origin, and means 'badger dog', from Dachs ('badger') and Hund ('dog, hound').... It was bred to scent, chase, and flush out badgers and other burrow-dwelling animals."
+    },
+    {
+      "id": "f077",
+      "url": "https://en.wikipedia.org/wiki/Pembroke_Welsh_Corgi",
+      "note": "Welsh for \"dwarf dog\"... is a cattle herding dog breed that originated in Pembrokeshire, Wales."
+    },
+    {
+      "id": "f078",
+      "url": "https://en.wikipedia.org/wiki/Samoyed_dog",
+      "note": "The breed is characterized by an alert and happy expression which has earned the nicknames \"Sammie smile\" and \"smiley dog\"."
+    },
+    {
+      "id": "f079",
+      "url": "https://en.wikipedia.org/wiki/Chihuahua_(dog)",
+      "note": "The Chihuahua or Chihuahueño is a Mexican breed of toy dog and the smallest recognized dog breed in the world."
+    },
+    {
+      "id": "f080",
+      "url": "https://www.akc.org/dog-breeds/chihuahua/",
+      "note": "A national symbol of Mexico, these alert and amusing “purse dogs” stand among the oldest breeds of the Americas, with a lineage going back to the ancient kingdoms of pre-Columbian times."
+    },
+    {
+      "id": "f081",
+      "url": "https://en.wikipedia.org/wiki/Great_Dane",
+      "note": "In 1878, a committee was formed in Berlin which changed the name of the \"Englische Dogge\" (English mastiff derivatives) to the \"Deutsche Dogge\" (German mastiff), this being the Great Dane.... Origin Germany"
+    },
+    {
+      "id": "f082",
+      "url": "https://www.akc.org/dog-breeds/rhodesian-ridgeback/",
+      "note": "The Rhodesian Ridgeback is an all-purpose “Renaissance hound” whose hallmark is the ridge, or stripe of backward-growing hair, on his back."
+    },
+    {
+      "id": "f083",
+      "url": "https://en.wikipedia.org/wiki/Poodle",
+      "note": "The Poodle, called the Pudel in German... and the Caniche in French, is a breed of water dog."
+    },
+    {
+      "id": "f084",
+      "url": "https://en.wikipedia.org/wiki/Pomeranian_dog",
+      "note": "Queen Victoria owned a particularly small Pomeranian, and consequently, the smaller variety became universally popular. During Victoria's lifetime alone, the size of the breed decreased by half."
+    },
+    {
+      "id": "f085",
+      "url": "https://en.wikipedia.org/wiki/Norwegian_Lundehund",
+      "note": "The Lundehund has six toes, which helps it to cling on to the cliffs where it was bred."
+    },
+    {
+      "id": "f086",
+      "url": "https://en.wikipedia.org/wiki/Alaskan_Malamute",
+      "note": "is a large spitz-type breed of dog that was originally bred for its strength and endurance to haul heavy freight as a sled dog... Notes State dog of Alaska"
+    },
+    {
+      "id": "f087",
+      "url": "https://en.wikipedia.org/wiki/Westminster_Kennel_Club_Dog_Show",
+      "note": "The Westminster Kennel Club Dog Show is an all-breed conformation show, held annually in the New York metropolitan area.... Inaugurated 1877"
+    },
+    {
+      "id": "f088",
+      "url": "https://en.wikipedia.org/wiki/Iditarod_Trail_Sled_Dog_Race",
+      "note": "Established 1973... It travels from Anchorage to Nome."
+    },
+    {
+      "id": "f089",
+      "url": "https://en.wikipedia.org/wiki/Golden_Retriever",
+      "note": "The Golden Retriever was developed in Scotland in the nineteenth century by Sir Dudley Marjoribanks (later to become Baron Tweedmouth) from Flat-coated Retrievers judiciously crossed with Tweed Water Spaniels and some other British dog breeds."
+    },
+    {
+      "id": "f090",
+      "url": "https://www.akc.org/dog-breeds/groups/",
+      "note": "The Herding Group comprises breeds developed for moving livestock, including sheep, cattle, and even reindeer."
+    },
+    {
+      "id": "f091",
+      "url": "https://en.wikipedia.org/wiki/Gray_wolf",
+      "note": "\"The phases of the moon do not affect wolf vocalization, and despite popular belief, wolves do not howl at the Moon. Howling serves as long distance communication, to call pack members together, signal alarm, and to keep track of members during storms\""
+    },
+    {
+      "id": "f092",
+      "url": "https://en.wikipedia.org/wiki/Howling",
+      "note": "\"Under certain conditions, wolf howls can be heard over areas of up to 130 km2 (50 sq mi).\""
+    },
+    {
+      "id": "f093",
+      "url": "https://en.wikipedia.org/wiki/Howling",
+      "note": "\"When howling together, wolves harmonize rather than chorus on the same note, thus creating the illusion of there being more wolves than there actually are.\""
+    },
+    {
+      "id": "f094",
+      "url": "https://en.wikipedia.org/wiki/Howling",
+      "note": "\"The group yip howl is emitted when two or more pack members reunite and may be the final act of a complex greeting ceremony.\""
+    },
+    {
+      "id": "f095",
+      "url": "https://www.nationalgeographic.com/animals/mammals/facts/dingo",
+      "note": "\"The dingo is legendary as Australia's wild dog... They roam great distances and communicate with wolf-like howls.\""
+    },
+    {
+      "id": "f096",
+      "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl/",
+      "note": "\"Because of its function, howling is often a group activity. One wolf's howl can set off a chain reaction of howling in other wolves.\""
+    },
+    {
+      "id": "f097",
+      "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl/",
+      "note": "\"scientists aren't completely sure why dogs howl... Like a wolf's howl, howling seems to serve a social purpose, functioning as a dog's way of saying, \"Here I am.\"\""
+    },
+    {
+      "id": "f098",
+      "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl/",
+      "note": "\"High-pitched wailing noises, like sirens or certain notes played on a musical instrument, often cause dogs to howl. Your dog may understand these noises as being similar to howls, so they might simply be adding to the chorus.\""
+    },
+    {
+      "id": "f099",
+      "url": "https://www.akc.org/expert-advice/advice/why-do-dogs-howl/",
+      "note": "\"Your dog might howl in the yard to catch the ear of other neighborhood dogs. Perhaps they're vocally marking their territory, or maybe they're just saying hello, but it's certainly contagious.\""
+    },
+    {
+      "id": "f100",
+      "url": "https://animals.sandiegozoo.org/animals/fennec-fox",
+      "note": "\"The fennecs are most recognizable by their large ears, reaching 4 to 6 inches in length. Those ears not only help them listen for prey underground, but also serve to dissipate excess heat of the desert.\""
+    },
+    {
+      "id": "f101",
+      "url": "https://en.wikipedia.org/wiki/African_wild_dog",
+      "note": "\"Populations in the Okavango Delta have been observed 'rallying' before setting out to hunt. Not every rally results in a departure, but departure becomes more likely when more individual dogs 'sneeze'.\""
+    },
+    {
+      "id": "f102",
+      "url": "https://www.nationalgeographic.com/animals/mammals/facts/african-wild-dog",
+      "note": "\"Its scientific name, Lycaon pictus, means \"painted wolf,\" referring to the animal's irregular, mottled coat, which features patches of red, black, brown, white, and yellow fur. Each animal has its own unique coat pattern\""
+    },
+    {
+      "id": "f103",
+      "url": "https://en.wikipedia.org/wiki/Maned_wolf",
+      "note": "\"It is the largest canine in South America, weighing 20-30 kg (44-66 lb)... Although the maned wolf displays many fox-like characteristics, it is not closely related to foxes.\""
+    },
+    {
+      "id": "f104",
+      "url": "https://en.wikipedia.org/wiki/Arctic_fox",
+      "note": "\"The winter coat is twice the length of the summer coat... The white morph is generally brown with lighter brown-to-cream sides and belly in the summer, and becomes entirely white in the winter... 90% of the global population... is white.\""
+    },
+    {
+      "id": "f105",
+      "url": "https://www.nationalgeographic.com/animals/mammals/facts/gray-wolf",
+      "note": "\"In Canada, beachcombing wolves swim between islands, eating crabs, clams, and other tidbits.\""
+    },
+    {
+      "id": "f106",
+      "url": "https://en.wikipedia.org/wiki/Dog",
+      "note": "\"Dogs bear their litters roughly 58 to 68 days after fertilization, with an average of 63 days, although the length of gestation can vary.\""
+    },
+    {
+      "id": "f107",
+      "url": "https://en.wikipedia.org/wiki/Dog",
+      "note": "\"An average litter consists of about six puppies.\""
+    },
+    {
+      "id": "f108",
+      "url": "https://en.wikipedia.org/wiki/Canine_reproduction",
+      "note": "\"Miniature and small breeds average three to four puppies in each litter... Large and giant breeds average 7 puppies per litter but can have a maximum litter size of about 15.\""
+    },
+    {
+      "id": "f109",
+      "url": "https://en.wikipedia.org/wiki/Puppy",
+      "note": "\"Puppies generally weigh 250-450 grams (8-16 oz) shortly after birth, depending on the breed.\""
+    },
+    {
+      "id": "f110",
+      "url": "https://en.wikipedia.org/wiki/Puppy",
+      "note": "\"They are unable to open their eyes... Puppies open their eyes about nine to eleven days following birth. At first, their retinas are poorly developed and their vision is poor. Puppies are not able to see as well as adult dogs.\""
+    },
+    {
+      "id": "f111",
+      "url": "https://en.wikipedia.org/wiki/Puppy",
+      "note": "\"puppies' ears remain sealed until about thirteen to seventeen days after birth, after which they respond more actively to sounds.\""
+    },
+    {
+      "id": "f112",
+      "url": "https://en.wikipedia.org/wiki/Puppy",
+      "note": "\"Between two and four weeks old, puppies usually begin to growl, bite, wag their tails, and bark.\""
+    },
+    {
+      "id": "f113",
+      "url": "https://en.wikipedia.org/wiki/Puppy",
+      "note": "\"Puppy refers specifically to young dogs, while pup may be used for other animals such as wolves, seals, giraffes, guinea pigs, rats, or sharks.\""
+    },
+    {
+      "id": "f114",
+      "url": "https://en.wikipedia.org/wiki/Canis_Major",
+      "note": "\"Its name is Latin for \"greater dog\" in contrast to Canis Minor, the \"lesser dog\"; both figures are commonly represented as following the constellation of Orion, the hunter, through the sky.\""
+    },
+    {
+      "id": "f115",
+      "url": "https://en.wikipedia.org/wiki/Sirius",
+      "note": "\"Sirius is the brightest star in the night sky, located in the southern constellation of Canis Major... Sirius is almost twice as bright as Canopus, the next brightest star... colloquially known as the \"Dog Star\"\""
+    },
+    {
+      "id": "f116",
+      "url": "https://en.wikipedia.org/wiki/Dog_days",
+      "note": "\"The dog days... were historically the period following the heliacal rising of the star system Sirius (known colloquially as the \"Dog Star\")... In Greece, it became known as the precursor of the unpleasantly hot phase of the summer.\""
+    },
+    {
+      "id": "f117",
+      "url": "https://en.wikipedia.org/wiki/Dog_days",
+      "note": "\"The English name is a calque of the Latin dies caniculares (literal translation: 'the puppy days'), itself a calque of the ancient Greek kynades hemerai.\""
+    },
+    {
+      "id": "f118",
+      "url": "https://en.wikipedia.org/wiki/Dog_(zodiac)",
+      "note": "\"The Dog is eleventh of the 12-year cycle of animals which appear in the Chinese zodiac related to the Chinese calendar.\" Table of dog years lists 16 February 2018 - 4 February 2019 and 3 February 2030 - 22 January 2031."
+    },
+    {
+      "id": "f119",
+      "url": "https://en.wikipedia.org/wiki/Man's_best_friend_(phrase)",
+      "note": "\"A statement describing a dog as being a man's best friend was first recorded as being made by Frederick II, King of Prussia (1740-1786). Frederick referred to Biche, one of his Italian Greyhounds, as his best friend.\""
+    },
+    {
+      "id": "f120",
+      "url": "https://en.wikipedia.org/wiki/Dogs_in_art",
+      "note": "\"One of the prehistoric paintings estimated to be 9,000 years old found at the Bhimbetka rock shelters in India depict a dog held on a leash by a man.\""
+    }
+  ]
+}

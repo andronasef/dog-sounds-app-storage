@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "Los perros tienen 40 veces más sensores de olfato",
+      "body": "La nariz de un perro tiene unas cuarenta veces más receptores sensibles al olor que la de una persona: de unos 125 millones a casi 300 millones en algunas razas, como el sabueso."
+    },
+    {
+      "id": "f002",
+      "title": "El olfato ocupa un tercio del cerebro del perro",
+      "body": "En las personas, alrededor del 5 por ciento del cerebro se usa para los olores. En los perros la cifra ronda el 33 por ciento."
+    },
+    {
+      "id": "f003",
+      "title": "La nariz del perro es mucho mejor que la nuestra",
+      "body": "El olfato de un perro es entre 10.000 y 100.000 veces mejor que el nuestro."
+    },
+    {
+      "id": "f004",
+      "title": "Una nariz húmeda ayuda a saber de dónde viene el olor",
+      "body": "La punta húmeda de la nariz ayuda al perro a saber hacia dónde se mueve el aire, y el olor que lleva. Las fosas nasales móviles también le ayudan a encontrar la dirección de un aroma."
+    },
+    {
+      "id": "f005",
+      "title": "Los perros empiezan a olfatear con la fosa derecha",
+      "body": "Al olfatear, los perros empiezan usando solo la fosa nasal derecha. Si el olor no les incomoda, después empiezan a usar también la izquierda."
+    },
+    {
+      "id": "f006",
+      "title": "Los perros ven menos colores que las personas",
+      "body": "El ojo del perro tiene dos tipos de conos de color y el de una persona, tres. Los perros distinguen el amarillo y el azul, pero les cuesta ver el rojo y el naranja."
+    },
+    {
+      "id": "f007",
+      "title": "Los ojos del perro tienen un espejo para la penumbra",
+      "body": "Una capa reflectante detrás de la retina, el tapetum lucidum, devuelve la luz para que el ojo tenga una segunda oportunidad de aprovecharla. Las personas no tenemos esta capa."
+    },
+    {
+      "id": "f008",
+      "title": "Algunos perros tienen una vista súper amplia",
+      "body": "Algunas razas de hocico largo, como los lebreles, pueden tener un campo de visión de hasta 270 grados. Las personas vemos unos 180 grados."
+    },
+    {
+      "id": "f009",
+      "title": "Los perros mueven cada oreja con más de 18 músculos",
+      "body": "Dieciocho o más músculos pueden inclinar, girar, subir o bajar la oreja del perro, lo que le ayuda a localizar rápidamente de dónde viene un sonido."
+    },
+    {
+      "id": "f010",
+      "title": "Los perros oyen sonidos débiles desde lejos",
+      "body": "Un perro puede captar sonidos muy suaves desde unos 1.300 pies (unos 400 m). Una persona solo puede hacerlo desde unos 300 pies (unos 90 m)."
+    },
+    {
+      "id": "f011",
+      "title": "Los perros oyen sonidos más agudos que nosotros",
+      "body": "El oído humano llega hasta unos 13 a 20 kHz. Los perros oyen hasta unos 45 a 60 kHz, muy por encima del límite de nuestro oído."
+    },
+    {
+      "id": "f012",
+      "title": "Los perros tienen papilas gustativas solo para el agua",
+      "body": "Están en la punta de la lengua, la parte que el perro curva para beber. Las personas no las tenemos."
+    },
+    {
+      "id": "f013",
+      "title": "Los bigotes del perro funcionan como antenas",
+      "body": "En la base de cada bigote hay muchas células nerviosas sensibles al tacto. La más mínima presión sobre el pelo rígido activa una respuesta nerviosa."
+    },
+    {
+      "id": "f014",
+      "title": "Los bigotes notan una pared antes de tocarla",
+      "body": "Los bigotes también registran pequeños cambios en las corrientes de aire, así que el perro sabe que hay algo cerca mucho antes de tocarlo."
+    },
+    {
+      "id": "f015",
+      "title": "Puede que los perros sientan el campo magnético terrestre",
+      "body": "Los sentidos de los perros incluyen vista, oído, olfato, gusto, tacto y magnetorrecepción. Un estudio sugiere que pueden notar pequeños cambios en el campo magnético de la Tierra."
+    },
+    {
+      "id": "f016",
+      "title": "Los cachorros tienen 28 dientes de leche",
+      "body": "También se llaman dientes de leche y empiezan a salir unas dos semanas después de nacer. Más tarde se caen para dejar sitio a los dientes adultos."
+    },
+    {
+      "id": "f017",
+      "title": "Un perro adulto tiene 42 dientes",
+      "body": "Son 12 incisivos, 4 caninos, 16 premolares y 10 molares. Cada tipo de diente tiene su función, como sujetar, cortar o triturar."
+    },
+    {
+      "id": "f018",
+      "title": "Los colmillos hacen a los perros buenos en el tira y afloja",
+      "body": "Los cuatro colmillos de un perro, también llamados caninos, sirven para agarrar cosas. Por eso los perros son tan buenos en el tira y afloja."
+    },
+    {
+      "id": "f019",
+      "title": "Los científicos creen que los perros sueñan como nosotros",
+      "body": "Los científicos creen que los perros repiten momentos de su día mientras duermen profundamente. A menudo ladran o mueven las patas durante el sueño REM, la fase en la que se sueña."
+    },
+    {
+      "id": "f020",
+      "title": "La cola del perro es el final de su columna",
+      "body": "La cola de un perro es una cadena de huesecillos llamados vértebras, envueltos en músculo y piel. También ayuda al perro a mantener el equilibrio."
+    },
+    {
+      "id": "f021",
+      "title": "Los perros pueden dormir la mitad del día",
+      "body": "Los perros suelen pasar hasta la mitad del día dormidos, un 30 por ciento despiertos pero relajados y solo un 20 por ciento activos."
+    },
+    {
+      "id": "f022",
+      "title": "Jadear hace casi todo el trabajo de enfriar al perro",
+      "body": "Cuando un perro jadea, la humedad se evapora de su lengua, nariz y pulmones, lo que ayuda a bajar su temperatura corporal. Sudar enfría muy poco."
+    },
+    {
+      "id": "f023",
+      "title": "Los perros tienen glándulas sudoríparas en las almohadillas",
+      "body": "Las glándulas ayudan a liberar calor cuando el perro tiene calor, por eso puedes ver huellas húmedas en días cálidos. Aun así, jadear sigue haciendo la mayor parte del enfriamiento."
+    },
+    {
+      "id": "f024",
+      "title": "Los perros también tienen ombligo",
+      "body": "El ombligo de un perro es una cicatriz diminuta y plana escondida bajo el pelo. Se forma donde estaba unido el cordón umbilical antes de nacer."
+    },
+    {
+      "id": "f025",
+      "title": "Algunos perros llevan un abrigo de pelo de dos capas",
+      "body": "Una capa exterior de pelos rígidos repele el agua y la suciedad. Una capa interior suave aísla del frío. Los perros con ambas capas tienen doble manto."
+    },
+    {
+      "id": "f026",
+      "title": "Los cachorros dálmata nacen completamente blancos",
+      "body": "Las primeras manchas suelen aparecer en 10 días, y siguen apareciendo hasta que el perro tiene unos 18 meses."
+    },
+    {
+      "id": "f027",
+      "title": "Las patas del labrador están totalmente palmeadas",
+      "body": "Las patas palmeadas, una cola como la de una nutria y un pelaje impermeable ayudan al labrador a nadar."
+    },
+    {
+      "id": "f028",
+      "title": "Las almohadillas del perro guardan el calor",
+      "body": "Cuando las almohadillas se exponen al frío, una adaptación del sistema sanguíneo devuelve el calor al cuerpo, lo que ayuda a evitar perderlo."
+    },
+    {
+      "id": "f029",
+      "title": "Los perros no tienen la clavícula de las personas",
+      "body": "Los huesos del hombro del perro no están unidos por una clavícula como los nuestros, lo que permite una zancada más larga al correr y saltar."
+    },
+    {
+      "id": "f030",
+      "title": "Los perros tienen una enorme variedad de tamaños",
+      "body": "Un chihuahua pesa de 1,1 a 6,6 libras (0,5 a 3 kg). Un gran danés pesa de 110 a 174 libras (50 a 79 kg)."
+    },
+    {
+      "id": "f031",
+      "title": "Mover la cola puede significar muchas emociones",
+      "body": "Mover la cola no siempre es un saludo feliz. Un movimiento lento puede indicar que el perro está inseguro, mientras que uno enérgico con una reverencia de juego puede ser un saludo amistoso."
+    },
+    {
+      "id": "f032",
+      "title": "Los perros calculan el tamaño de otro por su gruñido",
+      "body": "Un estudio descubrió que los perros saben lo grande que es otro perro solo con oír su gruñido. En la prueba, 20 de 24 perros miraron primero la foto del perro del tamaño correcto."
+    },
+    {
+      "id": "f033",
+      "title": "Una reverencia de juego significa: ¡vamos a jugar!",
+      "body": "El perro baja las patas delanteras y levanta el trasero para decir que quiere jugar. También le dice al otro perro que lo que venga después es todo en broma."
+    },
+    {
+      "id": "f034",
+      "title": "Jadear al jugar tiene nombre: la risa del perro",
+      "body": "Los investigadores descubrieron que los perros hacen un jadeo especial, con mucho aire, al jugar y lo llamaron la risa del perro. Los perros que lo oyeron respondieron con una reverencia, moviendo la cola o persiguiendo."
+    },
+    {
+      "id": "f035",
+      "title": "Un estornudo de juego puede indicar que solo juega",
+      "body": "Los estornudos de juego no son estornudos de verdad. Son soplidos de aire que suelen darse durante el juego y muestran que el perro solo está jugando, no está siendo agresivo."
+    },
+    {
+      "id": "f036",
+      "title": "Los perros distinguen un gruñido de juego de uno de aviso",
+      "body": "Los investigadores pusieron gruñidos grabados cerca de un hueso. Los perros se mantuvieron lejos del hueso con los gruñidos de aviso, pero lo cogieron con los de juego."
+    },
+    {
+      "id": "f037",
+      "title": "Un gemido puede ser emoción, no solo preocupación",
+      "body": "Los gemidos suelen mostrar angustia, pero los perros también gimen de emoción. Un gemido de preocupación sube de tono al final, y uno de emoción baja o se mantiene igual."
+    },
+    {
+      "id": "f038",
+      "title": "El suspiro de un perro puede significar que está a gusto",
+      "body": "Cuando un perro se tumba con la cabeza sobre las patas y suspira con los ojos entrecerrados, muestra placer. Un suspiro con los ojos muy abiertos puede mostrar decepción."
+    },
+    {
+      "id": "f039",
+      "title": "Los perros bostezan por cansancio y por estrés",
+      "body": "Como las personas, los perros bostezan cuando tienen sueño. También bostezan cuando sienten estrés, así que un bostezo no siempre es de cansancio."
+    },
+    {
+      "id": "f040",
+      "title": "Mover la cola puede funcionar como una sonrisa",
+      "body": "Los ojos de los perros son muy sensibles al movimiento, así que otros perros ven fácilmente una cola en movimiento. Un meneo puede funcionar como una sonrisa, un saludo educado o un gesto de asentimiento."
+    },
+    {
+      "id": "f041",
+      "title": "Los distintos ladridos pueden significar cosas distintas",
+      "body": "Un ladrido rápido de tono medio puede ser una alarma, uno o dos ladridos cortos y secos un saludo, y un ladrido entrecortado una invitación a jugar."
+    },
+    {
+      "id": "f042",
+      "title": "Los perros captan la atención antes de invitar a jugar",
+      "body": "Un estudio descubrió que los perros solo enviaban señales de juego cuando su compañero estaba atento. Si estaba distraído, el perro primero intentaba captar su atención."
+    },
+    {
+      "id": "f043",
+      "title": "Los perros distinguen la risa del llanto",
+      "body": "Los investigadores descubrieron que los perros distinguen el sonido de la risa del del llanto usando solo el oído. Los sonidos negativos les alteraron más que los alegres."
+    },
+    {
+      "id": "f044",
+      "title": "Quizá los perros oigan igual «sit» y «sid»",
+      "body": "En un estudio, los perros no notaron pequeñas diferencias entre palabras de sonido parecido, un poco como los bebés de hasta unos 14 meses. Aun así, escuchan lo que dicen las personas."
+    },
+    {
+      "id": "f045",
+      "title": "Los perros atienden más al habla de bebé",
+      "body": "En un estudio de la Universidad de York, los perros miraron y se sentaron con la persona que usó una voz aguda y cantarina para hablar de premios y paseos. La voz sola no bastaba."
+    },
+    {
+      "id": "f046",
+      "title": "Una border collie conocía 1.022 juguetes por su nombre",
+      "body": "Chaser, una border collie, podía encontrar 1.022 juguetes cuando se los pedían por su nombre. Se dice que tuvo la mayor memoria probada de cualquier animal no humano."
+    },
+    {
+      "id": "f047",
+      "title": "Un perro llamado Rico conocía más de 200 palabras",
+      "body": "Los científicos probaron a un border collie llamado Rico, cuyos dueños decían que conocía más de 200 palabras. Trajo el objeto correcto unas 37 veces de 40."
+    },
+    {
+      "id": "f048",
+      "title": "Algunos perros deducen palabras nuevas por eliminación",
+      "body": "A Rico le pidieron un juguete con una palabra que nunca había oído. Trajo el único juguete nuevo entre siete conocidos, al parecer por un proceso de eliminación."
+    },
+    {
+      "id": "f049",
+      "title": "Algunos perros aprenden un nombre de juguete en 4 intentos",
+      "body": "En un estudio universitario, seis perros aprendieron cada uno entre 10 y 12 nombres nuevos de juguetes en una semana. Algunos aprendieron un nombre con solo cuatro repeticiones."
+    },
+    {
+      "id": "f050",
+      "title": "Los perros siguen muy bien un gesto de señalar",
+      "body": "En una tarea, una persona indicaba en cuál de dos cubos se escondía un premio señalando, tocando o mirándolo. Los perros lo hicieron mejor que los chimpancés, los lobos y los bebés humanos."
+    },
+    {
+      "id": "f051",
+      "title": "Los cachorros aprenden más rápido viendo a otro perro",
+      "body": "Unos cachorros de teckel debían tirar de una cinta para conseguir un premio de un carrito. Los que antes vieron a un perro con experiencia lo aprendieron 15 veces más rápido que los que lo averiguaron solos."
+    },
+    {
+      "id": "f052",
+      "title": "Mirar a un perro a los ojos puede liberar oxitocina",
+      "body": "La oxitocina es una hormona ligada al amor y la confianza. Los investigadores dicen que basta con mirar a un perro a los ojos para liberarla, tanto en la persona como en el perro."
+    },
+    {
+      "id": "f053",
+      "title": "A muchos perros les gustan los elogios tanto como la comida",
+      "body": "En un estudio con escáner cerebral de 15 perros de compañía, la mayoría mostró la misma respuesta cerebral al esperar un elogio que al esperar comida. Cuatro perros incluso prefirieron el elogio."
+    },
+    {
+      "id": "f054",
+      "title": "Los perros se acercaron a quien lloraba, fuera o no su dueño",
+      "body": "En un estudio con 18 perros, la mayoría se acercó a una persona que fingía llorar, fuera su dueño o un desconocido. Los investigadores dijeron que parecía un comportamiento de cuidado."
+    },
+    {
+      "id": "f055",
+      "title": "El cerebro del perro se activa con las sonrisas humanas",
+      "body": "En escáneres cerebrales de ocho perros, las caras humanas felices aumentaron la actividad en zonas ligadas al pensamiento y la recompensa. Los científicos dicen que las caras felices pueden importar mucho a los perros."
+    },
+    {
+      "id": "f056",
+      "title": "Los perros pueden contagiarse el bostezo de una persona",
+      "body": "En un estudio de la Universidad de Londres, 21 de 29 perros bostezaron cuando un desconocido bostezó delante de ellos. No bostezaron cuando el desconocido solo abrió la boca."
+    },
+    {
+      "id": "f057",
+      "title": "Los perros exploran más cuando su persona está cerca",
+      "body": "Los perros exploran objetos nuevos con más libertad cuando su cuidador está cerca. Los psicólogos creen que el vínculo entre perro y persona se parece al que hay entre un cuidador y un bebé."
+    },
+    {
+      "id": "f058",
+      "title": "Los perros se copian las caras al jugar",
+      "body": "Se ha visto a perros copiar las expresiones faciales de otros durante el juego. Las sesiones de juego duraron más cuando había este tipo de imitación de caras entre los perros."
+    },
+    {
+      "id": "f059",
+      "title": "Los perros muestran preocupación primero con señales sutiles",
+      "body": "Un perro preocupado suele «susurrar» primero lo que siente con pequeñas señales, como lamerse los labios, meter el rabo o alejarse. Dogs Trust dice que los perros intentan evitar el conflicto."
+    },
+    {
+      "id": "f060",
+      "title": "Quizá los perros reconozcan su propio olor",
+      "body": "Los perros no se reconocen en los espejos. Pero en una prueba de olfato notaron cuando su propio olor había sido cambiado. Los científicos aún debaten qué significa."
+    },
+    {
+      "id": "f061",
+      "title": "El perro fue el primer animal domesticado",
+      "body": "Los perros fueron la primera especie que las personas domesticaron, hace más de 14.000 años. Fue antes de que empezara la agricultura."
+    },
+    {
+      "id": "f062",
+      "title": "Perros y lobos comparten un antepasado",
+      "body": "Los perros no descienden de los lobos grises actuales. Los perros y el lobo gris moderno comparten un antepasado común."
+    },
+    {
+      "id": "f063",
+      "title": "Perros de trineo llevaron medicinas a Nome",
+      "body": "En 1925, 20 mushers y unos 150 perros de trineo se relevaron para llevar medicinas 674 millas (1.085 km) por Alaska en 5 días y medio. Así se salvó la ciudad de Nome."
+    },
+    {
+      "id": "f064",
+      "title": "Los romanos ya ponían carteles de «cuidado con el perro»",
+      "body": "Un mosaico de la Casa del Poeta Trágico, en Pompeya (Italia), del siglo I d. C., lleva la leyenda cave canem, un aviso de que hay que tener cuidado con el perro."
+    },
+    {
+      "id": "f065",
+      "title": "La escuela Seeing Eye abrió en 1929",
+      "body": "The Seeing Eye, una escuela de perros guía, se cofundó en 1929 en Nashville, Tennessee. En 1931 se trasladó a Nueva Jersey."
+    },
+    {
+      "id": "f066",
+      "title": "Los perros de asistencia auditiva avisan de sonidos",
+      "body": "Los perros de asistencia auditiva ayudan a personas sordas o con problemas de audición. Avisan a su persona de sonidos como timbres, alarmas de humo, teléfonos y despertadores."
+    },
+    {
+      "id": "f067",
+      "title": "Los perros de terapia llevan consuelo a las personas",
+      "body": "Los perros de terapia están entrenados para dar cariño, consuelo y apoyo. Puedes encontrarlos en lugares como hospitales, colegios y bibliotecas."
+    },
+    {
+      "id": "f068",
+      "title": "A los perros policía se les llama K-9",
+      "body": "K-9 es una abreviatura de la palabra canine (canino), escrita de forma que suene igual. Los perros policía están entrenados para ayudar a los agentes de policía."
+    },
+    {
+      "id": "f069",
+      "title": "Algunos perros viven con el rebaño que protegen",
+      "body": "Los perros guardianes de ganado se quedan con los animales que protegen como un miembro más del rebaño. Se mezclan con ellos y vigilan a los intrusos."
+    },
+    {
+      "id": "f070",
+      "title": "Los chukchis criaron los primeros huskies",
+      "body": "El pueblo chukchi, del este de Siberia, desarrolló el husky siberiano. Los huskies llegaron a Nome, Alaska, en 1908 para trabajar como perros de trineo."
+    },
+    {
+      "id": "f071",
+      "title": "El border collie se llama así por una frontera",
+      "body": "El nombre de la raza viene de su probable lugar de origen, a lo largo de la frontera entre Inglaterra y Escocia. Se cría sobre todo como perro pastor de ovejas o de compañía."
+    },
+    {
+      "id": "f072",
+      "title": "Los perros rastreadores hallan trufas y chinches",
+      "body": "Los perros detectores se pueden entrenar para olfatear muchas cosas, como trufas, termitas, moho y chinches."
+    },
+    {
+      "id": "f073",
+      "title": "El lagotto romagnolo busca trufas",
+      "body": "Esta raza nació en las marismas de la zona del delta del Po. Cuando se drenaron los humedales, se empezó a usar más para buscar trufas."
+    },
+    {
+      "id": "f074",
+      "title": "Los terranova tienen patas palmeadas",
+      "body": "Los terranova tienen patas palmeadas y un denso doble manto. Se criaron como perros de trabajo para pescadores y destacan en el rescate acuático."
+    },
+    {
+      "id": "f075",
+      "title": "Los labradores vienen de los perros de Terranova",
+      "body": "Los labradores retriever se desarrollaron en el Reino Unido a partir de los perros de agua de San Juan de Terranova. La raza lleva el nombre de la región de Labrador."
+    },
+    {
+      "id": "f076",
+      "title": "Dachshund significa perro tejón",
+      "body": "El nombre alemán une Dachs, tejón, y Hund, perro. Los teckel se criaron para perseguir tejones y otros animales que viven en madrigueras."
+    },
+    {
+      "id": "f077",
+      "title": "Corgi significa perro enano en galés",
+      "body": "Corgi significa perro enano en galés. El corgi galés de Pembroke es una raza de pastoreo de ganado de Pembrokeshire, en Gales."
+    },
+    {
+      "id": "f078",
+      "title": "Los samoyedos tienen fama de perro sonriente",
+      "body": "La expresión alerta y feliz del samoyedo le ha dado los apodos de «Sammie smile» y «perro sonriente»."
+    },
+    {
+      "id": "f079",
+      "title": "El chihuahua es la raza más pequeña",
+      "body": "El chihuahua, una raza mexicana, es la raza de perro reconocida más pequeña del mundo."
+    },
+    {
+      "id": "f080",
+      "title": "El chihuahua es un símbolo nacional de México",
+      "body": "El chihuahua es un símbolo nacional de México. Su linaje se remonta a los antiguos reinos de la época precolombina."
+    },
+    {
+      "id": "f081",
+      "title": "El gran danés es una raza alemana",
+      "body": "A pesar de su nombre, el gran danés viene de Alemania. En 1878, un comité de Berlín lo llamó Deutsche Dogge, o dogo alemán."
+    },
+    {
+      "id": "f082",
+      "title": "Los ridgeback tienen una cresta de pelo hacia atrás",
+      "body": "El rasgo distintivo del Rhodesian Ridgeback es una cresta, o franja, de pelo en el lomo que crece hacia atrás."
+    },
+    {
+      "id": "f083",
+      "title": "Los caniches son una raza de perro de agua",
+      "body": "Los caniches son perros de agua. La raza se llama Pudel en alemán y Caniche en francés."
+    },
+    {
+      "id": "f084",
+      "title": "Los pomerania se hicieron más pequeños con Victoria",
+      "body": "La reina Victoria tenía un pomerania muy pequeño, y los más pequeños se pusieron de moda. Durante su vida, el tamaño de la raza se redujo a la mitad."
+    },
+    {
+      "id": "f085",
+      "title": "El lundehund tiene seis dedos",
+      "body": "El lundehund noruego tiene seis dedos, que le ayudan a agarrarse a los acantilados donde se crió la raza."
+    },
+    {
+      "id": "f086",
+      "title": "El malamute de Alaska es el perro estatal de Alaska",
+      "body": "El malamute de Alaska es el perro estatal de Alaska. Se crió primero por su fuerza y resistencia para arrastrar cargas pesadas como perro de trineo."
+    },
+    {
+      "id": "f087",
+      "title": "El concurso canino de Westminster empezó en 1877",
+      "body": "El Westminster Kennel Club Dog Show se celebra cada año en la zona de Nueva York. El primero fue en 1877."
+    },
+    {
+      "id": "f088",
+      "title": "La carrera de trineos Iditarod empezó en 1973",
+      "body": "El Iditarod es una carrera de perros de trineo en Alaska que va de Anchorage a Nome. Se creó en 1973."
+    },
+    {
+      "id": "f089",
+      "title": "Los golden retriever nacieron en Escocia",
+      "body": "Sir Dudley Marjoribanks, más tarde barón Tweedmouth, desarrolló el golden retriever en Escocia en el siglo XIX."
+    },
+    {
+      "id": "f090",
+      "title": "Algunos perros se criaron para pastorear renos",
+      "body": "Las razas de pastoreo se desarrollaron para mover ganado, como ovejas, vacas e incluso renos."
+    },
+    {
+      "id": "f091",
+      "title": "Los lobos no aúllan realmente a la luna",
+      "body": "Las fases de la luna no afectan al aullido de los lobos. Los lobos aúllan para comunicarse a larga distancia, llamar a la manada y dar la alarma."
+    },
+    {
+      "id": "f092",
+      "title": "El aullido de un lobo recorre una zona enorme",
+      "body": "En las condiciones adecuadas, el aullido de un lobo puede oírse en una zona de hasta 50 millas cuadradas (unos 130 km²)."
+    },
+    {
+      "id": "f093",
+      "title": "Los lobos aúllan en armonía, no en una sola nota",
+      "body": "Cuando los lobos aúllan juntos, hacen armonías en lugar de cantar todos la misma nota. Así unos pocos lobos pueden sonar como muchos más."
+    },
+    {
+      "id": "f094",
+      "title": "Los coyotes cantan un saludo cuando se reencuentran",
+      "body": "Cuando los miembros de la manada vuelven a verse, los coyotes pueden soltar un aullido grupal con ladridos agudos. Puede ser el último paso de una ceremonia de saludo compleja."
+    },
+    {
+      "id": "f095",
+      "title": "Los dingos pueden aullar casi como lobos",
+      "body": "Los dingos, los perros salvajes de Australia, recorren grandes distancias y se comunican con aullidos parecidos a los de los lobos."
+    },
+    {
+      "id": "f096",
+      "title": "El aullido de un lobo puede desatar un coro entero",
+      "body": "Aullar suele ser una actividad de grupo para los lobos. El aullido de un lobo puede desatar una reacción en cadena de aullidos en otros lobos."
+    },
+    {
+      "id": "f097",
+      "title": "Un perro puede aullar para decir «Aquí estoy»",
+      "body": "Los científicos no están del todo seguros de por qué aúllan los perros, pero parece una señal social. Es la manera que tiene un perro de decir «Aquí estoy»."
+    },
+    {
+      "id": "f098",
+      "title": "Algunos perros aúllan con las sirenas",
+      "body": "Los sonidos agudos y lastimeros, como las sirenas o ciertas notas musicales, a menudo hacen aullar a los perros. Puede que oigan un aullido en el sonido y se sumen al coro."
+    },
+    {
+      "id": "f099",
+      "title": "Los aullidos pueden contagiarse de perro a perro",
+      "body": "Un perro puede aullar en el jardín para llamar la atención de los perros del vecindario, quizá solo para saludar. Y desde luego es contagioso."
+    },
+    {
+      "id": "f100",
+      "title": "Los zorros fénec se refrescan con las orejas",
+      "body": "Las orejas de un zorro fénec miden de 4 a 6 pulgadas (unos 10 a 15 cm). Le ayudan a oír presas bajo tierra y dejan escapar el exceso de calor del desierto."
+    },
+    {
+      "id": "f101",
+      "title": "Los perros salvajes africanos votan estornudando",
+      "body": "En el delta del Okavango, en África, las manadas se reúnen antes de salir. Cuantos más perros estornudan, más probable es que salga toda la manada."
+    },
+    {
+      "id": "f102",
+      "title": "Cada perro salvaje africano tiene un pelaje único",
+      "body": "Su pelaje moteado mezcla manchas rojas, negras, marrones, blancas y amarillas. El nombre científico, Lycaon pictus, significa «lobo pintado»."
+    },
+    {
+      "id": "f103",
+      "title": "El lobo de crin no es primo cercano de los zorros",
+      "body": "Parece un zorro, pero no está muy emparentado con ellos. Es el cánido más grande de Sudamérica y pesa de 44 a 66 libras (20 a 30 kg)."
+    },
+    {
+      "id": "f104",
+      "title": "La mayoría de los zorros árticos se vuelven blancos",
+      "body": "Alrededor del 90 % de los zorros árticos son del tipo blanco, cuyo pelaje marrón de verano se vuelve completamente blanco. Su pelaje de invierno también es el doble de largo que el de verano."
+    },
+    {
+      "id": "f105",
+      "title": "Algunos lobos de Canadá nadan entre islas",
+      "body": "Los lobos de la costa de Canadá nadan de isla en isla. Comen cangrejos, almejas y otros bocados en la playa."
+    },
+    {
+      "id": "f106",
+      "title": "La gestación de una perra dura una media de 63 días",
+      "body": "Las perras suelen tener a sus cachorros unos 63 días después de la fecundación, unas nueve semanas. Puede variar entre unos 58 y 68 días."
+    },
+    {
+      "id": "f107",
+      "title": "Una camada media tiene unos seis cachorros",
+      "body": "Una camada es el grupo de cachorros que nacen juntos. De media, la camada de una perra tiene unos seis cachorros."
+    },
+    {
+      "id": "f108",
+      "title": "Los perros más grandes suelen tener camadas mayores",
+      "body": "Las razas miniatura y pequeñas tienen de media de tres a cuatro cachorros por camada. Las razas grandes y gigantes, unos siete."
+    },
+    {
+      "id": "f109",
+      "title": "Un cachorro recién nacido pesa de 8 a 16 onzas",
+      "body": "Poco después de nacer, un cachorro suele pesar de 8 a 16 onzas (250 a 450 gramos), según su raza."
+    },
+    {
+      "id": "f110",
+      "title": "Los cachorros abren los ojos entre los 9 y 11 días",
+      "body": "Los cachorros recién nacidos no pueden abrir los ojos. Los abren unos nueve a once días después de nacer, y al principio no ven tan bien como los perros adultos."
+    },
+    {
+      "id": "f111",
+      "title": "Los oídos de los cachorros se abren a los 13-17 días",
+      "body": "Los oídos de un cachorro permanecen cerrados hasta unos 13 a 17 días después de nacer. Después, los cachorros responden con más ganas a los sonidos."
+    },
+    {
+      "id": "f112",
+      "title": "Los cachorros empiezan a ladrar a las 2 a 4 semanas",
+      "body": "Entre las dos y las cuatro semanas de edad, los cachorros suelen empezar a gruñir, mover la cola y ladrar."
+    },
+    {
+      "id": "f113",
+      "title": "Las crías de lobo, foca y tiburón también son pups",
+      "body": "Puppy significa cachorro de perro. La palabra pup también puede usarse para las crías de lobos, focas, jirafas, cobayas, ratas y tiburones."
+    },
+    {
+      "id": "f114",
+      "title": "Canis Major significa perro mayor en latín",
+      "body": "Canis Major es una constelación cuyo nombre en latín significa perro mayor. Canis Minor significa perro menor, y ambas siguen a Orión por el cielo."
+    },
+    {
+      "id": "f115",
+      "title": "La Estrella del Perro es la más brillante de la noche",
+      "body": "La Estrella del Perro es Sirio, en la constelación Canis Major. Es casi el doble de brillante que Canopus, la siguiente estrella más brillante."
+    },
+    {
+      "id": "f116",
+      "title": "Los «dog days» del verano toman su nombre de una estrella",
+      "body": "Los antiguos griegos relacionaron el regreso de Sirio, la Estrella del Perro, con la época más calurosa del verano. En inglés aún llamamos a esos días calurosos «dog days», los días del perro."
+    },
+    {
+      "id": "f117",
+      "title": "Dog days significaba «días de cachorro» en latín",
+      "body": "La expresión inglesa dog days viene del latín dies caniculares, que significa literalmente «los días de los cachorros»."
+    },
+    {
+      "id": "f118",
+      "title": "El perro es el undécimo del zodiaco chino",
+      "body": "El zodiaco chino es un ciclo de 12 años de animales, y el Perro ocupa el undécimo lugar. Entre los años del Perro están 2018 y 2030."
+    },
+    {
+      "id": "f119",
+      "title": "Un rey de Prusia llamó a su perro su mejor amigo",
+      "body": "Federico II de Prusia llamó a su galgo italiano, Biche, su mejor amigo. Es el primer comentario registrado sobre un perro como mejor amigo."
+    },
+    {
+      "id": "f120",
+      "title": "Una pintura rupestre antigua muestra un perro con correa",
+      "body": "En los abrigos rocosos de Bhimbetka, en la India, una pintura de unos 9.000 años de antigüedad muestra a un hombre sujetando a un perro con correa."
+    }
+  ]
+}

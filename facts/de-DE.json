@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "Hunde haben 40-mal mehr Riechzellen",
+      "body": "In der Nase eines Hundes sitzen etwa vierzigmal mehr geruchsempfindliche Rezeptoren als in der eines Menschen: etwa 125 Millionen bis fast 300 Millionen bei manchen Rassen, etwa dem Bluthund."
+    },
+    {
+      "id": "f002",
+      "title": "Das Riechen nimmt ein Drittel des Hundehirns ein",
+      "body": "Beim Menschen dient etwa 5 Prozent des Gehirns den Gerüchen. Bei Hunden sind es etwa 33 Prozent."
+    },
+    {
+      "id": "f003",
+      "title": "Die Hundenase ist viel besser als unsere",
+      "body": "Der Geruchssinn eines Hundes ist 10.000- bis 100.000-mal besser als unserer."
+    },
+    {
+      "id": "f004",
+      "title": "Eine feuchte Nase zeigt die Geruchsrichtung",
+      "body": "Die feuchte Nasenspitze hilft dem Hund zu erkennen, in welche Richtung sich die Luft und der Geruch darin bewegen. Auch bewegliche Nasenlöcher helfen, die Richtung eines Dufts zu finden."
+    },
+    {
+      "id": "f005",
+      "title": "Hunde beginnen das Schnüffeln rechts",
+      "body": "Beim Schnüffeln benutzen Hunde zuerst nur das rechte Nasenloch. Wenn ihnen der Geruch vertraut ist, nehmen sie danach das linke dazu."
+    },
+    {
+      "id": "f006",
+      "title": "Hunde sehen weniger Farben als Menschen",
+      "body": "Das Hundeauge hat zwei Arten von Farbzapfen, das menschliche drei. Hunde erkennen Gelb und Blau, aber Rot und Orange sind für sie schwer zu sehen."
+    },
+    {
+      "id": "f007",
+      "title": "Hundeaugen haben einen Spiegel für Dämmerlicht",
+      "body": "Eine reflektierende Schicht hinter der Netzhaut, das Tapetum lucidum, wirft Licht zurück, sodass das Auge es ein zweites Mal nutzen kann. Menschen haben diese Schicht nicht."
+    },
+    {
+      "id": "f008",
+      "title": "Manche Hunde haben einen riesigen Blickwinkel",
+      "body": "Manche langschnäuzigen Rassen wie Windhunde können ein Sichtfeld von bis zu 270 Grad haben. Menschen sehen etwa 180 Grad."
+    },
+    {
+      "id": "f009",
+      "title": "Hunde bewegen jedes Ohr mit 18+ Muskeln",
+      "body": "Achtzehn oder mehr Muskeln können das Ohr eines Hundes neigen, drehen, heben oder senken. So erkennt er schnell, woher ein Geräusch kommt."
+    },
+    {
+      "id": "f010",
+      "title": "Hunde hören leise Töne aus weiter Ferne",
+      "body": "Ein Hund kann sehr leise Geräusche aus rund 1.300 ft (etwa 400 m) Entfernung wahrnehmen. Ein Mensch schafft das nur aus etwa 300 ft (etwa 90 m)."
+    },
+    {
+      "id": "f011",
+      "title": "Hunde hören höhere Töne als wir",
+      "body": "Das menschliche Gehör reicht bis etwa 13 bis 20 kHz. Hunde hören bis etwa 45 bis 60 kHz, weit über der Grenze unseres Hörbereichs."
+    },
+    {
+      "id": "f012",
+      "title": "Hunde haben Geschmacksknospen nur für Wasser",
+      "body": "Sie sitzen an der Zungenspitze, dem Teil, den ein Hund zum Trinken einrollt. Menschen haben sie nicht."
+    },
+    {
+      "id": "f013",
+      "title": "Tasthaare des Hundes funktionieren wie Fühler",
+      "body": "An der Basis jedes Tasthaars sitzen viele berührungsempfindliche Nervenzellen. Schon der leichteste Druck auf das steife Haar löst eine Nervenreaktion aus."
+    },
+    {
+      "id": "f014",
+      "title": "Tasthaare spüren eine Wand vor der Berührung",
+      "body": "Tasthaare registrieren auch kleine Veränderungen der Luftströmung, sodass ein Hund merkt, dass etwas nah ist, lange bevor er es berührt."
+    },
+    {
+      "id": "f015",
+      "title": "Hunde spüren vielleicht das Erdmagnetfeld",
+      "body": "Zu den Sinnen der Hunde gehören Sehen, Hören, Riechen, Schmecken, Tasten und Magnetorezeption. Eine Studie legt nahe, dass sie kleine Änderungen im Erdmagnetfeld spüren können."
+    },
+    {
+      "id": "f016",
+      "title": "Welpen haben 28 Milchzähne",
+      "body": "Sie werden auch Babyzähne genannt und erscheinen etwa zwei Wochen nach der Geburt. Später fallen sie aus und machen Platz für die bleibenden Zähne."
+    },
+    {
+      "id": "f017",
+      "title": "Ein erwachsener Hund hat 42 Zähne",
+      "body": "Das sind 12 Schneidezähne, 4 Eckzähne, 16 Vorbackenzähne und 10 Backenzähne. Jede Zahnart hat ihre eigene Aufgabe, etwa Festhalten, Scheren oder Mahlen."
+    },
+    {
+      "id": "f018",
+      "title": "Eckzähne machen Hunde zu Tauziehprofis",
+      "body": "Die vier Eckzähne eines Hundes, manchmal Fangzähne genannt, dienen zum Festhalten. Deshalb sind Hunde so gut beim Tauziehen."
+    },
+    {
+      "id": "f019",
+      "title": "Forschende glauben: Hunde träumen wie wir",
+      "body": "Forschende vermuten, dass Hunde im Tiefschlaf Momente ihres Tages noch einmal erleben. Im REM-Schlaf, der Phase der Träume, bellen sie oft oder zucken mit den Beinen."
+    },
+    {
+      "id": "f020",
+      "title": "Der Hundeschwanz ist das Ende der Wirbelsäule",
+      "body": "Der Schwanz eines Hundes ist eine Kette kleiner Knochen, der Wirbel, umhüllt von Muskeln und Haut. Er hilft dem Hund auch, das Gleichgewicht zu halten."
+    },
+    {
+      "id": "f021",
+      "title": "Hunde können den halben Tag schlafen",
+      "body": "Hunde verschlafen oft bis zur Hälfte des Tages, sind etwa 30 Prozent wach, aber entspannt, und nur etwa 20 Prozent aktiv."
+    },
+    {
+      "id": "f022",
+      "title": "Hecheln übernimmt das meiste Kühlen",
+      "body": "Wenn ein Hund hechelt, verdunstet Feuchtigkeit von Zunge, Nase und Lunge und senkt so die Körpertemperatur. Schwitzen trägt nur sehr wenig zur Kühlung bei."
+    },
+    {
+      "id": "f023",
+      "title": "Hunde haben Schweißdrüsen in den Pfotenballen",
+      "body": "Die Drüsen geben Wärme ab, wenn dem Hund heiß wird. Deshalb sieht man an warmen Tagen manchmal feuchte Pfotenabdrücke. Hecheln übernimmt trotzdem das meiste Kühlen."
+    },
+    {
+      "id": "f024",
+      "title": "Auch Hunde haben einen Bauchnabel",
+      "body": "Der Bauchnabel eines Hundes ist eine winzige, flache Narbe unter dem Fell. Sie bildet sich dort, wo vor der Geburt die Nabelschnur angesetzt war."
+    },
+    {
+      "id": "f025",
+      "title": "Manche Hunde tragen ein zweilagiges Fell",
+      "body": "Das Deckhaar aus steifen Haaren hält Wasser und Schmutz ab. Die weiche Unterwolle isoliert. Hunde mit beiden Schichten haben ein Doppelfell."
+    },
+    {
+      "id": "f026",
+      "title": "Dalmatiner-Welpen werden ganz weiß geboren",
+      "body": "Die ersten Flecken erscheinen meist innerhalb von 10 Tagen und entwickeln sich weiter, bis der Hund etwa 18 Monate alt ist."
+    },
+    {
+      "id": "f027",
+      "title": "Labradorpfoten haben volle Schwimmhäute",
+      "body": "Schwimmhäute, ein otterartiger Schwanz und ein wasserdichtes Fell helfen einem Labrador beim Schwimmen."
+    },
+    {
+      "id": "f028",
+      "title": "Hundepfoten sparen Wärme",
+      "body": "Wenn die Ballen Kälte ausgesetzt sind, schickt eine Besonderheit des Blutkreislaufs Wärme zurück in den Körper und hilft so, Wärmeverlust zu vermeiden."
+    },
+    {
+      "id": "f029",
+      "title": "Hunden fehlt das Schlüsselbein des Menschen",
+      "body": "Die Schulterknochen eines Hundes sind nicht wie bei uns durch ein Schlüsselbein verbunden. Das erlaubt einen längeren Schritt beim Rennen und Springen."
+    },
+    {
+      "id": "f030",
+      "title": "Hunde gibt es in riesigen Größenunterschieden",
+      "body": "Ein Chihuahua wiegt 1,1 bis 6,6 lb (0,5 bis 3 kg). Eine Deutsche Dogge wiegt 110 bis 174 lb (50 bis 79 kg)."
+    },
+    {
+      "id": "f031",
+      "title": "Schwanzwedeln kann viele Gefühle bedeuten",
+      "body": "Wedeln ist nicht immer ein fröhliches Hallo. Langsames Wedeln kann bedeuten, dass sich ein Hund unsicher fühlt, energisches Wedeln mit Spielverbeugung kann eine freundliche Begrüßung sein."
+    },
+    {
+      "id": "f032",
+      "title": "Hunde erkennen Größe am Knurren",
+      "body": "Eine Studie fand heraus, dass Hunde allein am Knurren hören können, wie groß ein anderer Hund ist. Im Test schauten 20 von 24 Hunden zuerst auf das Bild eines Hundes in passender Größe."
+    },
+    {
+      "id": "f033",
+      "title": "Eine Spielverbeugung heißt: Lass uns spielen",
+      "body": "Ein Hund verbeugt sich mit hochgestrecktem Hinterteil und gesenkten Vorderbeinen, um zu sagen, dass er spielen will. Er zeigt dem anderen auch, dass alles Folgende nur Spaß ist."
+    },
+    {
+      "id": "f034",
+      "title": "Spielhecheln hat einen Namen: Hundelachen",
+      "body": "Forschende fanden heraus, dass Hunde beim Spielen besonders hauchig hecheln, und nannten das Hundelachen. Andere Hunde, die es hörten, reagierten mit Spielverbeugung, Wedeln oder Hinterherrennen."
+    },
+    {
+      "id": "f035",
+      "title": "Spielniesen kann bedeuten: nur Spaß",
+      "body": "Spielniesen ist kein echtes Niesen. Es sind Luftstöße, die oft beim Spielen vorkommen und zeigen, dass ein Hund nur spielt und nicht aggressiv ist."
+    },
+    {
+      "id": "f036",
+      "title": "Hunde unterscheiden Spielknurren von Warnknurren",
+      "body": "Forschende spielten aufgenommenes Knurren neben einem Knochen ab. Bei Warnknurren blieben die Hunde vom Knochen weg, bei Spielknurren schnappten sie ihn sich."
+    },
+    {
+      "id": "f037",
+      "title": "Winseln kann Aufregung bedeuten, nicht nur Sorge",
+      "body": "Winseln zeigt oft Kummer, aber Hunde winseln auch vor Aufregung. Ein sorgenvolles Winseln steigt am Ende in der Tonhöhe, ein aufgeregtes fällt ab oder bleibt gleich."
+    },
+    {
+      "id": "f038",
+      "title": "Ein Seufzer kann bedeuten, dass er zufrieden ist",
+      "body": "Wenn ein Hund mit dem Kopf auf den Pfoten daliegt und mit halb geschlossenen Augen seufzt, zeigt er Wohlbehagen. Ein Seufzer mit weit offenen Augen kann Enttäuschung zeigen."
+    },
+    {
+      "id": "f039",
+      "title": "Hunde gähnen bei Müdigkeit und bei Stress",
+      "body": "Wie Menschen gähnen Hunde, wenn sie schläfrig sind. Sie gähnen auch bei Stress, ein Gähnen ist also nicht immer ein müdes."
+    },
+    {
+      "id": "f040",
+      "title": "Schwanzwedeln kann wie ein Lächeln wirken",
+      "body": "Hundeaugen reagieren sehr empfindlich auf Bewegung, ein bewegter Schwanz ist für andere Hunde also gut zu sehen. Ein Wedeln kann wie ein Lächeln, ein höflicher Gruß oder ein Nicken wirken."
+    },
+    {
+      "id": "f041",
+      "title": "Verschiedenes Bellen kann Verschiedenes bedeuten",
+      "body": "Schnelles Bellen in mittlerer Tonlage kann ein Alarm sein, ein bis zwei kurze, scharfe Belllaute ein Hallo und stotterndes Bellen eine Einladung zum Spielen."
+    },
+    {
+      "id": "f042",
+      "title": "Erst Aufmerksamkeit, dann die Spieleinladung",
+      "body": "Eine Studie fand, dass Hunde Spielsignale nur senden, wenn ihr Partner aufpasst. War der Partner abgelenkt, versuchte der Hund zuerst, seine Aufmerksamkeit zu bekommen."
+    },
+    {
+      "id": "f043",
+      "title": "Hunde erkennen Lachen und Weinen",
+      "body": "Forschende fanden heraus, dass Hunde allein mit dem Gehör Lachen von Weinen unterscheiden können. Negative Laute beunruhigen sie stärker als fröhliche."
+    },
+    {
+      "id": "f044",
+      "title": "Hunde hören „sit“ und „sid“ vielleicht gleich",
+      "body": "In einer Studie bemerkten Hunde kleine Unterschiede zwischen ähnlich klingenden Wörtern nicht, ähnlich wie Babys bis etwa 14 Monate. Trotzdem hören sie auf das, was Menschen sagen."
+    },
+    {
+      "id": "f045",
+      "title": "Hunde achten mehr auf Babysprache",
+      "body": "In einer Studie der University of York schauten Hunde die Person an und setzten sich zu ihr, die mit hoher, singender Stimme über Leckerli und Spaziergänge sprach. Die Stimme allein genügte nicht."
+    },
+    {
+      "id": "f046",
+      "title": "Eine Border-Collie-Hündin kannte 1.022 Spielzeuge",
+      "body": "Chaser, eine Border-Collie-Hündin, konnte 1.022 Spielzeuge finden, wenn man sie beim Namen nannte. Sie soll das größte getestete Gedächtnis aller nichtmenschlichen Tiere gehabt haben."
+    },
+    {
+      "id": "f047",
+      "title": "Ein Hund namens Rico kannte über 200 Wörter",
+      "body": "Forschende testeten einen Border Collie namens Rico, von dem seine Halter sagten, er kenne mehr als 200 Wörter. Er brachte den richtigen Gegenstand etwa 37 von 40 Mal."
+    },
+    {
+      "id": "f048",
+      "title": "Manche Hunde erschließen neue Wörter durch Ausschluss",
+      "body": "Rico sollte ein Spielzeug mit einem Wort holen, das er noch nie gehört hatte. Er brachte das eine neue Spielzeug unter sieben bekannten, offenbar durch Ausschlussverfahren."
+    },
+    {
+      "id": "f049",
+      "title": "Manche Hunde lernen einen Spielzeugnamen in 4 Versuchen",
+      "body": "In einer Universitätsstudie lernten sechs Hunde jeweils 10 bis 12 neue Spielzeugnamen in einer Woche. Manche lernten einen Namen schon nach nur vier Wiederholungen."
+    },
+    {
+      "id": "f050",
+      "title": "Hunde folgen Zeigegesten sehr gut",
+      "body": "In einer Aufgabe zeigte eine Person durch Zeigen, Antippen oder Hinschauen, in welchem von zwei Eimern eine Belohnung steckte. Hunde schnitten besser ab als Schimpansen, Wölfe und Babys."
+    },
+    {
+      "id": "f051",
+      "title": "Welpen lernen schneller durch Zuschauen",
+      "body": "Dackelwelpen mussten an einem Band ziehen, um von einem Wagen eine Belohnung zu bekommen. Welpen, die vorher einen erfahrenen Hund beobachteten, lernten es 15-mal schneller als Welpen, die es allein herausfinden mussten."
+    },
+    {
+      "id": "f052",
+      "title": "Blickkontakt mit Hunden kann Oxytocin freisetzen",
+      "body": "Oxytocin ist ein Hormon, das mit Liebe und Vertrauen verbunden ist. Forschende sagen, schon ein Blick in die Augen eines Hundes kann es bei Mensch und Hund freisetzen."
+    },
+    {
+      "id": "f053",
+      "title": "Viele Hunde schätzen Lob so sehr wie Futter",
+      "body": "In einer Hirnscan-Studie mit 15 Haushunden zeigten die meisten dieselbe Hirnreaktion beim Erwarten von Lob wie beim Erwarten von Futter. Vier Hunde zogen Lob sogar vor."
+    },
+    {
+      "id": "f054",
+      "title": "Hunde gingen zu Weinenden, Halter oder nicht",
+      "body": "In einer Studie mit 18 Hunden gingen die meisten zu einer Person, die Weinen vortäuschte, ob es ihr Halter oder ein Fremder war. Die Forschenden sagten, es sehe nach fürsorglichem Verhalten aus."
+    },
+    {
+      "id": "f055",
+      "title": "Hundegehirne reagieren auf menschliches Lächeln",
+      "body": "In Hirnscans von acht Hunden verstärkten fröhliche Menschengesichter die Aktivität in Bereichen, die mit Denken und Belohnung zusammenhängen. Forschende sagen, fröhliche Gesichter könnten für Hunde sehr wichtig sein."
+    },
+    {
+      "id": "f056",
+      "title": "Hunde können Gähnen von Menschen übernehmen",
+      "body": "In einer Studie der University of London gähnten 21 von 29 Hunden, als ein Fremder vor ihnen gähnte. Sie gähnten nicht, wenn der Fremde nur den Mund öffnete."
+    },
+    {
+      "id": "f057",
+      "title": "Hunde erkunden mehr, wenn ihr Mensch nah ist",
+      "body": "Hunde erkunden neue Gegenstände freier, wenn ihre Bezugsperson in der Nähe ist. Psychologen glauben, die Bindung zwischen Hund und Mensch ähnelt der zwischen Betreuungsperson und Baby."
+    },
+    {
+      "id": "f058",
+      "title": "Hunde ahmen beim Spielen Gesichter nach",
+      "body": "Hunde wurden dabei beobachtet, wie sie sich beim Spielen gegenseitig Gesichtsausdrücke nachahmten. Spielrunden dauerten länger, wenn es diese Art Gesichtsnachahmung zwischen den Hunden gab."
+    },
+    {
+      "id": "f059",
+      "title": "Hunde zeigen Sorge zuerst mit leisen Signalen",
+      "body": "Ein besorgter Hund „flüstert“ seine Gefühle oft zuerst mit kleinen Signalen, etwa Lippenlecken, Einklemmen des Schwanzes oder Weggehen. Dogs Trust sagt, Hunde versuchen, Konflikte zu vermeiden."
+    },
+    {
+      "id": "f060",
+      "title": "Hunde kennen vielleicht ihren eigenen Geruch",
+      "body": "Hunde erkennen sich im Spiegel nicht. Aber in einem Schnüffeltest bemerkten sie, wenn ihr eigener Geruch verändert wurde. Forschende streiten noch, was das bedeutet."
+    },
+    {
+      "id": "f061",
+      "title": "Hunde waren das erste gezähmte Tier",
+      "body": "Hunde waren die erste Art, die Menschen domestiziert haben, vor über 14.000 Jahren. Das war, bevor der Ackerbau begann."
+    },
+    {
+      "id": "f062",
+      "title": "Hunde und Wölfe haben einen gemeinsamen Vorfahren",
+      "body": "Hunde stammen nicht von den heutigen Grauwölfen ab. Hunde und der moderne Grauwolf haben einen gemeinsamen Vorfahren."
+    },
+    {
+      "id": "f063",
+      "title": "Schlittenhunde brachten Medizin nach Nome",
+      "body": "1925 brachten 20 Musher und etwa 150 Schlittenhunde in einer Staffel Medizin über 674 mi (1.085 km) quer durch Alaska, in 5,5 Tagen. Das rettete die Stadt Nome."
+    },
+    {
+      "id": "f064",
+      "title": "Die alten Römer hatten Warnschilder vor Hunden",
+      "body": "Ein Mosaik im Haus des tragischen Dichters in Pompeji, Italien, aus dem 1. Jahrhundert n. Chr. trägt die Inschrift cave canem, eine Warnung vor dem Hund."
+    },
+    {
+      "id": "f065",
+      "title": "The Seeing Eye öffnete 1929",
+      "body": "The Seeing Eye, eine Schule für Blindenführhunde, wurde 1929 in Nashville, Tennessee, mitgegründet. 1931 zog sie nach New Jersey."
+    },
+    {
+      "id": "f066",
+      "title": "Signalhunde melden Menschen Geräusche",
+      "body": "Signalhunde helfen gehörlosen und schwerhörigen Menschen. Sie machen ihren Menschen auf Geräusche wie Türklingeln, Rauchmelder, Telefone und Wecker aufmerksam."
+    },
+    {
+      "id": "f067",
+      "title": "Therapiehunde schenken Menschen Trost",
+      "body": "Therapiehunde sind darauf trainiert, Zuneigung, Trost und Unterstützung zu geben. Man begegnet ihnen an Orten wie Krankenhäusern, Schulen und Bibliotheken."
+    },
+    {
+      "id": "f068",
+      "title": "Polizeihunde heißen K-9",
+      "body": "K-9 ist eine Abkürzung des englischen Wortes canine, so geschrieben, dass es gleich klingt. Polizeihunde sind darauf trainiert, Polizisten zu helfen."
+    },
+    {
+      "id": "f069",
+      "title": "Manche Hunde leben mit der Herde, die sie schützen",
+      "body": "Herdenschutzhunde bleiben rund um die Uhr bei den Tieren, die sie beschützen, als festes Mitglied der Herde. Sie fügen sich ein und halten nach Eindringlingen Ausschau."
+    },
+    {
+      "id": "f070",
+      "title": "Huskys wurden zuerst von den Tschuktschen gezüchtet",
+      "body": "Die Tschuktschen im Osten Sibiriens entwickelten den Sibirischen Husky. 1908 wurden Huskys als Schlittenhunde nach Nome in Alaska gebracht."
+    },
+    {
+      "id": "f071",
+      "title": "Border Collies tragen den Namen einer Grenze",
+      "body": "Der Name der Rasse kommt von ihrem wahrscheinlichen Ursprungsort an der englisch-schottischen Grenze. Sie wird meist als Hütehund für Schafe oder als Begleiter gehalten."
+    },
+    {
+      "id": "f072",
+      "title": "Spürhunde finden Trüffel und Bettwanzen",
+      "body": "Spürhunde können trainiert werden, vieles aufzuspüren, etwa Trüffel, Termiten, Schimmel und Bettwanzen."
+    },
+    {
+      "id": "f073",
+      "title": "Der Lagotto Romagnolo sucht Trüffel",
+      "body": "Diese Rasse entstand in den Sümpfen des Po-Deltas. Als die Feuchtgebiete trockengelegt wurden, setzte man sie öfter zur Trüffelsuche ein."
+    },
+    {
+      "id": "f074",
+      "title": "Neufundländer haben Schwimmhäute",
+      "body": "Neufundländer haben Schwimmhäute und ein dichtes Doppelfell. Sie wurden als Arbeitshunde für Fischer gezüchtet und sind hervorragend bei der Wasserrettung."
+    },
+    {
+      "id": "f075",
+      "title": "Labradore stammen von Neufundländer Hunden ab",
+      "body": "Labrador Retriever wurden in Großbritannien aus St.-John's-Wasserhunden aus Neufundland entwickelt. Die Rasse ist nach der Region Labrador benannt."
+    },
+    {
+      "id": "f076",
+      "title": "Dachshund heißt Dachs-Hund",
+      "body": "Der Name Dachshund verbindet Dachs und Hund. Dackel wurden gezüchtet, um Dachse und andere Tiere zu jagen, die in Bauen leben."
+    },
+    {
+      "id": "f077",
+      "title": "Corgi heißt auf Walisisch Zwerghund",
+      "body": "Corgi ist walisisch für Zwerghund. Der Pembroke Welsh Corgi ist eine Rinderhüterasse aus Pembrokeshire in Wales."
+    },
+    {
+      "id": "f078",
+      "title": "Samojeden werden Lächelhunde genannt",
+      "body": "Der wache, fröhliche Ausdruck des Samojeden hat ihm die Spitznamen Sammie-Lächeln und Lächelhund eingebracht."
+    },
+    {
+      "id": "f079",
+      "title": "Der Chihuahua ist die kleinste Rasse",
+      "body": "Der Chihuahua, eine mexikanische Rasse, ist die kleinste anerkannte Hunderasse der Welt."
+    },
+    {
+      "id": "f080",
+      "title": "Der Chihuahua ist ein Nationalsymbol Mexikos",
+      "body": "Der Chihuahua ist ein Nationalsymbol Mexikos. Seine Abstammung reicht bis zu den alten Königreichen der vorkolumbischen Zeit zurück."
+    },
+    {
+      "id": "f081",
+      "title": "Die Great Dane ist eine deutsche Rasse",
+      "body": "Trotz des englischen Namens Great Dane (Große Däne) stammt sie aus Deutschland. 1878 benannte ein Komitee in Berlin sie Deutsche Dogge, im Englischen German Mastiff."
+    },
+    {
+      "id": "f082",
+      "title": "Ridgebacks haben einen Streifen Rückwärtsfell",
+      "body": "Das Markenzeichen des Rhodesian Ridgeback ist ein Kamm, ein Streifen Haare auf dem Rücken, der rückwärts wächst."
+    },
+    {
+      "id": "f083",
+      "title": "Pudel sind eine Wasserhunderasse",
+      "body": "Pudel sind Wasserhunde. Die Rasse heißt auf Deutsch Pudel und auf Französisch Caniche."
+    },
+    {
+      "id": "f084",
+      "title": "Pomeranians wurden zu Victorias Zeit kleiner",
+      "body": "Königin Victoria besaß einen sehr kleinen Pomeranian, und kleinere wurden beliebt. Zu ihren Lebzeiten halbierte sich die Größe der Rasse."
+    },
+    {
+      "id": "f085",
+      "title": "Der Lundehund hat sechs Zehen",
+      "body": "Der Norwegische Lundehund hat sechs Zehen, die ihm helfen, sich an die Klippen zu klammern, wo er gezüchtet wurde."
+    },
+    {
+      "id": "f086",
+      "title": "Der Alaskan Malamute ist Alaskas Staatshund",
+      "body": "Der Alaskan Malamute ist der Staatshund von Alaska. Er wurde zuerst auf Kraft und Ausdauer gezüchtet, um als Schlittenhund schwere Lasten zu ziehen."
+    },
+    {
+      "id": "f087",
+      "title": "Die Westminster-Hundeschau begann 1877",
+      "body": "Die Westminster Kennel Club Dog Show findet jedes Jahr im Raum New York statt. Die erste war 1877."
+    },
+    {
+      "id": "f088",
+      "title": "Das Iditarod-Schlittenrennen begann 1973",
+      "body": "Das Iditarod ist ein Schlittenhunderennen in Alaska von Anchorage nach Nome. Es wurde 1973 ins Leben gerufen."
+    },
+    {
+      "id": "f089",
+      "title": "Golden Retriever begannen in Schottland",
+      "body": "Sir Dudley Marjoribanks, später Baron Tweedmouth, entwickelte den Golden Retriever im 19. Jahrhundert in Schottland."
+    },
+    {
+      "id": "f090",
+      "title": "Manche Hunde wurden zum Rentierhüten gezüchtet",
+      "body": "Hütehunde wurden entwickelt, um Vieh zu bewegen, darunter Schafe, Rinder und sogar Rentiere."
+    },
+    {
+      "id": "f091",
+      "title": "Wölfe heulen nicht wirklich den Mond an",
+      "body": "Die Mondphasen beeinflussen das Heulen der Wölfe nicht. Wölfe heulen, um sich über weite Entfernungen zu verständigen, das Rudel zusammenzurufen und Alarm zu geben."
+    },
+    {
+      "id": "f092",
+      "title": "Wolfsgeheul trägt über ein riesiges Gebiet",
+      "body": "Unter den richtigen Bedingungen ist ein Wolfsheulen in einem Gebiet von bis zu 50 mi² (etwa 130 km²) zu hören."
+    },
+    {
+      "id": "f093",
+      "title": "Wölfe heulen mehrstimmig, nicht auf einem Ton",
+      "body": "Wenn Wölfe gemeinsam heulen, harmonieren sie, statt alle denselben Ton zu singen. So klingen wenige Wölfe nach viel mehr."
+    },
+    {
+      "id": "f094",
+      "title": "Kojoten singen zur Begrüßung beim Wiedersehen",
+      "body": "Treffen Rudelmitglieder wieder zusammen, stimmen Kojoten manchmal ein gemeinsames Jaulheulen an. Es kann der letzte Schritt einer komplexen Begrüßungszeremonie sein."
+    },
+    {
+      "id": "f095",
+      "title": "Dingos können fast wie Wölfe heulen",
+      "body": "Dingos, Australiens Wildhunde, streifen weite Strecken umher und verständigen sich mit wolfsähnlichem Heulen."
+    },
+    {
+      "id": "f096",
+      "title": "Das Heulen eines Wolfs kann einen Chor auslösen",
+      "body": "Wolfsheulen ist oft eine Gruppenaktivität. Das Heulen eines Wolfs kann bei anderen Wölfen eine Kettenreaktion des Heulens auslösen."
+    },
+    {
+      "id": "f097",
+      "title": "Ein Hund heult vielleicht, um „Hier bin ich“ zu sagen",
+      "body": "Forschende wissen nicht genau, warum Hunde heulen, aber es scheint ein soziales Signal zu sein. Es ist die Art des Hundes zu sagen: „Hier bin ich.“"
+    },
+    {
+      "id": "f098",
+      "title": "Manche Hunde heulen mit Sirenen mit",
+      "body": "Hohe, klagende Töne wie Sirenen oder bestimmte Musiktöne bringen Hunde oft zum Heulen. Vielleicht hören sie ein Heulen im Klang und stimmen in den Chor ein."
+    },
+    {
+      "id": "f099",
+      "title": "Heulen kann von Hund zu Hund überspringen",
+      "body": "Ein Hund heult vielleicht im Garten, um die Aufmerksamkeit der Nachbarshunde zu wecken, vielleicht nur, um Hallo zu sagen. Und es ist garantiert ansteckend."
+    },
+    {
+      "id": "f100",
+      "title": "Fenneks kühlen sich mit den Ohren",
+      "body": "Die Ohren eines Fennek sind 4 bis 6 Zoll (etwa 10 bis 15 cm) lang. Sie helfen, Beute unter der Erde zu hören, und lassen überschüssige Wüstenhitze entweichen."
+    },
+    {
+      "id": "f101",
+      "title": "Afrikanische Wildhunde stimmen per Niesen ab",
+      "body": "Im Okavango-Delta in Afrika versammeln sich Rudel, bevor sie aufbrechen. Je mehr Hunde niesen, desto wahrscheinlicher bricht das ganze Rudel auf."
+    },
+    {
+      "id": "f102",
+      "title": "Jeder Afrikanische Wildhund hat ein eigenes Fell",
+      "body": "Ihr geschecktes Fell mischt rote, schwarze, braune, weiße und gelbe Flecken. Der wissenschaftliche Name Lycaon pictus bedeutet „bemalter Wolf“."
+    },
+    {
+      "id": "f103",
+      "title": "Der Mähnenwolf ist kein enger Verwandter der Füchse",
+      "body": "Er sieht fuchsähnlich aus, ist aber nicht eng mit Füchsen verwandt. Er ist der größte Hundeartige Südamerikas und wiegt 44 bis 66 lb (20 bis 30 kg)."
+    },
+    {
+      "id": "f104",
+      "title": "Die meisten Polarfüchse werden im Winter weiß",
+      "body": "Etwa 90 % der Polarfüchse sind vom weißen Typ, dessen braunes Sommerfell ganz weiß wird. Ihr Winterfell ist auch doppelt so lang wie das Sommerfell."
+    },
+    {
+      "id": "f105",
+      "title": "Manche kanadische Wölfe schwimmen zwischen Inseln",
+      "body": "Wölfe an der Küste Kanadas schwimmen von Insel zu Insel. Sie fressen Krabben, Muscheln und andere Leckerbissen am Strand."
+    },
+    {
+      "id": "f106",
+      "title": "Eine Hundeträchtigkeit dauert im Schnitt 63 Tage",
+      "body": "Hunde bekommen ihre Welpen meist etwa 63 Tage nach der Befruchtung, also nach rund neun Wochen. Es können ungefähr 58 bis 68 Tage sein."
+    },
+    {
+      "id": "f107",
+      "title": "Ein durchschnittlicher Wurf hat etwa sechs Welpen",
+      "body": "Ein Wurf ist die Gruppe der gemeinsam geborenen Welpen. Im Schnitt hat der Wurf eines Hundes etwa sechs Welpen."
+    },
+    {
+      "id": "f108",
+      "title": "Größere Hunde haben meist größere Würfe",
+      "body": "Miniatur- und kleine Rassen haben im Schnitt drei bis vier Welpen pro Wurf. Große und Riesenrassen im Schnitt etwa sieben."
+    },
+    {
+      "id": "f109",
+      "title": "Neugeborene Welpen wiegen etwa 8 bis 16 oz",
+      "body": "Kurz nach der Geburt wiegt ein Welpe meist 8 bis 16 oz (250 bis 450 Gramm), je nach Rasse."
+    },
+    {
+      "id": "f110",
+      "title": "Welpen öffnen die Augen nach 9 bis 11 Tagen",
+      "body": "Neugeborene Welpen können die Augen nicht öffnen. Sie öffnen sie etwa neun bis elf Tage nach der Geburt und sehen zunächst nicht so gut wie erwachsene Hunde."
+    },
+    {
+      "id": "f111",
+      "title": "Welpenohren öffnen sich nach 13 bis 17 Tagen",
+      "body": "Die Ohren eines Welpen bleiben bis etwa 13 bis 17 Tage nach der Geburt verschlossen. Danach reagieren Welpen aktiver auf Geräusche."
+    },
+    {
+      "id": "f112",
+      "title": "Welpen fangen mit zwei bis vier Wochen an zu bellen",
+      "body": "Zwischen zwei und vier Wochen fangen Welpen meist an zu knurren, mit dem Schwanz zu wedeln und zu bellen."
+    },
+    {
+      "id": "f113",
+      "title": "Auch Junge von Wölfen, Robben und Haien heißen pups",
+      "body": "Puppy bedeutet junger Hund. Das englische Wort pup kann auch für Junge von Wölfen, Robben, Giraffen, Meerschweinchen, Ratten und Haien verwendet werden."
+    },
+    {
+      "id": "f114",
+      "title": "Canis Major heißt auf Latein „größerer Hund“",
+      "body": "Canis Major ist ein Sternbild, dessen Name auf Latein „größerer Hund“ bedeutet. Canis Minor heißt „kleinerer Hund“, und beide folgen Orion über den Himmel."
+    },
+    {
+      "id": "f115",
+      "title": "Der Hundsstern ist der hellste Stern der Nacht",
+      "body": "Der Hundsstern ist Sirius im Sternbild Canis Major. Er ist fast doppelt so hell wie Canopus, der nächsthellste Stern."
+    },
+    {
+      "id": "f116",
+      "title": "Die Hundstage sind nach einem Stern benannt",
+      "body": "Die alten Griechen brachten die Rückkehr des Sirius, des Hundssterns, mit der heißesten Zeit des Sommers in Verbindung. Diese heißen Tage nennen wir noch heute Hundstage."
+    },
+    {
+      "id": "f117",
+      "title": "Hundstage hießen auf Latein Welpentage",
+      "body": "Das englische dog days stammt vom lateinischen dies caniculares, was wörtlich „die Welpentage“ bedeutet."
+    },
+    {
+      "id": "f118",
+      "title": "Der Hund ist das elfte Tier im chinesischen Tierkreis",
+      "body": "Der chinesische Tierkreis ist ein 12-Jahres-Zyklus von Tieren, und der Hund steht an elfter Stelle. Jahre des Hundes sind unter anderem 2018 und 2030."
+    },
+    {
+      "id": "f119",
+      "title": "Ein Preußenkönig nannte einen Hund seinen besten Freund",
+      "body": "Friedrich II. von Preußen nannte seinen Italienischen Windhund Biche seinen besten Freund. Es ist die erste überlieferte Äußerung dieser Art über einen Hund."
+    },
+    {
+      "id": "f120",
+      "title": "Ein altes Felsbild zeigt einen Hund an der Leine",
+      "body": "In den Felsunterständen von Bhimbetka in Indien zeigt ein auf 9.000 Jahre geschätztes Bild einen Mann, der einen Hund an der Leine hält."
+    }
+  ]
+}

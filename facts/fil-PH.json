@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "Ang aso ay may 40 beses na mas maraming smell sensor",
+      "body": "Ang ilong ng aso ay may halos apatnapung beses na mas maraming receptor na sensitibo sa amoy kaysa sa tao: mga 125 milyon hanggang halos 300 milyon sa ilang lahi, tulad ng bloodhound."
+    },
+    {
+      "id": "f002",
+      "title": "Ikatlo ng utak ng aso ay para sa pang-amoy",
+      "body": "Sa tao, mga 5 porsiyento ng utak ang ginagamit sa mga amoy. Sa aso, mga 33 porsiyento."
+    },
+    {
+      "id": "f003",
+      "title": "Mas magaling ang ilong ng aso kaysa sa atin",
+      "body": "Ang pang-amoy ng aso ay 10,000 hanggang 100,000 beses na mas magaling kaysa sa atin."
+    },
+    {
+      "id": "f004",
+      "title": "Basang ilong ang tumutulong kilalanin ang direksyon ng amoy",
+      "body": "Ang basang dulo ng ilong ay tumutulong sa aso na malaman kung saan gumagalaw ang hangin, at ang amoy na dala nito. Ang gumagalaw na butas ng ilong ay tumutulong din sa paghanap ng direksyon ng amoy."
+    },
+    {
+      "id": "f005",
+      "title": "Sa kanang butas ng ilong nagsisimulang suminghot ang aso",
+      "body": "Kapag suminghot ang aso, kanang butas lang ng ilong ang una nitong ginagamit. Kung komportable ito sa amoy, saka nito sisimulang gamitin ang kaliwa."
+    },
+    {
+      "id": "f006",
+      "title": "Mas kaunti ang kulay na nakikita ng aso kaysa sa tao",
+      "body": "Ang mata ng aso ay may dalawang uri ng color cone, at ang sa tao ay tatlo. Nakikita ng aso ang dilaw at asul, pero mahirap para sa kanila ang pula at orange."
+    },
+    {
+      "id": "f007",
+      "title": "May salamin ang mata ng aso para sa madilim na lugar",
+      "body": "Ang reflective na layer sa likod ng retina, ang tapetum lucidum, ay nagpapabalik ng liwanag para magamit ulit ito ng mata. Walang ganitong layer ang tao."
+    },
+    {
+      "id": "f008",
+      "title": "May mga asong sobrang lapad ng paningin",
+      "body": "Ang ilang lahing mahaba ang nguso, tulad ng sighthound, ay may paningin na umaabot hanggang 270 degrees. Ang tao ay nakakakita ng mga 180 degrees."
+    },
+    {
+      "id": "f009",
+      "title": "Gumagalaw ang tainga ng aso gamit ang 18+ kalamnan",
+      "body": "Labingwalo o higit pang kalamnan ang kayang magtagilid, magpaikot, magtaas o magbaba ng tainga ng aso, kaya mabilis nitong natutukoy kung saan galing ang tunog."
+    },
+    {
+      "id": "f010",
+      "title": "Naririnig ng aso ang mahihinang tunog mula sa malayo",
+      "body": "Kaya ng aso na marinig ang napakahinang tunog mula sa mga 1,300 talampakan (mga 400 m). Ang tao ay mga 300 talampakan (mga 90 m) lang."
+    },
+    {
+      "id": "f011",
+      "title": "Mas matinis na tunog ang naririnig ng aso kaysa sa atin",
+      "body": "Umaabot ang pandinig ng tao hanggang mga 13 hanggang 20 kHz. Ang aso ay nakakarinig hanggang mga 45 hanggang 60 kHz, mas mataas pa sa hangganan ng pandinig natin."
+    },
+    {
+      "id": "f012",
+      "title": "May taste buds ang aso para lang sa tubig",
+      "body": "Nasa dulo ng dila ang mga taste bud na ito, ang bahaging kinukulot ng aso para uminom ng tubig. Wala nito ang tao."
+    },
+    {
+      "id": "f013",
+      "title": "Parang pandama ang bigote ng aso",
+      "body": "Sa ugat ng bawat bigote ay maraming nerve cell na sensitibo sa hipo. Ang pinakamahinang diin sa matigas na balahibo ay nagpapagana sa nerve."
+    },
+    {
+      "id": "f014",
+      "title": "Nararamdaman ng bigote ang pader bago ito mahawakan",
+      "body": "Nararamdaman din ng bigote ang bahagyang pagbabago sa daloy ng hangin, kaya alam ng aso na may malapit bago pa nito mahawakan."
+    },
+    {
+      "id": "f015",
+      "title": "Maaaring nararamdaman ng aso ang magnetic field ng Mundo",
+      "body": "Kasama sa pandama ng aso ang paningin, pandinig, pang-amoy, panlasa, pandama at magnetoreception. May pag-aaral na nagsasabing nararamdaman nila ang maliliit na pagbabago sa magnetic field ng Mundo."
+    },
+    {
+      "id": "f016",
+      "title": "May 28 baby teeth ang mga tuta",
+      "body": "Tinatawag din itong milk teeth, at lumilitaw ito mga dalawang linggo pagkapanganak. Mamaya, nalalagas ang mga ito para magbigay-daan sa mga ngiping pang-adult."
+    },
+    {
+      "id": "f017",
+      "title": "May 42 ngipin ang matandang aso",
+      "body": "Iyon ay 12 incisor, 4 canine, 16 premolar at 10 molar. May sariling gawain ang bawat uri ng ngipin, tulad ng pagkagat, paggupit o paggiling."
+    },
+    {
+      "id": "f018",
+      "title": "Dahil sa canine teeth, magaling ang aso sa tug-of-war",
+      "body": "Ang apat na canine teeth ng aso, na minsan tinatawag na pangil, ay ginagamit para humawak nang mahigpit. Kaya magaling ang mga aso sa tug-of-war."
+    },
+    {
+      "id": "f019",
+      "title": "Nananaginip din ang aso, ayon sa mga siyentipiko",
+      "body": "Naniniwala ang mga siyentipiko na inuulit ng aso sa isip ang mga sandali ng araw nila habang mahimbing na tulog. Madalas silang tumahol o kumibot ang paa sa REM sleep, ang yugto ng panaginip."
+    },
+    {
+      "id": "f020",
+      "title": "Dulo ng gulugod ang buntot ng aso",
+      "body": "Ang buntot ng aso ay hanay ng maliliit na buto na tinatawag na vertebrae, na nababalot ng kalamnan at balat. Tumutulong din ito sa balanse ng aso."
+    },
+    {
+      "id": "f021",
+      "title": "Puwedeng matulog ang aso nang kalahati ng araw",
+      "body": "Hanggang kalahati ng araw ng aso ay tulog, mga 30 porsiyento ay gising pero nagpapahinga, at mga 20 porsiyento lang ang aktibo."
+    },
+    {
+      "id": "f022",
+      "title": "Paghingal ang pangunahing nagpapalamig sa aso",
+      "body": "Kapag humihingal ang aso, sumisingaw ang halumigmig mula sa dila, ilong at baga nito, kaya bumababa ang temperatura ng katawan. Napakaliit ng naitutulong ng pagpapawis."
+    },
+    {
+      "id": "f023",
+      "title": "May sweat glands ang aso sa paw pads",
+      "body": "Tumutulong ang mga glandulang ito na ilabas ang init kapag mainit, kaya may basang bakas ng paa sa maiinit na araw. Paghingal pa rin ang pangunahing nagpapalamig."
+    },
+    {
+      "id": "f024",
+      "title": "May pusod din ang aso",
+      "body": "Ang pusod ng aso ay maliit at patag na peklat na nakatago sa ilalim ng balahibo. Nabubuo ito kung saan nakakabit ang umbilical cord bago isilang."
+    },
+    {
+      "id": "f025",
+      "title": "May mga asong may dalawang patong na balahibo",
+      "body": "Ang pang-ibabaw na matigas na balahibo ay pumipigil sa tubig at dumi. Ang malambot na undercoat ay nagbibigay-init. Tinatawag na double coat ang may dalawang patong."
+    },
+    {
+      "id": "f026",
+      "title": "Puting-puti ang mga bagong-silang na Dalmatian",
+      "body": "Karaniwang lumilitaw ang una nilang batik sa loob ng 10 araw, at patuloy na nabubuo ang mga batik hanggang mga 18 buwan na ang aso."
+    },
+    {
+      "id": "f027",
+      "title": "Buong may web ang mga paa ng Labrador",
+      "body": "Ang webbed na paa, buntot na parang otter at hindi nababasang balahibo ay tumutulong sa Labrador na lumangoy."
+    },
+    {
+      "id": "f028",
+      "title": "May built-in na pang-ipon ng init ang paw pads ng aso",
+      "body": "Kapag nalalamigan ang pads, isang adaptasyon ng dugo ang nagpapabalik ng init sa katawan, na tumutulong pigilan ang pagkawala ng init."
+    },
+    {
+      "id": "f029",
+      "title": "Walang collarbone ang aso tulad ng tao",
+      "body": "Ang mga buto sa balikat ng aso ay hindi konektado ng collarbone tulad ng sa atin, kaya mas mahaba ang hakbang nito sa pagtakbo at pagtalon."
+    },
+    {
+      "id": "f030",
+      "title": "Napakaraming laki ng mga aso",
+      "body": "Ang Chihuahua ay may bigat na 1.1 hanggang 6.6 pounds (0.5 hanggang 3 kg). Ang Great Dane ay may bigat na 110 hanggang 174 pounds (50 hanggang 79 kg)."
+    },
+    {
+      "id": "f031",
+      "title": "Maraming damdamin ang puwedeng ipakita ng pagkawag ng buntot",
+      "body": "Hindi laging masayang bati ang pagkawag. Ang mabagal na kawag ay puwedeng ibig sabihing hindi sigurado ang aso, habang ang masiglang kawag na may play bow ay puwedeng magiliw na bati."
+    },
+    {
+      "id": "f032",
+      "title": "Nalalaman ng aso ang laki ng aso sa ungol nito",
+      "body": "Natuklasan ng isang pag-aaral na nalalaman ng aso kung gaano kalaki ang isa pang aso sa pakikinig lang sa ungol nito. Sa pagsubok, 20 sa 24 na aso ang unang tumingin sa larawan ng tamang laki."
+    },
+    {
+      "id": "f033",
+      "title": "Ang play bow ay nangangahulugang tara, laro tayo",
+      "body": "Yumuyuko ang aso na nakataas ang puwitan at nakababa ang mga paa sa harap para sabihing gusto nitong maglaro. Sinasabi rin nito sa kapwa aso na biro lang ang susunod."
+    },
+    {
+      "id": "f034",
+      "title": "May pangalan ang paghingal sa laro: ang dog-laugh",
+      "body": "Natuklasan ng mga mananaliksik na may espesyal na hingal ang aso habang naglalaro at tinawag itong dog-laugh. Ang mga asong nakarinig nito ay sumagot ng play bow, kawag o paghabol."
+    },
+    {
+      "id": "f035",
+      "title": "Ang play sneeze ay senyales na laro lang",
+      "body": "Hindi tunay na pagbahing ang play sneeze. Ito ay mga ihip ng hangin na madalas mangyari sa laro at nagpapakitang naglalaro lang ang aso, hindi nananakit."
+    },
+    {
+      "id": "f036",
+      "title": "Alam ng aso ang ungol sa laro at ungol na babala",
+      "body": "Nagpatugtog ang mga mananaliksik ng mga na-record na ungol malapit sa buto. Lumayo ang mga aso sa buto sa mga ungol na babala pero kinuha nila ito sa mga ungol sa laro."
+    },
+    {
+      "id": "f037",
+      "title": "Puwedeng sabik ang ungot, hindi lang pag-aalala",
+      "body": "Madalas na senyales ng pagkabalisa ang ungot, pero umuungot din ang aso sa tuwa. Ang nag-aalalang ungot ay tumataas sa dulo, habang ang sabik ay bumababa o nananatili."
+    },
+    {
+      "id": "f038",
+      "title": "Ang buntong-hininga ng aso ay puwedeng tanda ng saya",
+      "body": "Kapag humiga ang aso na nakapatong ang ulo sa paa at bumuntong-hininga nang kalahating nakapikit, masaya ito. Ang buntong-hininga na nakadilat ay puwedeng pagkadismaya."
+    },
+    {
+      "id": "f039",
+      "title": "Humihikab ang aso kapag pagod at kapag stressed",
+      "body": "Tulad ng tao, humihikab ang aso kapag inaantok. Humihikab din sila kapag stressed, kaya hindi laging pagod ang ibig sabihin ng hikab."
+    },
+    {
+      "id": "f040",
+      "title": "Puwedeng parang ngiti ang pagkawag ng buntot",
+      "body": "Sensitibo sa galaw ang mata ng aso, kaya madaling makita ng kapwa aso ang gumagalaw na buntot. Puwedeng maging ngiti, magalang na bati o tango ang kawag."
+    },
+    {
+      "id": "f041",
+      "title": "Magkakaiba ang ibig sabihin ng mga tahol",
+      "body": "Ang mabilis na katamtamang tahol ay puwedeng babala, ang isa o dalawang maikli at matalim na tahol ay bati, at ang putul-putol na tahol ay paanyaya maglaro."
+    },
+    {
+      "id": "f042",
+      "title": "Kinukuha muna ng aso ang atensyon bago mag-anyaya maglaro",
+      "body": "Natuklasan ng isang pag-aaral na nagpapadala lang ng senyales ng laro ang aso kapag nakatingin ang kapareha. Kung abala ang kapareha, sinisikap muna nitong kunin ang atensyon."
+    },
+    {
+      "id": "f043",
+      "title": "Nakikilala ng aso ang tawa at iyak",
+      "body": "Natuklasan ng mga mananaliksik na nakikilala ng aso ang tunog ng tawa at iyak sa pakikinig lang. Mas nababagabag sila sa mga negatibong tunog kaysa sa masasaya."
+    },
+    {
+      "id": "f044",
+      "title": "Maaaring pareho ang dinig ng aso sa 'sit' at 'sid'",
+      "body": "Sa isang pag-aaral, hindi napansin ng mga aso ang maliliit na pagkakaiba ng magkatunog na salita, medyo tulad ng sanggol hanggang mga 14 na buwan. Nakikinig pa rin sila sa sinasabi ng tao."
+    },
+    {
+      "id": "f045",
+      "title": "Mas pinapansin ng aso ang baby talk",
+      "body": "Sa pag-aaral ng University of York, tumingin at umupo ang mga aso sa taong gumamit ng mataas at parang kantang boses tungkol sa treats at paglalakad. Hindi sapat ang boses lang."
+    },
+    {
+      "id": "f046",
+      "title": "Kilala ng isang Border Collie ang 1,022 laruan sa pangalan",
+      "body": "Si Chaser, isang Border Collie, ay nakahanap ng 1,022 laruan kapag hiniling sa pangalan. Sinasabing siya ang may pinakamalaking nasubok na memorya sa hayop na hindi tao."
+    },
+    {
+      "id": "f047",
+      "title": "Alam ng asong si Rico ang mahigit 200 salita",
+      "body": "Sinubok ng mga siyentipiko ang Border Collie na si Rico, na sabi ng mga may-ari ay may alam na higit 200 salita. Tama ang kinuha niya mga 37 sa 40 beses."
+    },
+    {
+      "id": "f048",
+      "title": "May mga asong nakakahula ng bagong salita sa pag-aalis",
+      "body": "Hiniling kay Rico ang laruan gamit ang salitang hindi pa niya narinig. Kinuha niya ang nag-iisang bagong laruan sa pitong pamilyar, tila sa proseso ng pag-aalis."
+    },
+    {
+      "id": "f049",
+      "title": "May mga asong natututo ng pangalan ng laruan sa 4 na subok",
+      "body": "Sa pag-aaral ng unibersidad, anim na aso ang natuto ng 10 hanggang 12 bagong pangalan ng laruan sa isang linggo. Ang ilan ay natuto pagkatapos lang ng apat na ulit."
+    },
+    {
+      "id": "f050",
+      "title": "Magaling sumunod ang aso sa tinuturo",
+      "body": "Sa isang gawain, ipinakita ng tao kung alin sa dalawang balde ang may premyo sa pagturo, pagtapik o pagtingin. Mas magaling ang aso kaysa sa chimpanzee, lobo at sanggol."
+    },
+    {
+      "id": "f051",
+      "title": "Mas mabilis matuto ang tuta kapag nanonood ng aso",
+      "body": "Kailangang hilahin ng mga tuta ng Dachshund ang laso para makakuha ng premyo sa kariton. Ang mga tutang nanood muna sa bihasang aso ay natuto nang 15 beses na mas mabilis."
+    },
+    {
+      "id": "f052",
+      "title": "Ang pagtitig sa mata ng aso ay puwedeng maglabas ng oxytocin",
+      "body": "Ang oxytocin ay hormone na kaugnay ng pagmamahal at tiwala. Ayon sa mga mananaliksik, ang pagtitig sa mata ng aso ay puwedeng maglabas nito sa tao at sa aso."
+    },
+    {
+      "id": "f053",
+      "title": "Para sa maraming aso, kasing-halaga ng pagkain ang papuri",
+      "body": "Sa pag-aaral ng brain scan sa 15 alagang aso, karamihan ay may parehong tugon ng utak sa inaasahang papuri at pagkain. Apat na aso ang mas pinili pa ang papuri."
+    },
+    {
+      "id": "f054",
+      "title": "Lumapit ang mga aso sa umiiyak, may-ari man o hindi",
+      "body": "Sa pag-aaral sa 18 aso, karamihan ay lumapit sa taong nagkunwaring umiiyak, may-ari man o estranghero. Ayon sa mga mananaliksik, mukhang pagmamalasakit ito."
+    },
+    {
+      "id": "f055",
+      "title": "Umiilaw ang utak ng aso sa ngiti ng tao",
+      "body": "Sa brain scan ng walong aso, ang masasayang mukha ng tao ay nagpataas ng aktibidad sa mga bahaging kaugnay ng pag-iisip at gantimpala. Mahalaga raw sa aso ang masasayang mukha."
+    },
+    {
+      "id": "f056",
+      "title": "Nahahawa ang aso sa hikab ng tao",
+      "body": "Sa pag-aaral ng University of London, 21 sa 29 na aso ang humikab noong humikab ang estranghero sa harap nila. Hindi sila humikab noong ibuka lang ng estranghero ang bibig."
+    },
+    {
+      "id": "f057",
+      "title": "Mas nag-eeksplora ang aso kapag malapit ang tao nila",
+      "body": "Mas malaya ang aso sa pag-eeksplora ng bagong bagay kapag malapit ang nag-aalaga. Naniniwala ang mga psychologist na kahawig ng ugnayan ng tagapag-alaga at sanggol ang ugnayan ng aso at tao."
+    },
+    {
+      "id": "f058",
+      "title": "Ginagaya ng mga aso ang mukha ng isa't isa sa laro",
+      "body": "Nakita ang mga aso na ginagaya ang ekspresyon ng mukha ng isa't isa habang naglalaro. Mas mahaba ang laro kapag may ganitong paggaya ng mukha sa pagitan nila."
+    },
+    {
+      "id": "f059",
+      "title": "Tahimik na senyales muna ang pag-aalala ng aso",
+      "body": "Ang nag-aalalang aso ay madalas munang 'bumubulong' ng damdamin sa maliliit na senyales, tulad ng pagdila sa labi, pagtiklop ng buntot o paglayo. Ayon sa Dogs Trust, umiiwas sa away ang aso."
+    },
+    {
+      "id": "f060",
+      "title": "Maaaring kilala ng aso ang sarili nitong amoy",
+      "body": "Hindi nakikilala ng aso ang sarili sa salamin. Pero sa sniff test, napansin nilang nabago ang sarili nilang amoy. Pinagdedebatehan pa ng mga siyentipiko ang ibig sabihin nito."
+    },
+    {
+      "id": "f061",
+      "title": "Ang aso ang unang hayop na na-domesticate",
+      "body": "Ang aso ang unang species na inalagaan ng tao, mahigit 14,000 taon na ang nakararaan. Bago pa magsimula ang pagsasaka."
+    },
+    {
+      "id": "f062",
+      "title": "May iisang ninuno ang aso at lobo",
+      "body": "Hindi nagmula ang aso sa mga gray wolf ngayon. Ang aso at ang makabagong gray wolf ay may iisang ninuno."
+    },
+    {
+      "id": "f063",
+      "title": "Dinala ng mga sled dog ang gamot sa Nome",
+      "body": "Noong 1925, 20 musher at mga 150 sled dog ang nagpasa-pasa ng gamot sa layong 674 milya (1,085 km) sa buong Alaska sa loob ng 5 at kalahating araw. Iniligtas nito ang bayan ng Nome."
+    },
+    {
+      "id": "f064",
+      "title": "May babala sa aso na ang mga sinaunang Romano",
+      "body": "Isang mosaic sa House of the Tragic Poet sa Pompeii, Italy, mula pa noong ika-1 siglo AD, ay may titulong cave canem, babalang mag-ingat sa aso."
+    },
+    {
+      "id": "f065",
+      "title": "Binuksan ang Seeing Eye noong 1929",
+      "body": "Ang Seeing Eye, paaralan para sa mga guide dog, ay itinatag noong 1929 sa Nashville, Tennessee. Noong 1931, lumipat ito sa New Jersey."
+    },
+    {
+      "id": "f066",
+      "title": "Binabalaan ng hearing dog ang tao sa mga tunog",
+      "body": "Tinutulungan ng hearing dog ang mga bingi o hirap makarinig. Inaalerto nila ang kanilang tao sa mga tunog tulad ng doorbell, smoke alarm, telepono at alarm clock."
+    },
+    {
+      "id": "f067",
+      "title": "Nagbibigay ng aliw ang therapy dog sa mga tao",
+      "body": "Sinasanay ang therapy dog na magbigay ng pagmamahal, aliw at suporta. Makikilala sila sa mga lugar tulad ng ospital, paaralan at aklatan."
+    },
+    {
+      "id": "f068",
+      "title": "K-9 ang tawag sa mga asong pulis",
+      "body": "Ang K-9 ay pinaikling salitang canine, isinulat para pareho ang tunog. Sinasanay ang mga asong pulis para tumulong sa mga pulis."
+    },
+    {
+      "id": "f069",
+      "title": "May mga asong kasama ng pinoprotektahan nilang kawan",
+      "body": "Ang livestock guardian dog ay nananatili kasama ng mga hayop na pinoprotektahan bilang buong-panahong miyembro ng kawan. Nakakahalo sila at nagbabantay sa mga manghihimasok."
+    },
+    {
+      "id": "f070",
+      "title": "Ang mga Chukchi ang unang nagparami ng Husky",
+      "body": "Ang mga Chukchi sa silangang Siberia ang nagpaunlad sa Siberian Husky. Dinala ang mga Husky sa Nome, Alaska, noong 1908 para maging sled dog."
+    },
+    {
+      "id": "f071",
+      "title": "Ipinangalan sa hangganan ang Border Collie",
+      "body": "Ang pangalan ng lahi ay galing sa malamang na pinagmulan nito sa hangganan ng England at Scotland. Karaniwan itong alagang tagapastol ng tupa o kasama."
+    },
+    {
+      "id": "f072",
+      "title": "Nakakahanap ang sniffer dog ng truffle at surot",
+      "body": "Puwedeng sanayin ang detection dog na sumagap ng maraming bagay, tulad ng truffle, anay, amag at surot sa kama."
+    },
+    {
+      "id": "f073",
+      "title": "Naghahanap ng truffle ang Lagotto Romagnolo",
+      "body": "Nagsimula ang lahing ito sa mga latian ng Po Delta. Nang matuyo ang mga basang lupa, mas ginamit na ito sa paghanap ng truffle."
+    },
+    {
+      "id": "f074",
+      "title": "May web ang mga paa ng Newfoundland",
+      "body": "May webbed na paa at makapal na double coat ang Newfoundland. Pinarami ito bilang asong pantrabaho ng mga mangingisda at magaling sa pagsagip sa tubig."
+    },
+    {
+      "id": "f075",
+      "title": "Galing sa aso ng Newfoundland ang Labrador",
+      "body": "Nabuo ang Labrador Retriever sa UK mula sa St. John's water dog ng Newfoundland. Ipinangalan ang lahi sa rehiyon ng Labrador."
+    },
+    {
+      "id": "f076",
+      "title": "Ang Dachshund ay nangangahulugang asong-badger",
+      "body": "Pinagsama ng pangalang German ang Dachs, badger, at Hund, aso. Pinarami ang Dachshund para habulin ang badger at iba pang hayop na nasa lungga."
+    },
+    {
+      "id": "f077",
+      "title": "Ang Corgi ay nangangahulugang asong unano sa Welsh",
+      "body": "Ang Corgi ay Welsh para sa asong unano. Ang Pembroke Welsh Corgi ay lahing tagapastol ng baka mula sa Pembrokeshire, Wales."
+    },
+    {
+      "id": "f078",
+      "title": "Tinatawag na smiley dog ang Samoyed",
+      "body": "Dahil sa alerto at masayang mukha ng Samoyed, tinawag itong Sammie smile at smiley dog."
+    },
+    {
+      "id": "f079",
+      "title": "Ang Chihuahua ang pinakamaliit na lahi",
+      "body": "Ang Chihuahua, lahing Mexican, ang pinakamaliit na kinikilalang lahi ng aso sa mundo."
+    },
+    {
+      "id": "f080",
+      "title": "Pambansang simbolo ng Mexico ang Chihuahua",
+      "body": "Ang Chihuahua ay pambansang simbolo ng Mexico. Ang lahi nito ay umaabot sa mga sinaunang kaharian bago dumating si Columbus."
+    },
+    {
+      "id": "f081",
+      "title": "Lahing German ang Great Dane",
+      "body": "Sa kabila ng pangalan, galing sa Germany ang Great Dane. Noong 1878, pinangalanan ito ng isang komite sa Berlin na Deutsche Dogge, o German mastiff."
+    },
+    {
+      "id": "f082",
+      "title": "May guhit ng pabalik na balahibo ang Ridgeback",
+      "body": "Ang tatak ng Rhodesian Ridgeback ay ang guhit ng balahibo sa likod nito na tumutubo pabalik."
+    },
+    {
+      "id": "f083",
+      "title": "Water dog ang lahing Poodle",
+      "body": "Water dog ang mga Poodle. Pudel ang tawag sa lahi sa German at Caniche sa French."
+    },
+    {
+      "id": "f084",
+      "title": "Lumiit ang mga Pomeranian noong panahon ni Victoria",
+      "body": "May napakaliit na Pomeranian si Queen Victoria, at sumikat ang mas maliliit. Sa buhay niya, kalahati ang nabawas sa laki ng lahi."
+    },
+    {
+      "id": "f085",
+      "title": "May anim na daliri ang Lundehund",
+      "body": "May anim na daliri ang Norwegian Lundehund, na tumutulong dito na kumapit sa mga bangin kung saan ito pinarami."
+    },
+    {
+      "id": "f086",
+      "title": "Ang Alaskan Malamute ang state dog ng Alaska",
+      "body": "Ang Alaskan Malamute ang state dog ng Alaska. Pinarami ito noong una para sa lakas at tibay sa paghila ng mabibigat na kargada bilang sled dog."
+    },
+    {
+      "id": "f087",
+      "title": "Nagsimula ang Westminster dog show noong 1877",
+      "body": "Ginaganap taon-taon sa New York area ang Westminster Kennel Club Dog Show. Ang una ay noong 1877."
+    },
+    {
+      "id": "f088",
+      "title": "Nagsimula ang Iditarod sled race noong 1973",
+      "body": "Ang Iditarod ay karera ng sled dog sa Alaska mula Anchorage hanggang Nome. Itinatag ito noong 1973."
+    },
+    {
+      "id": "f089",
+      "title": "Sa Scotland nagsimula ang Golden Retriever",
+      "body": "Si Sir Dudley Marjoribanks, na naging Baron Tweedmouth, ang nagpaunlad sa Golden Retriever sa Scotland noong ikalabinsiyam na siglo."
+    },
+    {
+      "id": "f090",
+      "title": "May mga asong pinarami para magpastol ng reindeer",
+      "body": "Pinaunlad ang mga lahing tagapastol para magpalipat ng hayop, kasama ang tupa, baka at maging reindeer."
+    },
+    {
+      "id": "f091",
+      "title": "Hindi talaga umaalulong ang lobo sa buwan",
+      "body": "Hindi nakakaapekto sa alulong ng lobo ang mga phase ng buwan. Umaalulong ang lobo para makipag-usap sa malayo, tipunin ang grupo at magbigay-babala."
+    },
+    {
+      "id": "f092",
+      "title": "Abot sa napakalawak na lugar ang alulong ng lobo",
+      "body": "Sa tamang kondisyon, ang alulong ng lobo ay maririnig sa lugar na hanggang 50 square miles (mga 130 sq km)."
+    },
+    {
+      "id": "f093",
+      "title": "Magkakatugma ang alulong ng lobo, hindi iisang nota",
+      "body": "Kapag sabay-sabay na umaalulong ang mga lobo, nag-ha-harmony sila sa halip na iisang nota. Kaya parang mas marami ang tunog ng ilang lobo."
+    },
+    {
+      "id": "f094",
+      "title": "Umaawit ng bati ang mga coyote kapag nagkikita ulit",
+      "body": "Kapag nagkikita ulit ang miyembro ng pack, puwedeng maglabas ang mga coyote ng sabayang yip howl. Maaaring ito ang huling hakbang ng masalimuot na seremonya ng pagbati."
+    },
+    {
+      "id": "f095",
+      "title": "Puwedeng umalulong ang dingo na parang lobo",
+      "body": "Ang dingo, ligaw na aso ng Australia, ay gumagala nang malayo at nakikipag-ugnayan sa alulong na parang sa lobo."
+    },
+    {
+      "id": "f096",
+      "title": "Ang alulong ng isang lobo ay puwedeng magsimula ng koro",
+      "body": "Madalas na gawain ng grupo ang pag-alulong ng lobo. Ang alulong ng isang lobo ay puwedeng magsimula ng sunud-sunod na alulong ng ibang lobo."
+    },
+    {
+      "id": "f097",
+      "title": "Puwedeng umalulong ang aso para sabihing 'Nandito ako'",
+      "body": "Hindi lubos na tiyak ng mga siyentipiko kung bakit umaalulong ang aso, pero mukhang social signal ito. Paraan ito ng aso para sabihing 'Nandito ako.'"
+    },
+    {
+      "id": "f098",
+      "title": "May mga asong sumasabay sa alulong ng sirena",
+      "body": "Ang matitinis na tunog, tulad ng sirena o ilang nota ng musika, ay madalas nagpapaalulong sa aso. Maaaring may marinig silang alulong sa tunog at sumasama sila sa koro."
+    },
+    {
+      "id": "f099",
+      "title": "Kumakalat ang alulong mula aso hanggang aso",
+      "body": "Puwedeng umalulong ang aso sa bakuran para makuha ang pansin ng mga aso sa kapitbahayan, baka bumati lang. At siguradong nakakahawa ito."
+    },
+    {
+      "id": "f100",
+      "title": "Ginagamit ng fennec fox ang tainga para magpalamig",
+      "body": "Ang tainga ng fennec fox ay 4 hanggang 6 pulgada (mga 10 hanggang 15 cm) ang haba. Tumutulong ito na marinig ang biktima sa ilalim ng lupa at palabasin ang sobrang init ng disyerto."
+    },
+    {
+      "id": "f101",
+      "title": "Bumoboto sa pagbahing ang African wild dog",
+      "body": "Sa Okavango Delta ng Africa, nagtitipon ang mga pack bago umalis. Habang dumarami ang aso na bumabahing, mas malamang na aalis ang buong pack."
+    },
+    {
+      "id": "f102",
+      "title": "Kakaiba ang balahibo ng bawat African wild dog",
+      "body": "Pinaghalo ang pula, itim, kayumanggi, puti at dilaw na batik sa kanilang balahibo. Ang siyentipikong pangalan, Lycaon pictus, ay nangangahulugang 'pininturahang lobo'."
+    },
+    {
+      "id": "f103",
+      "title": "Hindi malapit na pinsan ng fox ang maned wolf",
+      "body": "Mukha itong fox, pero hindi ito malapit na kamag-anak ng fox. Ito ang pinakamalaking canine sa South America na may bigat na 44 hanggang 66 pounds (20 hanggang 30 kg)."
+    },
+    {
+      "id": "f104",
+      "title": "Pumuputi tuwing taglamig ang karamihan ng Arctic fox",
+      "body": "Mga 90% ng Arctic fox ay puting uri, na ang kayumangging balahibo sa tag-init ay ganap na pumuputi. Dalawang beses din ang haba ng balahibo nila sa taglamig kaysa sa tag-init."
+    },
+    {
+      "id": "f105",
+      "title": "May mga lobo sa Canada na lumalangoy sa pagitan ng isla",
+      "body": "Ang mga lobo sa baybayin ng Canada ay lumalangoy mula isla hanggang isla. Kumakain sila ng alimango, tulya at iba pang pagkain sa dalampasigan."
+    },
+    {
+      "id": "f106",
+      "title": "Nasa 63 araw ang karaniwang pagbubuntis ng aso",
+      "body": "Karaniwang nanganganak ang aso mga 63 araw pagkatapos ng fertilization, mga siyam na linggo. Puwedeng nasa 58 hanggang 68 araw."
+    },
+    {
+      "id": "f107",
+      "title": "Nasa anim na tuta ang karaniwang litter",
+      "body": "Ang litter ay grupo ng mga tutang sabay na ipinanganak. Sa karaniwan, nasa anim na tuta ang litter ng aso."
+    },
+    {
+      "id": "f108",
+      "title": "Mas marami ang litter ng mas malalaking aso",
+      "body": "Ang miniature at maliliit na lahi ay may tatlo hanggang apat na tuta kada litter. Ang malalaki at higanteng lahi ay may mga pito."
+    },
+    {
+      "id": "f109",
+      "title": "Mga 8 hanggang 16 onsa ang bigat ng bagong-silang na tuta",
+      "body": "Pagkapanganak, karaniwang 8 hanggang 16 onsa (250 hanggang 450 gramo) ang bigat ng tuta, depende sa lahi."
+    },
+    {
+      "id": "f110",
+      "title": "Dumidilat ang mga tuta sa 9 hanggang 11 araw",
+      "body": "Hindi pa nakakadilat ang bagong-silang na tuta. Dumidilat sila mga siyam hanggang labing-isang araw pagkapanganak, at sa una ay hindi sila nakakakita nang kasinghusay ng matandang aso."
+    },
+    {
+      "id": "f111",
+      "title": "Nabubuksan ang tainga ng tuta sa 13 hanggang 17 araw",
+      "body": "Sarado ang tainga ng tuta hanggang mga 13 hanggang 17 araw pagkapanganak. Pagkatapos, mas aktibo na silang tumutugon sa mga tunog."
+    },
+    {
+      "id": "f112",
+      "title": "Tumatahol ang tuta sa dalawa hanggang apat na linggo",
+      "body": "Sa pagitan ng dalawa at apat na linggo, karaniwang nagsisimulang umungol, kumawag ng buntot at tumahol ang mga tuta."
+    },
+    {
+      "id": "f113",
+      "title": "Pup din ang tawag sa batang lobo, seal at pating",
+      "body": "Ang puppy ay batang aso. Ang salitang pup ay ginagamit din sa batang lobo, seal, giraffe, guinea pig, daga at pating."
+    },
+    {
+      "id": "f114",
+      "title": "Ang Canis Major ay 'mas malaking aso' sa Latin",
+      "body": "Ang Canis Major ay konstelasyong ang pangalan ay Latin para sa mas malaking aso. Ang Canis Minor ay mas maliit na aso, at parehong sumusunod kay Orion sa langit."
+    },
+    {
+      "id": "f115",
+      "title": "Ang Dog Star ang pinakamaliwanag na bituin sa gabi",
+      "body": "Ang Dog Star ay ang Sirius, sa konstelasyong Canis Major. Halos dalawang beses itong mas maliwanag kaysa sa Canopus, ang sumunod na pinakamaliwanag."
+    },
+    {
+      "id": "f116",
+      "title": "Ipinangalan sa bituin ang dog days ng tag-init",
+      "body": "Iniugnay ng mga sinaunang Griyego ang pagbabalik ng Sirius, ang Dog Star, sa pinakamainit na bahagi ng tag-init. Tinatawag pa rin nating dog days ang mga mainit na araw na iyon."
+    },
+    {
+      "id": "f117",
+      "title": "Ang dog days ay 'araw ng mga tuta' sa Latin",
+      "body": "Ang pariralang dog days sa Ingles ay galing sa Latin na dies caniculares, na literal na nangangahulugang 'ang mga araw ng tuta'."
+    },
+    {
+      "id": "f118",
+      "title": "Ikalabing-isa ang Aso sa Chinese zodiac",
+      "body": "Ang Chinese zodiac ay 12-taong siklo ng mga hayop, at ikalabing-isa ang Aso. Kasama sa mga Taon ng Aso ang 2018 at 2030."
+    },
+    {
+      "id": "f119",
+      "title": "Best friend ng isang hari ng Prussia ang kanyang aso",
+      "body": "Tinawag ni Frederick II ng Prussia na pinakamatalik niyang kaibigan ang kanyang Italian Greyhound na si Biche. Ito ang unang naitalang pahayag na best friend ang aso."
+    },
+    {
+      "id": "f120",
+      "title": "Sinaunang larawan sa bato: aso na may tali",
+      "body": "Sa Bhimbetka rock shelters sa India, isang larawan na tinatayang 9,000 taon na ang nagpapakita ng lalaking may hawak na asong may tali."
+    }
+  ]
+}

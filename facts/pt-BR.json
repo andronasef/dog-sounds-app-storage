@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "Cães têm 40 vezes mais receptores de cheiro",
+      "body": "O nariz de um cachorro tem cerca de quarenta vezes mais receptores sensíveis a cheiros que o de uma pessoa: de 125 milhões a quase 300 milhões em algumas raças, como o bloodhound."
+    },
+    {
+      "id": "f002",
+      "title": "O olfato ocupa um terço do cérebro do cão",
+      "body": "Nas pessoas, cerca de 5% do cérebro é usado para odores. Nos cães, essa fatia é de cerca de 33%."
+    },
+    {
+      "id": "f003",
+      "title": "O nariz do cão é bem melhor que o nosso",
+      "body": "O olfato de um cachorro é de 10.000 a 100.000 vezes melhor que o nosso."
+    },
+    {
+      "id": "f004",
+      "title": "Nariz molhado ajuda a saber de onde vem o cheiro",
+      "body": "A ponta úmida do nariz ajuda o cão a perceber para onde o ar, e o cheiro nele, está indo. As narinas móveis também ajudam a achar a direção de um odor."
+    },
+    {
+      "id": "f005",
+      "title": "Cães começam a cheirar pela narina direita",
+      "body": "Quando cheiram, os cães começam usando só a narina direita. Se o cheiro for confortável, passam a usar também a esquerda."
+    },
+    {
+      "id": "f006",
+      "title": "Cães veem menos cores que as pessoas",
+      "body": "O olho do cão tem dois tipos de cones de cor, e o humano tem três. Cães distinguem amarelo e azul, mas vermelho e laranja são difíceis para eles."
+    },
+    {
+      "id": "f007",
+      "title": "Olhos de cão têm um espelho para pouca luz",
+      "body": "Uma camada refletora atrás da retina, o tapetum lucidum, devolve a luz para que o olho tenha uma segunda chance de usá-la. As pessoas não têm essa camada."
+    },
+    {
+      "id": "f008",
+      "title": "Alguns cães têm uma visão superampla",
+      "body": "Algumas raças de focinho longo, como os galgos, podem ter um campo de visão de até 270 graus. As pessoas veem cerca de 180 graus."
+    },
+    {
+      "id": "f009",
+      "title": "Cães movem cada orelha com mais de 18 músculos",
+      "body": "Dezoito ou mais músculos podem inclinar, girar, levantar ou baixar a orelha do cão, o que o ajuda a descobrir rápido de onde vem um som."
+    },
+    {
+      "id": "f010",
+      "title": "Cães ouvem sons fracos de longe",
+      "body": "Um cão capta sons bem baixinhos a cerca de 1.300 pés (cerca de 400 m). Uma pessoa só consegue isso a cerca de 300 pés (cerca de 90 m)."
+    },
+    {
+      "id": "f011",
+      "title": "Cães ouvem sons mais agudos que nós",
+      "body": "A audição humana chega a cerca de 13 a 20 kHz. Os cães ouvem até aproximadamente 45 a 60 kHz, bem acima do limite da nossa audição."
+    },
+    {
+      "id": "f012",
+      "title": "Cães têm papilas gustativas só para a água",
+      "body": "Elas ficam na ponta da língua, a parte que o cão curva para lamber água. As pessoas não têm essas papilas."
+    },
+    {
+      "id": "f013",
+      "title": "Os bigodes do cão funcionam como antenas",
+      "body": "Na base de cada bigode há muitas células nervosas sensíveis ao toque. A menor pressão no pelo rígido dispara uma resposta nervosa."
+    },
+    {
+      "id": "f014",
+      "title": "Bigodes sentem uma parede antes de tocá-la",
+      "body": "Os bigodes também percebem pequenas mudanças nas correntes de ar, então o cão sabe que há algo por perto bem antes de encostar."
+    },
+    {
+      "id": "f015",
+      "title": "Cães talvez sintam o campo magnético da Terra",
+      "body": "Os sentidos dos cães incluem visão, audição, olfato, paladar, tato e magnetorrecepção. Um estudo sugere que eles podem sentir pequenas mudanças no campo magnético da Terra."
+    },
+    {
+      "id": "f016",
+      "title": "Filhotes têm 28 dentes de leite",
+      "body": "Eles também são chamados de dentes de leite e começam a aparecer cerca de duas semanas após o nascimento. Depois caem para dar lugar aos dentes adultos."
+    },
+    {
+      "id": "f017",
+      "title": "Um cão adulto tem 42 dentes",
+      "body": "São 12 incisivos, 4 caninos, 16 pré-molares e 10 molares. Cada tipo de dente tem sua função, como segurar, cortar ou triturar."
+    },
+    {
+      "id": "f018",
+      "title": "Os caninos deixam os cães ótimos no cabo de guerra",
+      "body": "Os quatro caninos do cão, às vezes chamados de presas, servem para segurar coisas. É isso que faz os cães serem tão bons no cabo de guerra."
+    },
+    {
+      "id": "f019",
+      "title": "Cientistas acham que cães sonham como nós",
+      "body": "Cientistas acreditam que os cães reveem momentos do dia durante o sono profundo. Eles costumam latir ou mexer as patas durante o sono REM, a fase em que acontecem os sonhos."
+    },
+    {
+      "id": "f020",
+      "title": "A cauda do cão é o fim da coluna",
+      "body": "A cauda do cão é uma fileira de ossinhos chamados vértebras, cobertos por músculos e pele. Ela também ajuda o cão a manter o equilíbrio."
+    },
+    {
+      "id": "f021",
+      "title": "Cães podem dormir metade do dia",
+      "body": "Os cães costumam passar até metade do dia dormindo, cerca de 30% acordados mas descansando e só cerca de 20% ativos."
+    },
+    {
+      "id": "f022",
+      "title": "Ofegar faz a maior parte do resfriamento do cão",
+      "body": "Quando o cão ofega, a umidade evapora da língua, do nariz e dos pulmões, o que ajuda a baixar a temperatura do corpo. O suor esfria muito pouco."
+    },
+    {
+      "id": "f023",
+      "title": "Cães têm glândulas de suor nas almofadas das patas",
+      "body": "As glândulas ajudam a liberar calor quando o cão esquenta, por isso você pode ver pegadas úmidas em dias quentes. Ofegar ainda faz a maior parte do resfriamento."
+    },
+    {
+      "id": "f024",
+      "title": "Cães também têm umbigo",
+      "body": "O umbigo do cão é uma cicatriz pequena e plana escondida sob o pelo. Ele se forma onde o cordão umbilical estava preso antes do nascimento."
+    },
+    {
+      "id": "f025",
+      "title": "Alguns cães usam pelagem de duas camadas",
+      "body": "Uma camada externa de pelos duros repele água e sujeira. Um subpelo macio isola do frio. Cães com as duas camadas têm o que se chama de pelagem dupla."
+    },
+    {
+      "id": "f026",
+      "title": "Filhotes de dálmata nascem totalmente brancos",
+      "body": "As primeiras manchas costumam aparecer em até 10 dias, e elas continuam se desenvolvendo até o cão ter cerca de 18 meses."
+    },
+    {
+      "id": "f027",
+      "title": "As patas do labrador são totalmente palmadas",
+      "body": "Patas palmadas, cauda de lontra e pelagem impermeável ajudam o labrador a nadar."
+    },
+    {
+      "id": "f028",
+      "title": "As almofadas das patas têm economia de calor embutida",
+      "body": "Quando as almofadas ficam expostas ao frio, uma adaptação do sistema sanguíneo manda o calor de volta ao corpo, o que ajuda a evitar a perda de calor."
+    },
+    {
+      "id": "f029",
+      "title": "Cães não têm a clavícula que as pessoas têm",
+      "body": "Os ossos do ombro do cão não são ligados por uma clavícula como os nossos, o que permite uma passada mais longa para correr e saltar."
+    },
+    {
+      "id": "f030",
+      "title": "Cães têm uma enorme variedade de tamanhos",
+      "body": "Um chihuahua pesa de 1,1 a 6,6 libras (0,5 a 3 kg). Um dogue alemão pesa de 110 a 174 libras (50 a 79 kg)."
+    },
+    {
+      "id": "f031",
+      "title": "Abanar o rabo pode significar vários sentimentos",
+      "body": "Um abano nem sempre é um olá feliz. Um abano lento pode indicar insegurança, e um abano cheio de energia com uma reverência de brincadeira pode ser um cumprimento amigável."
+    },
+    {
+      "id": "f032",
+      "title": "Cães percebem o tamanho de outro cão pelo rosnado",
+      "body": "Um estudo mostrou que cães sabem o tamanho de outro cão só ouvindo o rosnado. No teste, 20 de 24 cães olharam primeiro para a foto do cão do tamanho certo."
+    },
+    {
+      "id": "f033",
+      "title": "A reverência de brincadeira quer dizer: vamos brincar",
+      "body": "O cão abaixa as patas da frente e levanta o traseiro para dizer que quer brincar. Também avisa ao outro cão que o que vier depois é tudo de brincadeira."
+    },
+    {
+      "id": "f034",
+      "title": "O ofegar de brincadeira tem nome: riso de cão",
+      "body": "Pesquisadores descobriram que cães fazem um ofegar especial, cheio de ar, durante a brincadeira e o chamaram de riso de cão. Outros cães que o ouviram responderam com reverência, abanando o rabo ou correndo atrás."
+    },
+    {
+      "id": "f035",
+      "title": "Um espirro de brincadeira indica que é só diversão",
+      "body": "Espirros de brincadeira não são espirros de verdade. São sopros de ar que costumam acontecer na brincadeira e mostram que o cão está só brincando, sem agressividade."
+    },
+    {
+      "id": "f036",
+      "title": "Cães distinguem rosnado de brincadeira de aviso",
+      "body": "Pesquisadores tocaram rosnados gravados perto de um osso. Os cães ficaram longe do osso nos rosnados de aviso, mas o pegaram nos de brincadeira."
+    },
+    {
+      "id": "f037",
+      "title": "Um ganido pode ser empolgação, não só preocupação",
+      "body": "Ganidos costumam mostrar aflição, mas os cães também ganem de empolgação. O ganido preocupado sobe de tom no final, enquanto o empolgado desce ou fica estável."
+    },
+    {
+      "id": "f038",
+      "title": "O suspiro do cão pode mostrar contentamento",
+      "body": "Quando o cão deita com a cabeça sobre as patas e suspira de olhos entrefechados, mostra prazer. Um suspiro de olhos bem abertos pode mostrar decepção."
+    },
+    {
+      "id": "f039",
+      "title": "Cães bocejam de cansaço e de estresse",
+      "body": "Como as pessoas, os cães bocejam quando estão com sono. Também bocejam quando sentem estresse, então nem todo bocejo é de cansaço."
+    },
+    {
+      "id": "f040",
+      "title": "Um abano de rabo pode funcionar como um sorriso",
+      "body": "Os olhos dos cães são muito sensíveis a movimento, então um rabo em movimento é fácil de ver para outros cães. O abano pode funcionar como um sorriso, um cumprimento educado ou um aceno."
+    },
+    {
+      "id": "f041",
+      "title": "Latidos diferentes podem significar coisas diferentes",
+      "body": "Um latido rápido de tom médio pode ser alarme, um ou dois latidos curtos e secos um olá, e um latido entrecortado um convite para brincar."
+    },
+    {
+      "id": "f042",
+      "title": "Cães chamam a atenção antes de convidar para brincar",
+      "body": "Um estudo descobriu que os cães só mandavam sinais de brincadeira quando o parceiro estava prestando atenção. Se estivesse distraído, o cão primeiro tentava chamar a atenção dele."
+    },
+    {
+      "id": "f043",
+      "title": "Cães distinguem riso de choro",
+      "body": "Pesquisadores descobriram que cães sabem diferenciar o som de riso do som de choro só pela audição. Sons negativos os perturbam mais que os felizes."
+    },
+    {
+      "id": "f044",
+      "title": "Cães podem ouvir 'senta' e 'zenta' como iguais",
+      "body": "Em um estudo, os cães não notaram pequenas diferenças entre palavras de som parecido, um pouco como bebês de até uns 14 meses. Mesmo assim, eles prestam atenção no que as pessoas dizem."
+    },
+    {
+      "id": "f045",
+      "title": "Cães dão mais atenção à fala de bebê",
+      "body": "Em um estudo da Universidade de York, os cães olharam e sentaram junto da pessoa que falava de petiscos e passeios com voz aguda e cantada. A voz sozinha não bastou."
+    },
+    {
+      "id": "f046",
+      "title": "Uma border collie sabia o nome de 1.022 brinquedos",
+      "body": "Chaser, uma border collie, achava 1.022 brinquedos quando pediam pelo nome. Diz-se que ela teve a maior memória testada entre animais não humanos."
+    },
+    {
+      "id": "f047",
+      "title": "Um cão chamado Rico conhecia mais de 200 palavras",
+      "body": "Cientistas testaram um border collie chamado Rico, que, segundo os donos, conhecia mais de 200 palavras. Ele trazia o objeto certo cerca de 37 vezes em 40."
+    },
+    {
+      "id": "f048",
+      "title": "Alguns cães deduzem palavras novas por eliminação",
+      "body": "Pediram a Rico um brinquedo com uma palavra que ele nunca tinha ouvido. Ele pegou o único brinquedo novo entre sete conhecidos, aparentemente por eliminação."
+    },
+    {
+      "id": "f049",
+      "title": "Alguns cães aprendem o nome de um brinquedo em 4 vezes",
+      "body": "Em um estudo universitário, seis cães aprenderam de 10 a 12 nomes novos de brinquedos em uma semana. Alguns aprenderam um nome depois de apenas quatro repetições."
+    },
+    {
+      "id": "f050",
+      "title": "Cães são ótimos em seguir um apontar",
+      "body": "Em uma tarefa, uma pessoa mostrava qual de dois baldes escondia um prêmio apontando, batendo ou olhando para ele. Os cães foram melhores que chimpanzés, lobos e bebês humanos."
+    },
+    {
+      "id": "f051",
+      "title": "Filhotes aprendem mais rápido observando um cão",
+      "body": "Filhotes de dachshund precisavam puxar uma fita para pegar um prêmio num carrinho. Os que antes viram um cão experiente fazer aprenderam 15 vezes mais rápido que os deixados para descobrir sozinhos."
+    },
+    {
+      "id": "f052",
+      "title": "Olhar nos olhos de um cão pode liberar ocitocina",
+      "body": "A ocitocina é um hormônio ligado a amor e confiança. Pesquisadores dizem que simplesmente olhar nos olhos de um cão pode liberá-la tanto na pessoa quanto no cão."
+    },
+    {
+      "id": "f053",
+      "title": "Muitos cães valorizam elogio tanto quanto comida",
+      "body": "Em um estudo de imagens cerebrais com 15 cães de estimação, a maioria teve a mesma resposta cerebral ao esperar elogio e ao esperar comida. Quatro cães chegaram a preferir o elogio."
+    },
+    {
+      "id": "f054",
+      "title": "Cães foram até uma pessoa chorando, dono ou não",
+      "body": "Em um estudo com 18 cães, a maioria foi até uma pessoa que fingia chorar, fosse o dono ou um estranho. Os pesquisadores disseram que parecia um comportamento de cuidado."
+    },
+    {
+      "id": "f055",
+      "title": "O cérebro dos cães se acende com sorrisos humanos",
+      "body": "Em exames cerebrais de oito cães, rostos humanos felizes aumentaram a atividade em áreas ligadas a raciocínio e recompensa. Cientistas dizem que rostos felizes podem importar muito para os cães."
+    },
+    {
+      "id": "f056",
+      "title": "Cães podem pegar o bocejo de uma pessoa",
+      "body": "Em um estudo da Universidade de Londres, 21 de 29 cães bocejaram quando um estranho bocejou na frente deles. Não bocejaram quando o estranho só abriu a boca."
+    },
+    {
+      "id": "f057",
+      "title": "Cães exploram mais quando sua pessoa está perto",
+      "body": "Cães exploram objetos novos com mais liberdade quando o cuidador está por perto. Psicólogos acreditam que o vínculo entre cão e pessoa lembra o de um cuidador com um bebê."
+    },
+    {
+      "id": "f058",
+      "title": "Cães copiam as caras uns dos outros ao brincar",
+      "body": "Já se viu cães copiando as expressões faciais uns dos outros durante a brincadeira. As brincadeiras duravam mais quando havia esse tipo de imitação de rosto entre os cães."
+    },
+    {
+      "id": "f059",
+      "title": "Cães mostram preocupação primeiro com sinais discretos",
+      "body": "Um cão preocupado costuma “sussurrar” o que sente com sinais pequenos, como lamber os lábios, esconder o rabo ou se afastar. A Dogs Trust diz que os cães tentam evitar conflito."
+    },
+    {
+      "id": "f060",
+      "title": "Cães talvez conheçam o próprio cheiro",
+      "body": "Cães não se reconhecem no espelho. Mas, num teste de cheiro, perceberam quando o próprio odor foi alterado. Cientistas ainda debatem o que isso significa."
+    },
+    {
+      "id": "f061",
+      "title": "Os cães foram os primeiros animais domesticados",
+      "body": "Os cães foram a primeira espécie domesticada pelas pessoas, há mais de 14.000 anos. Isso foi antes de começar a agricultura."
+    },
+    {
+      "id": "f062",
+      "title": "Cães e lobos têm um ancestral em comum",
+      "body": "Os cães não descendem dos lobos-cinzentos de hoje. Cães e o lobo-cinzento moderno compartilham um ancestral comum."
+    },
+    {
+      "id": "f063",
+      "title": "Cães de trenó levaram remédio até Nome",
+      "body": "Em 1925, 20 mushers e cerca de 150 cães de trenó fizeram um revezamento de 674 milhas (1.085 km) pelo Alasca em 5 dias e meio levando remédio. Isso salvou a cidade de Nome."
+    },
+    {
+      "id": "f064",
+      "title": "Os romanos já usavam placas de cuidado com o cão",
+      "body": "Um mosaico na Casa do Poeta Trágico, em Pompeia, Itália, do século I d.C., traz a legenda cave canem, um aviso para tomar cuidado com o cão."
+    },
+    {
+      "id": "f065",
+      "title": "A escola Seeing Eye abriu em 1929",
+      "body": "A Seeing Eye, escola de cães-guia, foi cofundada em 1929 em Nashville, no Tennessee. Em 1931 mudou-se para Nova Jersey."
+    },
+    {
+      "id": "f066",
+      "title": "Cães de audição avisam as pessoas sobre sons",
+      "body": "Cães de audição ajudam pessoas surdas ou com deficiência auditiva. Eles avisam sobre sons como campainhas, alarmes de fumaça, telefones e despertadores."
+    },
+    {
+      "id": "f067",
+      "title": "Cães de terapia levam conforto às pessoas",
+      "body": "Cães de terapia são treinados para dar carinho, conforto e apoio. Você pode encontrá-los em lugares como hospitais, escolas e bibliotecas."
+    },
+    {
+      "id": "f068",
+      "title": "Cães policiais são chamados de K-9",
+      "body": "K-9 é uma abreviação da palavra canine (canino, em inglês), escrita para soar igual. Cães policiais são treinados para ajudar os policiais."
+    },
+    {
+      "id": "f069",
+      "title": "Alguns cães vivem com o rebanho que protegem",
+      "body": "Cães de guarda de rebanho ficam o tempo todo com os animais que protegem, como parte do rebanho. Eles se misturam e vigiam contra invasores."
+    },
+    {
+      "id": "f070",
+      "title": "Os huskies foram criados primeiro pelos chukchi",
+      "body": "O povo chukchi, no leste da Sibéria, desenvolveu o husky siberiano. Os huskies foram levados a Nome, no Alasca, em 1908 para trabalhar como cães de trenó."
+    },
+    {
+      "id": "f071",
+      "title": "O border collie tem o nome de uma fronteira",
+      "body": "O nome da raça vem de seu provável local de origem, ao longo da fronteira entre Inglaterra e Escócia. É mantido principalmente como cão pastor de ovelhas ou de companhia."
+    },
+    {
+      "id": "f072",
+      "title": "Cães farejadores acham trufas e percevejos",
+      "body": "Cães de detecção podem ser treinados para farejar muitas coisas, como trufas, cupins, mofo e percevejos."
+    },
+    {
+      "id": "f073",
+      "title": "O lagotto romagnolo caça trufas",
+      "body": "Essa raça surgiu nos pântanos da região do Delta do Pó. Quando as áreas alagadas foram drenadas, passou a ser mais usada para caçar trufas."
+    },
+    {
+      "id": "f074",
+      "title": "Terra-novas têm patas palmadas",
+      "body": "Os terra-novas têm patas palmadas e pelagem dupla e grossa. Foram criados como cães de trabalho para pescadores e se destacam no resgate na água."
+    },
+    {
+      "id": "f075",
+      "title": "Os labradores vêm dos cães da Terra Nova",
+      "body": "Os labradores retrievers foram desenvolvidos no Reino Unido a partir dos cães d'água de São João, da Terra Nova. A raça leva o nome da região do Labrador."
+    },
+    {
+      "id": "f076",
+      "title": "Dachshund quer dizer cão de texugo",
+      "body": "O nome alemão junta Dachs, texugo, e Hund, cão. Os dachshunds foram criados para perseguir texugos e outros animais que vivem em tocas."
+    },
+    {
+      "id": "f077",
+      "title": "Corgi quer dizer cão anão em galês",
+      "body": "Corgi é “cão anão” em galês. O Pembroke Welsh Corgi é uma raça pastora de gado de Pembrokeshire, no País de Gales."
+    },
+    {
+      "id": "f078",
+      "title": "Samoiedas têm o apelido de cão sorridente",
+      "body": "A expressão alerta e alegre do samoieda rendeu a ele os apelidos de Sammie smile e cão sorridente."
+    },
+    {
+      "id": "f079",
+      "title": "O chihuahua é a menor raça",
+      "body": "O chihuahua, uma raça mexicana, é a menor raça de cães reconhecida no mundo."
+    },
+    {
+      "id": "f080",
+      "title": "Chihuahuas são símbolo nacional do México",
+      "body": "O chihuahua é um símbolo nacional do México. Sua linhagem remonta aos antigos reinos da época pré-colombiana."
+    },
+    {
+      "id": "f081",
+      "title": "O dogue alemão é uma raça alemã",
+      "body": "Apesar do nome em inglês, o Great Dane vem da Alemanha. Em 1878, um comitê em Berlim o chamou de Deutsche Dogge, ou mastim alemão."
+    },
+    {
+      "id": "f082",
+      "title": "Ridgebacks têm uma crista de pelos para trás",
+      "body": "A marca do Rhodesian Ridgeback é uma crista, ou faixa, de pelos nas costas que crescem para trás."
+    },
+    {
+      "id": "f083",
+      "title": "Poodles são uma raça de cão d'água",
+      "body": "Poodles são cães d'água. A raça se chama Pudel em alemão e Caniche em francês."
+    },
+    {
+      "id": "f084",
+      "title": "Os spitz alemães encolheram na época de Vitória",
+      "body": "A rainha Vitória tinha um spitz alemão bem pequeno, e os menores ficaram populares. Durante a vida dela, o tamanho da raça caiu pela metade."
+    },
+    {
+      "id": "f085",
+      "title": "O lundehund tem seis dedos",
+      "body": "O lundehund norueguês tem seis dedos, que o ajudam a se agarrar aos penhascos onde a raça foi criada."
+    },
+    {
+      "id": "f086",
+      "title": "O malamute do Alasca é o cão oficial do Alasca",
+      "body": "O malamute do Alasca é o cão oficial do estado do Alasca. Foi criado primeiro por força e resistência para puxar cargas pesadas como cão de trenó."
+    },
+    {
+      "id": "f087",
+      "title": "A exposição de Westminster começou em 1877",
+      "body": "A exposição canina do Westminster Kennel Club acontece todo ano na região de Nova York. A primeira foi em 1877."
+    },
+    {
+      "id": "f088",
+      "title": "A corrida de trenó Iditarod começou em 1973",
+      "body": "A Iditarod é uma corrida de cães de trenó no Alasca que vai de Anchorage até Nome. Foi criada em 1973."
+    },
+    {
+      "id": "f089",
+      "title": "Os golden retrievers surgiram na Escócia",
+      "body": "Sir Dudley Marjoribanks, depois barão Tweedmouth, desenvolveu o golden retriever na Escócia no século XIX."
+    },
+    {
+      "id": "f090",
+      "title": "Alguns cães foram criados para pastorear renas",
+      "body": "Raças pastoras foram desenvolvidas para conduzir rebanhos, incluindo ovelhas, gado e até renas."
+    },
+    {
+      "id": "f091",
+      "title": "Lobos não uivam de verdade para a Lua",
+      "body": "As fases da Lua não afetam o uivo dos lobos. Lobos uivam para se comunicar a longas distâncias, reunir a alcateia e dar sinal de alarme."
+    },
+    {
+      "id": "f092",
+      "title": "O uivo de um lobo alcança uma área enorme",
+      "body": "Nas condições certas, o uivo de um lobo pode ser ouvido numa área de até 50 milhas quadradas (cerca de 130 km²)."
+    },
+    {
+      "id": "f093",
+      "title": "Lobos uivam em harmonia, não em uma nota só",
+      "body": "Quando uivam juntos, os lobos harmonizam em vez de cantar todos a mesma nota. Isso faz poucos lobos parecerem muito mais."
+    },
+    {
+      "id": "f094",
+      "title": "Coiotes cantam uma saudação ao se reencontrar",
+      "body": "Quando os membros do bando se reencontram, os coiotes podem soltar um uivo em coro com latidinhos. Pode ser o último passo de uma cerimônia de saudação complexa."
+    },
+    {
+      "id": "f095",
+      "title": "Dingos podem uivar muito como lobos",
+      "body": "Os dingos, cães selvagens da Austrália, percorrem grandes distâncias e se comunicam com uivos parecidos com os dos lobos."
+    },
+    {
+      "id": "f096",
+      "title": "O uivo de um lobo pode puxar um coro inteiro",
+      "body": "O uivo dos lobos costuma ser uma atividade em grupo. O uivo de um lobo pode gerar uma reação em cadeia de uivos nos outros."
+    },
+    {
+      "id": "f097",
+      "title": "Um cão pode uivar para dizer “Estou aqui”",
+      "body": "Os cientistas não têm certeza total de por que os cães uivam, mas parece ser um sinal social. É o jeito do cão dizer “Estou aqui”."
+    },
+    {
+      "id": "f098",
+      "title": "Alguns cães uivam junto com sirenes",
+      "body": "Sons agudos e longos, como sirenes ou certas notas musicais, costumam fazer os cães uivarem. Talvez ouçam um uivo no som e entrem no coro."
+    },
+    {
+      "id": "f099",
+      "title": "O uivo pode passar de cão para cão",
+      "body": "Um cão pode uivar no quintal para chamar a atenção dos cães da vizinhança, talvez só para dar um oi. E com certeza é contagioso."
+    },
+    {
+      "id": "f100",
+      "title": "Raposas-do-deserto usam as orelhas para se refrescar",
+      "body": "As orelhas de uma raposa-do-deserto têm de 4 a 6 polegadas (cerca de 10 a 15 cm). Elas ajudam a ouvir presas debaixo da terra e deixam escapar o excesso de calor do deserto."
+    },
+    {
+      "id": "f101",
+      "title": "Cães selvagens africanos votam espirrando",
+      "body": "No Delta do Okavango, na África, os bandos se reúnem antes de sair. Quanto mais cães espirram, mais provável é que o bando todo vá."
+    },
+    {
+      "id": "f102",
+      "title": "Cada cão selvagem africano tem uma pelagem única",
+      "body": "A pelagem malhada mistura manchas vermelhas, pretas, marrons, brancas e amarelas. O nome científico, Lycaon pictus, significa “lobo pintado”."
+    },
+    {
+      "id": "f103",
+      "title": "O lobo-guará não é um primo próximo das raposas",
+      "body": "Ele parece uma raposa, mas não tem parentesco próximo com elas. É o maior canídeo da América do Sul e pesa de 44 a 66 libras (20 a 30 kg)."
+    },
+    {
+      "id": "f104",
+      "title": "A maioria das raposas-do-ártico fica branca no inverno",
+      "body": "Cerca de 90% das raposas-do-ártico são do tipo branco, cuja pelagem marrom de verão fica toda branca. A pelagem de inverno também é duas vezes mais longa que a de verão."
+    },
+    {
+      "id": "f105",
+      "title": "Alguns lobos canadenses nadam entre ilhas",
+      "body": "Lobos na costa do Canadá nadam de ilha em ilha. Eles comem caranguejos, mariscos e outros petiscos na praia."
+    },
+    {
+      "id": "f106",
+      "title": "A gestação de uma cadela dura em média 63 dias",
+      "body": "As cadelas costumam ter os filhotes cerca de 63 dias após a fertilização, ou seja, umas nove semanas. Pode variar de cerca de 58 a 68 dias."
+    },
+    {
+      "id": "f107",
+      "title": "Uma ninhada média tem cerca de seis filhotes",
+      "body": "Ninhada é o grupo de filhotes que nascem juntos. Em média, a ninhada de uma cadela tem cerca de seis filhotes."
+    },
+    {
+      "id": "f108",
+      "title": "Cães maiores costumam ter ninhadas maiores",
+      "body": "Raças miniatura e pequenas têm em média três a quatro filhotes por ninhada. Raças grandes e gigantes têm cerca de sete."
+    },
+    {
+      "id": "f109",
+      "title": "Filhotes recém-nascidos pesam de 8 a 16 onças",
+      "body": "Logo após o nascimento, um filhote costuma pesar de 8 a 16 onças (250 a 450 gramas), dependendo da raça."
+    },
+    {
+      "id": "f110",
+      "title": "Filhotes abrem os olhos com 9 a 11 dias",
+      "body": "Filhotes recém-nascidos não conseguem abrir os olhos. Eles os abrem cerca de nove a onze dias após o nascimento e, no começo, não enxergam tão bem quanto os cães adultos."
+    },
+    {
+      "id": "f111",
+      "title": "As orelhas dos filhotes abrem com 13 a 17 dias",
+      "body": "Os ouvidos de um filhote ficam fechados até cerca de 13 a 17 dias após o nascimento. Depois disso, os filhotes reagem mais aos sons."
+    },
+    {
+      "id": "f112",
+      "title": "Filhotes começam a latir entre duas e quatro semanas",
+      "body": "Entre duas e quatro semanas de vida, os filhotes costumam começar a rosnar, abanar o rabo e latir."
+    },
+    {
+      "id": "f113",
+      "title": "Filhotes de lobos, focas e tubarões também são pups",
+      "body": "Puppy quer dizer filhote de cachorro. A palavra pup também pode ser usada para filhotes de lobos, focas, girafas, porquinhos-da-índia, ratos e tubarões."
+    },
+    {
+      "id": "f114",
+      "title": "Canis Major quer dizer cão maior em latim",
+      "body": "Canis Major é uma constelação cujo nome em latim significa cão maior. Canis Minor quer dizer cão menor, e ambas seguem Órion pelo céu."
+    },
+    {
+      "id": "f115",
+      "title": "A Estrela do Cão é a mais brilhante da noite",
+      "body": "A Estrela do Cão é Sirius, na constelação do Cão Maior. Ela é quase duas vezes mais brilhante que Canopus, a próxima estrela mais brilhante."
+    },
+    {
+      "id": "f116",
+      "title": "Os dias de cão do verão têm nome de uma estrela",
+      "body": "Os antigos gregos ligavam a volta de Sirius, a Estrela do Cão, à parte mais quente do verão. Ainda chamamos esses dias quentes de dias de cão."
+    },
+    {
+      "id": "f117",
+      "title": "Dias de cão vêm de “dias de filhote” em latim",
+      "body": "A expressão inglesa dog days vem do latim dies caniculares, que significa literalmente “os dias dos filhotinhos”."
+    },
+    {
+      "id": "f118",
+      "title": "O Cão é o décimo primeiro no zodíaco chinês",
+      "body": "O zodíaco chinês é um ciclo de 12 anos de animais, e o Cão é o décimo primeiro. Anos do Cão incluem 2018 e 2030."
+    },
+    {
+      "id": "f119",
+      "title": "Um rei da Prússia chamou um cão de melhor amigo",
+      "body": "Frederico II da Prússia chamou sua galga italiana, Biche, de melhor amiga. É o primeiro registro de alguém chamar um cão de melhor amigo."
+    },
+    {
+      "id": "f120",
+      "title": "Uma pintura rupestre antiga mostra um cão na coleira",
+      "body": "Nos abrigos rochosos de Bhimbetka, na Índia, uma pintura estimada em 9.000 anos mostra um homem segurando um cão na coleira."
+    }
+  ]
+}

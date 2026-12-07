@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "Anjing punya sensor penciuman 40 kali lebih banyak",
+      "body": "Hidung anjing punya reseptor peka bau sekitar empat puluh kali lebih banyak daripada manusia: sekitar 125 juta hingga hampir 300 juta pada beberapa ras, seperti bloodhound."
+    },
+    {
+      "id": "f002",
+      "title": "Penciuman memakai sepertiga otak anjing",
+      "body": "Pada manusia, sekitar 5 persen otak dipakai untuk bau. Pada anjing angkanya sekitar 33 persen."
+    },
+    {
+      "id": "f003",
+      "title": "Hidung anjing jauh lebih hebat daripada kita",
+      "body": "Indra penciuman anjing 10.000 sampai 100.000 kali lebih baik daripada milik kita."
+    },
+    {
+      "id": "f004",
+      "title": "Hidung basah membantu anjing tahu arah bau",
+      "body": "Ujung hidung yang basah membantu anjing mengetahui ke mana udara, dan bau di dalamnya, bergerak. Lubang hidung yang bisa bergerak juga membantu menemukan arah bau."
+    },
+    {
+      "id": "f005",
+      "title": "Anjing mulai mengendus dengan lubang hidung kanan",
+      "body": "Saat mengendus, anjing mulai dengan hanya memakai lubang hidung kanan. Jika nyaman dengan baunya, barulah ia memakai lubang hidung kiri."
+    },
+    {
+      "id": "f006",
+      "title": "Anjing melihat lebih sedikit warna daripada manusia",
+      "body": "Mata anjing punya dua jenis sel kerucut warna, sedangkan mata manusia punya tiga. Anjing bisa membedakan kuning dan biru, tetapi merah dan oranye sulit dilihat."
+    },
+    {
+      "id": "f007",
+      "title": "Mata anjing punya cermin untuk cahaya redup",
+      "body": "Lapisan pemantul di belakang retina, tapetum lucidum, memantulkan cahaya kembali sehingga mata punya kesempatan kedua memakainya. Manusia tidak punya lapisan ini."
+    },
+    {
+      "id": "f008",
+      "title": "Sebagian anjing punya pandangan super luas",
+      "body": "Beberapa ras berhidung panjang, seperti sighthound, bisa punya bidang pandang hingga 270 derajat. Manusia melihat sekitar 180 derajat."
+    },
+    {
+      "id": "f009",
+      "title": "Anjing menggerakkan tiap telinga dengan 18+ otot",
+      "body": "Delapan belas otot atau lebih bisa memiringkan, memutar, menaikkan, atau menurunkan telinga anjing, sehingga anjing cepat menentukan dari mana suara datang."
+    },
+    {
+      "id": "f010",
+      "title": "Anjing mendengar suara pelan dari jauh",
+      "body": "Anjing bisa menangkap suara yang sangat pelan dari jarak sekitar 1.300 kaki (sekitar 400 m). Manusia hanya bisa dari sekitar 300 kaki (sekitar 90 m)."
+    },
+    {
+      "id": "f011",
+      "title": "Anjing mendengar suara lebih tinggi daripada kita",
+      "body": "Pendengaran manusia mencapai sekitar 13 sampai 20 kHz. Anjing bisa mendengar hingga sekitar 45 sampai 60 kHz, jauh di atas batas pendengaran kita."
+    },
+    {
+      "id": "f012",
+      "title": "Anjing punya kuncup pengecap khusus untuk air",
+      "body": "Kuncup pengecap ini ada di ujung lidah, bagian yang dilengkungkan anjing saat menjilat air. Manusia tidak punya."
+    },
+    {
+      "id": "f013",
+      "title": "Kumis anjing bekerja seperti alat peraba",
+      "body": "Di pangkal setiap kumis ada banyak sel saraf peka sentuhan. Tekanan sekecil apa pun pada rambut yang kaku memicu respons saraf."
+    },
+    {
+      "id": "f014",
+      "title": "Kumis merasakan dinding sebelum menyentuhnya",
+      "body": "Kumis juga mendeteksi perubahan kecil pada aliran udara, jadi anjing tahu ada sesuatu di dekatnya jauh sebelum menyentuhnya."
+    },
+    {
+      "id": "f015",
+      "title": "Anjing mungkin merasakan medan magnet Bumi",
+      "body": "Indra anjing mencakup penglihatan, pendengaran, penciuman, pengecapan, peraba, dan magnetoresepsi. Satu studi menunjukkan mereka bisa merasakan perubahan kecil pada medan magnet Bumi."
+    },
+    {
+      "id": "f016",
+      "title": "Anak anjing punya 28 gigi susu",
+      "body": "Disebut juga gigi susu, mulai tumbuh sekitar dua minggu setelah lahir. Nanti gigi itu tanggal untuk memberi tempat bagi gigi dewasa."
+    },
+    {
+      "id": "f017",
+      "title": "Anjing dewasa punya 42 gigi",
+      "body": "Terdiri dari 12 gigi seri, 4 taring, 16 geraham depan, dan 10 geraham belakang. Tiap jenis gigi punya tugas sendiri, seperti mencengkeram, menggunting, atau menggiling."
+    },
+    {
+      "id": "f018",
+      "title": "Taring membuat anjing jago tarik tambang",
+      "body": "Empat gigi taring anjing, kadang disebut fang, dipakai untuk menggigit erat. Itulah yang membuat anjing jago tarik tambang."
+    },
+    {
+      "id": "f019",
+      "title": "Ilmuwan menduga anjing bermimpi seperti kita",
+      "body": "Ilmuwan menduga anjing memutar ulang momen harinya saat tidur lelap. Anjing sering menggonggong atau menyentakkan kaki saat tidur REM, tahap saat mimpi terjadi."
+    },
+    {
+      "id": "f020",
+      "title": "Ekor anjing adalah ujung tulang punggungnya",
+      "body": "Ekor anjing adalah untaian tulang kecil bernama vertebra, terbungkus otot dan kulit. Ekor juga membantu anjing menjaga keseimbangan."
+    },
+    {
+      "id": "f021",
+      "title": "Anjing bisa tidur setengah hari",
+      "body": "Anjing cenderung menghabiskan hingga setengah harinya untuk tidur, sekitar 30 persen terjaga tetapi santai, dan hanya sekitar 20 persen aktif."
+    },
+    {
+      "id": "f022",
+      "title": "Terengah-engah paling banyak mendinginkan anjing",
+      "body": "Saat anjing terengah-engah, uap air menguap dari lidah, hidung, dan paru-parunya, yang membantu menurunkan suhu tubuh. Berkeringat hanya sedikit mendinginkan."
+    },
+    {
+      "id": "f023",
+      "title": "Anjing punya kelenjar keringat di bantalan kaki",
+      "body": "Kelenjar itu membantu melepaskan panas saat anjing kepanasan, itu sebabnya kamu mungkin melihat jejak kaki basah di hari yang hangat. Terengah-engah tetap yang paling banyak mendinginkan."
+    },
+    {
+      "id": "f024",
+      "title": "Anjing juga punya pusar",
+      "body": "Pusar anjing adalah bekas luka kecil dan datar yang tersembunyi di bawah bulu. Pusar terbentuk di tempat tali pusat menempel sebelum lahir."
+    },
+    {
+      "id": "f025",
+      "title": "Sebagian anjing berbulu dua lapis",
+      "body": "Lapisan atas berupa rambut kaku menolak air dan kotoran. Lapisan bawah yang lembut menghangatkan. Anjing dengan kedua lapisan disebut berbulu ganda."
+    },
+    {
+      "id": "f026",
+      "title": "Anak anjing Dalmatian lahir putih polos",
+      "body": "Bintik pertamanya biasanya muncul dalam 10 hari, dan bintiknya terus berkembang sampai anjing berusia sekitar 18 bulan."
+    },
+    {
+      "id": "f027",
+      "title": "Kaki labrador berselaput penuh",
+      "body": "Kaki berselaput, ekor seperti berang-berang, dan bulu tahan air, semuanya membantu labrador berenang."
+    },
+    {
+      "id": "f028",
+      "title": "Bantalan kaki anjing punya penghemat panas",
+      "body": "Saat bantalan terkena dingin, adaptasi sistem peredaran darah mengirim panas kembali ke tubuh, yang membantu mencegah hilangnya panas."
+    },
+    {
+      "id": "f029",
+      "title": "Anjing tidak punya tulang selangka seperti manusia",
+      "body": "Tulang bahu anjing tidak terhubung dengan tulang selangka seperti milik kita, sehingga langkah saat berlari dan melompat bisa lebih panjang."
+    },
+    {
+      "id": "f030",
+      "title": "Ukuran anjing sangat beragam",
+      "body": "Chihuahua beratnya 1,1 sampai 6,6 pon (0,5 sampai 3 kg). Great Dane beratnya 110 sampai 174 pon (50 sampai 79 kg)."
+    },
+    {
+      "id": "f031",
+      "title": "Ekor yang mengibas bisa berarti banyak perasaan",
+      "body": "Kibasan ekor tidak selalu sapaan riang. Kibasan lambat bisa berarti anjing merasa ragu, sedangkan kibasan penuh semangat disertai play bow bisa jadi sapaan ramah."
+    },
+    {
+      "id": "f032",
+      "title": "Anjing tahu ukuran anjing lain dari geramannya",
+      "body": "Sebuah studi menemukan anjing bisa tahu seberapa besar anjing lain hanya dengan mendengar geramannya. Dalam uji coba, 20 dari 24 anjing lebih dulu menatap gambar anjing berukuran yang tepat."
+    },
+    {
+      "id": "f033",
+      "title": "Play bow berarti: ayo bermain",
+      "body": "Anjing membungkuk dengan pantat naik dan kaki depan turun untuk bilang ia ingin bermain. Itu juga memberi tahu anjing lain bahwa apa pun yang terjadi berikutnya hanya main-main."
+    },
+    {
+      "id": "f034",
+      "title": "Terengah saat bermain punya nama: tawa anjing",
+      "body": "Peneliti menemukan anjing mengeluarkan engahan berembus khusus saat bermain dan menamainya tawa anjing. Anjing lain yang mendengarnya merespons dengan play bow, mengibas ekor, atau mengejar."
+    },
+    {
+      "id": "f035",
+      "title": "Bersin main-main bisa jadi tanda sedang bermain",
+      "body": "Bersin main-main bukan bersin sungguhan. Itu embusan udara yang sering muncul saat bermain dan menunjukkan anjing hanya bermain, bukan agresif."
+    },
+    {
+      "id": "f036",
+      "title": "Anjing bisa membedakan geraman main dan peringatan",
+      "body": "Peneliti memutar rekaman geraman di dekat tulang. Anjing menjauhi tulang saat geraman peringatan, tetapi mengambilnya saat geraman bermain."
+    },
+    {
+      "id": "f037",
+      "title": "Rengekan bisa berarti semangat, bukan hanya cemas",
+      "body": "Rengekan sering menunjukkan kesusahan, tetapi anjing juga merengek karena bersemangat. Rengekan cemas nadanya naik di akhir, sedangkan yang bersemangat turun atau datar."
+    },
+    {
+      "id": "f038",
+      "title": "Helaan napas anjing bisa berarti puas",
+      "body": "Saat anjing berbaring dengan kepala di atas kaki dan menghela napas dengan mata setengah terpejam, itu tanda ia senang. Helaan napas dengan mata terbuka lebar bisa menunjukkan kecewa."
+    },
+    {
+      "id": "f039",
+      "title": "Anjing menguap saat lelah dan saat stres",
+      "body": "Seperti manusia, anjing menguap saat mengantuk. Mereka juga menguap saat merasa stres, jadi menguap tidak selalu karena lelah."
+    },
+    {
+      "id": "f040",
+      "title": "Kibasan ekor bisa berfungsi seperti senyuman",
+      "body": "Mata anjing sangat peka terhadap gerakan, jadi ekor yang bergerak mudah dilihat anjing lain. Kibasan bisa berfungsi seperti senyuman, sapaan sopan, atau anggukan."
+    },
+    {
+      "id": "f041",
+      "title": "Gonggongan berbeda bisa berarti hal berbeda",
+      "body": "Gonggongan cepat bernada sedang bisa berarti peringatan, satu atau dua gonggongan pendek dan tajam berarti sapaan, dan gonggongan terputus-putus berarti ajakan bermain."
+    },
+    {
+      "id": "f042",
+      "title": "Anjing menarik perhatian sebelum mengajak main",
+      "body": "Sebuah studi menemukan anjing hanya mengirim isyarat bermain saat temannya memperhatikan. Jika temannya sedang teralihkan, anjing lebih dulu berusaha menarik perhatiannya."
+    },
+    {
+      "id": "f043",
+      "title": "Anjing bisa membedakan tawa dan tangis",
+      "body": "Peneliti menemukan anjing bisa membedakan suara tawa dari suara tangis, hanya dengan pendengaran. Suara negatif membuat mereka lebih gelisah daripada yang riang."
+    },
+    {
+      "id": "f044",
+      "title": "Anjing mungkin menganggap “sit” dan “sid” sama",
+      "body": "Dalam sebuah studi, anjing tidak menyadari perbedaan kecil antara kata-kata yang mirip bunyinya, sedikit seperti bayi sampai usia sekitar 14 bulan. Mereka tetap mendengarkan apa yang dikatakan orang."
+    },
+    {
+      "id": "f045",
+      "title": "Anjing lebih memperhatikan ucapan ala bayi",
+      "body": "Dalam studi Universitas York, anjing menatap dan duduk bersama orang yang memakai suara tinggi bernada riang saat membicarakan camilan dan jalan-jalan. Suara saja tidak cukup."
+    },
+    {
+      "id": "f046",
+      "title": "Seekor border collie tahu 1.022 mainan lewat namanya",
+      "body": "Chaser, seekor border collie, bisa menemukan 1.022 mainan saat diminta menyebut namanya. Ia disebut punya ingatan terbesar yang pernah diuji pada hewan non-manusia."
+    },
+    {
+      "id": "f047",
+      "title": "Anjing bernama Rico tahu lebih dari 200 kata",
+      "body": "Ilmuwan menguji border collie bernama Rico, yang menurut pemiliknya tahu lebih dari 200 kata. Ia membawa benda yang benar sekitar 37 dari 40 kali."
+    },
+    {
+      "id": "f048",
+      "title": "Sebagian anjing menebak kata baru lewat eliminasi",
+      "body": "Rico diminta mengambil mainan dengan kata yang belum pernah ia dengar. Ia membawa satu-satunya mainan baru di antara tujuh yang sudah dikenal, tampaknya lewat proses eliminasi."
+    },
+    {
+      "id": "f049",
+      "title": "Sebagian anjing hafal nama mainan dalam 4 percobaan",
+      "body": "Dalam studi universitas, enam anjing masing-masing mempelajari 10 sampai 12 nama mainan baru dalam seminggu. Sebagian hafal sebuah nama hanya setelah empat kali pengulangan."
+    },
+    {
+      "id": "f050",
+      "title": "Anjing sangat pandai mengikuti arah tunjuk",
+      "body": "Dalam satu tugas, seseorang menunjukkan ember mana dari dua yang menyimpan hadiah dengan menunjuk, mengetuk, atau menatapnya. Anjing lebih baik daripada simpanse, serigala, dan bayi manusia."
+    },
+    {
+      "id": "f051",
+      "title": "Anak anjing belajar lebih cepat dengan melihat anjing lain",
+      "body": "Anak anjing dachshund harus menarik pita untuk mendapat hadiah dari gerobak. Anak anjing yang lebih dulu melihat anjing berpengalaman mempelajarinya 15 kali lebih cepat daripada yang mencari tahu sendiri."
+    },
+    {
+      "id": "f052",
+      "title": "Bertatapan dengan anjing bisa melepaskan oksitosin",
+      "body": "Oksitosin adalah hormon yang terkait dengan cinta dan kepercayaan. Peneliti mengatakan hanya dengan menatap mata anjing, hormon itu bisa terlepas pada manusia maupun anjing."
+    },
+    {
+      "id": "f053",
+      "title": "Banyak anjing menghargai pujian sama seperti makanan",
+      "body": "Dalam studi pemindaian otak pada 15 anjing peliharaan, sebagian besar menunjukkan respons otak yang sama saat mengharapkan pujian dan makanan. Empat anjing bahkan lebih memilih pujian."
+    },
+    {
+      "id": "f054",
+      "title": "Anjing menghampiri orang yang menangis, pemilik atau bukan",
+      "body": "Dalam studi pada 18 anjing, sebagian besar menghampiri orang yang berpura-pura menangis, entah pemiliknya atau orang asing. Peneliti mengatakan itu tampak seperti perilaku peduli."
+    },
+    {
+      "id": "f055",
+      "title": "Otak anjing menyala saat melihat senyum manusia",
+      "body": "Pada pemindaian otak delapan anjing, wajah manusia yang bahagia meningkatkan aktivitas di area yang terkait dengan berpikir dan penghargaan. Ilmuwan mengatakan wajah bahagia mungkin sangat penting bagi anjing."
+    },
+    {
+      "id": "f056",
+      "title": "Anjing bisa tertular menguap seseorang",
+      "body": "Dalam studi Universitas London, 21 dari 29 anjing menguap saat orang asing menguap di depan mereka. Mereka tidak menguap saat orang asing itu hanya membuka mulut."
+    },
+    {
+      "id": "f057",
+      "title": "Anjing lebih berani menjelajah saat manusianya dekat",
+      "body": "Anjing menjelajahi benda baru dengan lebih bebas saat pengasuhnya dekat. Psikolog percaya ikatan anjing dan manusia mirip dengan ikatan pengasuh dan bayi."
+    },
+    {
+      "id": "f058",
+      "title": "Anjing meniru wajah satu sama lain saat bermain",
+      "body": "Anjing pernah terlihat meniru ekspresi wajah satu sama lain saat bermain. Sesi bermain berlangsung lebih lama saat ada tiruan wajah seperti ini di antara anjing."
+    },
+    {
+      "id": "f059",
+      "title": "Anjing menunjukkan kekhawatiran lewat isyarat pelan dulu",
+      "body": "Anjing yang khawatir sering lebih dulu “berbisik” lewat isyarat kecil, seperti menjilat bibir, menyelipkan ekor, atau menjauh. Dogs Trust mengatakan anjing berusaha menghindari konflik."
+    },
+    {
+      "id": "f060",
+      "title": "Anjing mungkin mengenali bau tubuhnya sendiri",
+      "body": "Anjing tidak mengenali diri di cermin. Namun dalam uji endus, mereka menyadari saat bau mereka sendiri diubah. Ilmuwan masih memperdebatkan artinya."
+    },
+    {
+      "id": "f061",
+      "title": "Anjing adalah hewan pertama yang dijinakkan",
+      "body": "Anjing adalah spesies pertama yang dijinakkan manusia, lebih dari 14.000 tahun lalu. Itu sebelum pertanian dimulai."
+    },
+    {
+      "id": "f062",
+      "title": "Anjing dan serigala punya nenek moyang yang sama",
+      "body": "Anjing tidak berasal dari serigala abu-abu masa kini. Anjing dan serigala abu-abu modern berbagi nenek moyang yang sama."
+    },
+    {
+      "id": "f063",
+      "title": "Anjing kereta luncur membawa obat ke Nome",
+      "body": "Pada 1925, 20 musher dan sekitar 150 anjing kereta luncur bergantian membawa obat sejauh 674 mil (1.085 km) melintasi Alaska dalam 5 setengah hari. Itu menyelamatkan kota Nome."
+    },
+    {
+      "id": "f064",
+      "title": "Bangsa Romawi kuno punya tanda awas anjing",
+      "body": "Mosaik di Rumah Penyair Tragis di Pompeii, Italia, dari abad ke-1 M, bertuliskan cave canem, peringatan untuk waspada terhadap anjing."
+    },
+    {
+      "id": "f065",
+      "title": "Sekolah Seeing Eye dibuka pada 1929",
+      "body": "The Seeing Eye, sekolah anjing penuntun, ikut didirikan pada 1929 di Nashville, Tennessee. Pada 1931 sekolah itu pindah ke New Jersey."
+    },
+    {
+      "id": "f066",
+      "title": "Anjing pendengar memberi tahu orang tentang suara",
+      "body": "Anjing pendengar membantu orang yang tuli atau sulit mendengar. Mereka memberi tahu orangnya tentang suara seperti bel pintu, alarm asap, telepon, dan jam weker."
+    },
+    {
+      "id": "f067",
+      "title": "Anjing terapi membawa kenyamanan bagi manusia",
+      "body": "Anjing terapi dilatih untuk memberi kasih sayang, kenyamanan, dan dukungan. Kamu bisa bertemu mereka di tempat seperti rumah sakit, sekolah, dan perpustakaan."
+    },
+    {
+      "id": "f068",
+      "title": "Anjing polisi disebut K-9",
+      "body": "K-9 adalah singkatan dari kata canine, ditulis agar bunyinya sama. Anjing polisi dilatih untuk membantu petugas polisi."
+    },
+    {
+      "id": "f069",
+      "title": "Sebagian anjing hidup bersama kawanan yang dijaganya",
+      "body": "Anjing penjaga ternak tinggal bersama hewan yang dilindunginya sebagai anggota penuh kawanan. Mereka berbaur dan mengawasi penyusup."
+    },
+    {
+      "id": "f070",
+      "title": "Husky pertama kali dikembangkan oleh suku Chukchi",
+      "body": "Suku Chukchi di Siberia timur mengembangkan Siberian Husky. Husky dibawa ke Nome, Alaska, pada 1908 untuk bekerja sebagai anjing kereta luncur."
+    },
+    {
+      "id": "f071",
+      "title": "Border collie dinamai dari sebuah perbatasan",
+      "body": "Nama ras ini berasal dari kemungkinan tempat asalnya di sepanjang perbatasan Inggris-Skotlandia. Ras ini kebanyakan dipelihara sebagai anjing penggembala domba atau teman."
+    },
+    {
+      "id": "f072",
+      "title": "Anjing pengendus bisa menemukan truffle dan kutu busuk",
+      "body": "Anjing pendeteksi bisa dilatih mengendus banyak hal, seperti truffle, rayap, jamur, dan kutu busuk."
+    },
+    {
+      "id": "f073",
+      "title": "Lagotto Romagnolo berburu truffle",
+      "body": "Ras ini bermula di rawa-rawa daerah Delta Po. Ketika lahan basah dikeringkan, ras ini lebih sering dipakai untuk berburu truffle."
+    },
+    {
+      "id": "f074",
+      "title": "Newfoundland punya kaki berselaput",
+      "body": "Newfoundland punya kaki berselaput dan bulu ganda yang tebal. Ras ini dikembangkan sebagai anjing pekerja bagi nelayan dan unggul dalam penyelamatan di air."
+    },
+    {
+      "id": "f075",
+      "title": "Labrador berasal dari anjing Newfoundland",
+      "body": "Labrador Retriever dikembangkan di Inggris dari anjing air St. John's asal Newfoundland. Ras ini dinamai dari wilayah Labrador."
+    },
+    {
+      "id": "f076",
+      "title": "Dachshund berarti anjing luak",
+      "body": "Nama Jermannya menggabungkan Dachs, luak, dan Hund, anjing. Dachshund dikembangkan untuk mengejar luak dan hewan lain yang tinggal di liang."
+    },
+    {
+      "id": "f077",
+      "title": "Corgi berarti anjing kerdil dalam bahasa Wales",
+      "body": "Corgi berarti anjing kerdil dalam bahasa Wales. Pembroke Welsh Corgi adalah ras penggembala sapi dari Pembrokeshire, Wales."
+    },
+    {
+      "id": "f078",
+      "title": "Samoyed dijuluki anjing tersenyum",
+      "body": "Ekspresi Samoyed yang waspada dan ceria membuatnya dijuluki “Sammie smile” dan “anjing tersenyum”."
+    },
+    {
+      "id": "f079",
+      "title": "Chihuahua adalah ras terkecil",
+      "body": "Chihuahua, ras asal Meksiko, adalah ras anjing terkecil yang diakui di dunia."
+    },
+    {
+      "id": "f080",
+      "title": "Chihuahua adalah lambang nasional Meksiko",
+      "body": "Chihuahua adalah lambang nasional Meksiko. Garis keturunannya kembali ke kerajaan-kerajaan kuno pada masa pra-Columbus."
+    },
+    {
+      "id": "f081",
+      "title": "Great Dane adalah ras dari Jerman",
+      "body": "Meski namanya begitu, Great Dane berasal dari Jerman. Pada 1878 sebuah komite di Berlin menamainya Deutsche Dogge, atau mastiff Jerman."
+    },
+    {
+      "id": "f082",
+      "title": "Ridgeback punya alur bulu yang tumbuh ke belakang",
+      "body": "Ciri khas Rhodesian Ridgeback adalah alur, atau garis, rambut di punggungnya yang tumbuh ke belakang."
+    },
+    {
+      "id": "f083",
+      "title": "Poodle adalah ras anjing air",
+      "body": "Poodle adalah anjing air. Ras ini disebut Pudel dalam bahasa Jerman dan Caniche dalam bahasa Prancis."
+    },
+    {
+      "id": "f084",
+      "title": "Pomeranian mengecil pada zaman Victoria",
+      "body": "Ratu Victoria punya Pomeranian yang sangat kecil, dan yang lebih kecil menjadi populer. Selama hidupnya, ukuran ras ini menyusut setengahnya."
+    },
+    {
+      "id": "f085",
+      "title": "Lundehund punya enam jari kaki",
+      "body": "Norwegian Lundehund punya enam jari kaki, yang membantunya berpegangan pada tebing tempat ras ini dikembangkan."
+    },
+    {
+      "id": "f086",
+      "title": "Alaskan Malamute adalah anjing negara bagian Alaska",
+      "body": "Alaskan Malamute adalah anjing negara bagian Alaska. Awalnya dikembangkan karena kekuatan dan daya tahannya untuk menarik muatan berat sebagai anjing kereta luncur."
+    },
+    {
+      "id": "f087",
+      "title": "Kontes anjing Westminster dimulai pada 1877",
+      "body": "Westminster Kennel Club Dog Show digelar setiap tahun di wilayah New York. Yang pertama diadakan pada 1877."
+    },
+    {
+      "id": "f088",
+      "title": "Balapan kereta luncur Iditarod dimulai pada 1973",
+      "body": "Iditarod adalah balapan anjing kereta luncur di Alaska dari Anchorage ke Nome. Balapan ini dimulai pada 1973."
+    },
+    {
+      "id": "f089",
+      "title": "Golden Retriever bermula di Skotlandia",
+      "body": "Sir Dudley Marjoribanks, yang kemudian menjadi Baron Tweedmouth, mengembangkan Golden Retriever di Skotlandia pada abad kesembilan belas."
+    },
+    {
+      "id": "f090",
+      "title": "Sebagian anjing dikembangkan untuk menggembala rusa kutub",
+      "body": "Ras penggembala dikembangkan untuk menggiring ternak, termasuk domba, sapi, dan bahkan rusa kutub."
+    },
+    {
+      "id": "f091",
+      "title": "Serigala tidak benar-benar melolong ke bulan",
+      "body": "Fase bulan tidak memengaruhi lolongan serigala. Serigala melolong untuk berkomunikasi jarak jauh, memanggil kawanan, dan memberi tanda bahaya."
+    },
+    {
+      "id": "f092",
+      "title": "Lolongan serigala menjangkau area yang luas",
+      "body": "Dalam kondisi yang tepat, lolongan serigala bisa terdengar di area seluas hingga 50 mil persegi (sekitar 130 km²)."
+    },
+    {
+      "id": "f093",
+      "title": "Serigala melolong berharmoni, bukan satu nada",
+      "body": "Saat melolong bersama, serigala membuat harmoni, bukan semuanya menyanyikan nada yang sama. Dengan begitu beberapa serigala bisa terdengar seperti jauh lebih banyak."
+    },
+    {
+      "id": "f094",
+      "title": "Koyote menyanyikan salam saat bertemu lagi",
+      "body": "Saat anggota kawanan bertemu lagi, koyote bisa melolong bersama disertai gonggongan melengking. Itu bisa jadi langkah terakhir dari upacara sapaan yang rumit."
+    },
+    {
+      "id": "f095",
+      "title": "Dingo bisa melolong hampir seperti serigala",
+      "body": "Dingo, anjing liar Australia, menempuh jarak jauh dan berkomunikasi lewat lolongan yang mirip lolongan serigala."
+    },
+    {
+      "id": "f096",
+      "title": "Lolongan seekor serigala bisa memicu paduan suara",
+      "body": "Melolong biasanya kegiatan kelompok bagi serigala. Lolongan satu serigala bisa memicu reaksi berantai lolongan serigala lain."
+    },
+    {
+      "id": "f097",
+      "title": "Anjing bisa melolong untuk bilang “Aku di sini”",
+      "body": "Ilmuwan belum sepenuhnya yakin mengapa anjing melolong, tetapi tampaknya itu isyarat sosial. Itu cara anjing berkata “Aku di sini”."
+    },
+    {
+      "id": "f098",
+      "title": "Sebagian anjing melolong bersama sirene",
+      "body": "Suara tinggi dan sendu, seperti sirene atau nada musik tertentu, sering membuat anjing melolong. Mungkin mereka mendengar lolongan dalam suara itu lalu ikut bergabung."
+    },
+    {
+      "id": "f099",
+      "title": "Lolongan bisa menular dari anjing ke anjing",
+      "body": "Seekor anjing bisa melolong di halaman untuk menarik perhatian anjing-anjing sekitar, mungkin sekadar menyapa. Dan itu jelas menular."
+    },
+    {
+      "id": "f100",
+      "title": "Rubah fennec mendinginkan diri lewat telinganya",
+      "body": "Telinga rubah fennec panjangnya 4 sampai 6 inci (sekitar 10 sampai 15 cm). Telinga itu membantu mendengar mangsa di bawah tanah dan melepas kelebihan panas gurun."
+    },
+    {
+      "id": "f101",
+      "title": "Anjing liar Afrika memilih lewat bersin",
+      "body": "Di Delta Okavango, Afrika, kawanan berkumpul sebelum berangkat. Semakin banyak anjing bersin, semakin besar kemungkinan seluruh kawanan berangkat."
+    },
+    {
+      "id": "f102",
+      "title": "Setiap anjing liar Afrika punya pola bulu unik",
+      "body": "Bulu belangnya memadukan bercak merah, hitam, cokelat, putih, dan kuning. Nama ilmiahnya, Lycaon pictus, berarti “serigala yang dilukis”."
+    },
+    {
+      "id": "f103",
+      "title": "Serigala surai bukan kerabat dekat rubah",
+      "body": "Tampangnya seperti rubah, tetapi kekerabatannya tidak dekat. Ia kanid terbesar di Amerika Selatan dengan berat 44 sampai 66 pon (20 sampai 30 kg)."
+    },
+    {
+      "id": "f104",
+      "title": "Kebanyakan rubah kutub berubah putih",
+      "body": "Sekitar 90 persen rubah kutub berjenis putih, yang bulu cokelat musim panasnya berubah putih sepenuhnya. Bulu musim dinginnya juga dua kali lebih panjang daripada bulu musim panas."
+    },
+    {
+      "id": "f105",
+      "title": "Sebagian serigala Kanada berenang antarpulau",
+      "body": "Serigala di pesisir Kanada berenang dari pulau ke pulau. Mereka memakan kepiting, kerang, dan santapan lain di pantai."
+    },
+    {
+      "id": "f106",
+      "title": "Kehamilan anjing betina rata-rata 63 hari",
+      "body": "Anjing betina biasanya melahirkan sekitar 63 hari setelah pembuahan, kira-kira sembilan minggu. Bisa berkisar antara sekitar 58 dan 68 hari."
+    },
+    {
+      "id": "f107",
+      "title": "Satu kelahiran rata-rata sekitar enam anak anjing",
+      "body": "Satu kelahiran adalah sekelompok anak anjing yang lahir bersamaan. Rata-rata, anjing betina melahirkan sekitar enam anak anjing."
+    },
+    {
+      "id": "f108",
+      "title": "Anjing yang lebih besar biasanya beranak lebih banyak",
+      "body": "Ras mini dan kecil rata-rata punya tiga sampai empat anak anjing per kelahiran. Ras besar dan raksasa sekitar tujuh."
+    },
+    {
+      "id": "f109",
+      "title": "Anak anjing baru lahir beratnya 8 sampai 16 ons",
+      "body": "Tak lama setelah lahir, anak anjing biasanya berbobot 8 sampai 16 ons (250 sampai 450 gram), tergantung rasnya."
+    },
+    {
+      "id": "f110",
+      "title": "Anak anjing membuka mata pada hari ke-9 sampai 11",
+      "body": "Anak anjing yang baru lahir belum bisa membuka mata. Mereka membukanya sekitar sembilan sampai sebelas hari setelah lahir, dan awalnya belum melihat sebaik anjing dewasa."
+    },
+    {
+      "id": "f111",
+      "title": "Telinga anak anjing terbuka pada hari ke-13 sampai 17",
+      "body": "Telinga anak anjing tetap tertutup sampai sekitar 13 sampai 17 hari setelah lahir. Setelah itu, anak anjing lebih bersemangat menanggapi suara."
+    },
+    {
+      "id": "f112",
+      "title": "Anak anjing mulai menggonggong pada usia 2 sampai 4 minggu",
+      "body": "Pada usia dua sampai empat minggu, anak anjing biasanya mulai menggeram, mengibaskan ekor, dan menggonggong."
+    },
+    {
+      "id": "f113",
+      "title": "Anak serigala, anjing laut, dan hiu juga disebut pup",
+      "body": "Puppy berarti anak anjing. Kata pup juga bisa dipakai untuk anak serigala, anjing laut, jerapah, marmut, tikus, dan hiu."
+    },
+    {
+      "id": "f114",
+      "title": "Canis Major berarti anjing besar dalam bahasa Latin",
+      "body": "Canis Major adalah rasi bintang yang namanya dalam bahasa Latin berarti anjing yang lebih besar. Canis Minor berarti anjing yang lebih kecil, dan keduanya mengikuti Orion melintasi langit."
+    },
+    {
+      "id": "f115",
+      "title": "Bintang Anjing adalah bintang paling terang di malam hari",
+      "body": "Bintang Anjing adalah Sirius, di rasi Canis Major. Cahayanya hampir dua kali lebih terang daripada Canopus, bintang paling terang berikutnya."
+    },
+    {
+      "id": "f116",
+      "title": "“Dog days” musim panas dinamai dari sebuah bintang",
+      "body": "Bangsa Yunani kuno mengaitkan kembalinya Sirius, Bintang Anjing, dengan masa terpanas di musim panas. Dalam bahasa Inggris, hari-hari panas itu masih disebut “dog days”, hari-hari anjing."
+    },
+    {
+      "id": "f117",
+      "title": "Dog days berarti “hari anak anjing” dalam bahasa Latin",
+      "body": "Ungkapan Inggris dog days berasal dari bahasa Latin dies caniculares, yang secara harfiah berarti “hari-hari anak anjing”."
+    },
+    {
+      "id": "f118",
+      "title": "Anjing adalah shio kesebelas dalam zodiak Tionghoa",
+      "body": "Zodiak Tionghoa adalah siklus hewan 12 tahun, dan Anjing berada di urutan kesebelas. Tahun Anjing antara lain 2018 dan 2030."
+    },
+    {
+      "id": "f119",
+      "title": "Seorang raja Prusia menyebut anjingnya sahabat terbaiknya",
+      "body": "Frederick II dari Prusia menyebut greyhound Italianya, Biche, sahabat terbaiknya. Itu komentar tertulis pertama yang diketahui tentang anjing sebagai sahabat terbaik."
+    },
+    {
+      "id": "f120",
+      "title": "Lukisan batu kuno menunjukkan anjing dengan tali",
+      "body": "Di tempat perlindungan batu Bhimbetka, India, sebuah lukisan berusia sekitar 9.000 tahun menunjukkan seorang pria memegang anjing yang diikat tali."
+    }
+  ]
+}

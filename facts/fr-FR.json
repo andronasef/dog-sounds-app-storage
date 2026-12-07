@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "Les chiens ont 40 fois plus de capteurs d'odeurs",
+      "body": "Le nez d'un chien compte environ quarante fois plus de récepteurs olfactifs que celui d'un humain : de 125 millions à près de 300 millions chez certaines races, comme le chien de Saint-Hubert."
+    },
+    {
+      "id": "f002",
+      "title": "L'odorat occupe un tiers du cerveau du chien",
+      "body": "Chez l'humain, environ 5 % du cerveau sert aux odeurs. Chez le chien, ce chiffre atteint environ 33 %."
+    },
+    {
+      "id": "f003",
+      "title": "Le nez du chien surpasse de loin le nôtre",
+      "body": "L'odorat d'un chien est de 10 000 à 100 000 fois meilleur que le nôtre."
+    },
+    {
+      "id": "f004",
+      "title": "Une truffe humide aide à repérer la direction d'une odeur",
+      "body": "Le bout humide du nez aide le chien à savoir d'où vient l'air, et l'odeur qu'il porte. Des narines mobiles l'aident aussi à trouver la direction d'une piste."
+    },
+    {
+      "id": "f005",
+      "title": "Les chiens commencent à renifler par la narine droite",
+      "body": "Quand un chien renifle, il utilise d'abord seulement la narine droite. Si l'odeur lui est familière, il passe ensuite à la narine gauche."
+    },
+    {
+      "id": "f006",
+      "title": "Les chiens voient moins de couleurs que les humains",
+      "body": "L'œil du chien a deux types de cônes pour les couleurs, celui de l'humain en a trois. Les chiens distinguent le jaune et le bleu, mais le rouge et l'orange leur sont difficiles à voir."
+    },
+    {
+      "id": "f007",
+      "title": "L'œil du chien a un miroir pour la faible lumière",
+      "body": "Une couche réfléchissante derrière la rétine, le tapetum lucidum, renvoie la lumière pour que l'œil puisse l'utiliser une seconde fois. Les humains n'ont pas cette couche."
+    },
+    {
+      "id": "f008",
+      "title": "Certains chiens ont une vue ultra large",
+      "body": "Certaines races à long museau, comme les lévriers, peuvent avoir un champ de vision allant jusqu'à 270 degrés. Les humains voient environ 180 degrés."
+    },
+    {
+      "id": "f009",
+      "title": "Un chien bouge chaque oreille avec plus de 18 muscles",
+      "body": "Dix-huit muscles ou plus peuvent incliner, tourner, relever ou abaisser l'oreille d'un chien, ce qui l'aide à repérer vite d'où vient un son."
+    },
+    {
+      "id": "f010",
+      "title": "Les chiens entendent des sons faibles de très loin",
+      "body": "Un chien peut percevoir des sons très faibles à environ 1 300 pieds (400 m). Un humain n'y arrive qu'à environ 300 pieds (90 m)."
+    },
+    {
+      "id": "f011",
+      "title": "Les chiens entendent des sons plus aigus que nous",
+      "body": "L'ouïe humaine monte jusqu'à environ 13 à 20 kHz. Les chiens entendent jusqu'à environ 45 à 60 kHz, bien au-dessus de la limite de notre ouïe."
+    },
+    {
+      "id": "f012",
+      "title": "Les chiens ont des papilles rien que pour l'eau",
+      "body": "Ces papilles sont au bout de la langue, la partie que le chien recourbe pour laper l'eau. Les humains n'en ont pas."
+    },
+    {
+      "id": "f013",
+      "title": "Les moustaches du chien servent de capteurs",
+      "body": "À la base de chaque moustache se trouvent de nombreuses cellules nerveuses sensibles au toucher. La moindre pression sur ce poil raide déclenche une réaction nerveuse."
+    },
+    {
+      "id": "f014",
+      "title": "Les moustaches sentent un mur avant de le toucher",
+      "body": "Les moustaches détectent aussi de légers changements dans les courants d'air : un chien peut donc savoir que quelque chose est proche bien avant de le toucher."
+    },
+    {
+      "id": "f015",
+      "title": "Les chiens sentent peut-être le champ magnétique terrestre",
+      "body": "Les sens des chiens comprennent la vue, l'ouïe, l'odorat, le goût, le toucher et la magnétoréception. Une étude suggère qu'ils perçoivent de petits changements du champ magnétique terrestre."
+    },
+    {
+      "id": "f016",
+      "title": "Les chiots ont 28 dents de lait",
+      "body": "On les appelle aussi dents de lait, et elles apparaissent environ deux semaines après la naissance. Plus tard, elles tombent pour laisser place aux dents d'adulte."
+    },
+    {
+      "id": "f017",
+      "title": "Un chien adulte a 42 dents",
+      "body": "Cela fait 12 incisives, 4 canines, 16 prémolaires et 10 molaires. Chaque type de dent a son rôle : saisir, couper ou broyer."
+    },
+    {
+      "id": "f018",
+      "title": "Les canines rendent les chiens forts au tir à la corde",
+      "body": "Les quatre canines d'un chien, parfois appelées crocs, servent à tenir fermement les choses. C'est ce qui rend les chiens si bons au tir à la corde."
+    },
+    {
+      "id": "f019",
+      "title": "Les scientifiques pensent que les chiens rêvent comme nous",
+      "body": "Les scientifiques pensent que les chiens rejouent des moments de leur journée en plein sommeil. Ils aboient ou remuent souvent les pattes pendant le sommeil paradoxal, l'étape des rêves."
+    },
+    {
+      "id": "f020",
+      "title": "La queue du chien prolonge sa colonne vertébrale",
+      "body": "La queue d'un chien est une suite de petits os, les vertèbres, entourés de muscles et de peau. Elle l'aide aussi à garder l'équilibre."
+    },
+    {
+      "id": "f021",
+      "title": "Les chiens peuvent dormir la moitié de la journée",
+      "body": "Les chiens passent jusqu'à la moitié de leur journée à dormir, environ 30 % éveillés mais au repos, et seulement environ 20 % actifs."
+    },
+    {
+      "id": "f022",
+      "title": "Le halètement assure l'essentiel du refroidissement du chien",
+      "body": "Quand un chien halète, l'humidité s'évapore de sa langue, de son nez et de ses poumons, ce qui fait baisser sa température. La transpiration ne refroidit presque pas."
+    },
+    {
+      "id": "f023",
+      "title": "Les chiens ont des glandes sudoripares dans les coussinets",
+      "body": "Ces glandes aident à évacuer la chaleur quand le chien a chaud, d'où les traces de pattes humides les jours chauds. Le halètement reste le principal moyen de refroidissement."
+    },
+    {
+      "id": "f024",
+      "title": "Les chiens ont aussi un nombril",
+      "body": "Le nombril d'un chien est une minuscule cicatrice plate cachée sous le poil. Elle se forme là où le cordon ombilical était attaché avant la naissance."
+    },
+    {
+      "id": "f025",
+      "title": "Certains chiens portent un pelage à deux couches",
+      "body": "Un poil de couverture raide repousse l'eau et la saleté. Un sous-poil doux isole. Les chiens qui ont les deux couches ont un double pelage."
+    },
+    {
+      "id": "f026",
+      "title": "Les chiots dalmatiens naissent tout blancs",
+      "body": "Leurs premières taches apparaissent généralement en 10 jours, et les taches continuent de se former jusqu'à l'âge d'environ 18 mois."
+    },
+    {
+      "id": "f027",
+      "title": "Les pattes du labrador sont entièrement palmées",
+      "body": "Des pattes palmées, une queue de loutre et un pelage imperméable aident le labrador à nager."
+    },
+    {
+      "id": "f028",
+      "title": "Les coussinets des chiens ont un économiseur de chaleur",
+      "body": "Quand les coussinets sont exposés au froid, une adaptation du système sanguin renvoie la chaleur vers le corps, ce qui aide à limiter la perte de chaleur."
+    },
+    {
+      "id": "f029",
+      "title": "Les chiens n'ont pas la clavicule des humains",
+      "body": "Les os de l'épaule du chien ne sont pas reliés par une clavicule comme les nôtres, ce qui permet une foulée plus longue pour courir et bondir."
+    },
+    {
+      "id": "f030",
+      "title": "Les chiens existent dans une énorme variété de tailles",
+      "body": "Un chihuahua pèse de 0,5 à 3 kg (1,1 à 6,6 livres). Un dogue allemand pèse de 50 à 79 kg (110 à 174 livres)."
+    },
+    {
+      "id": "f031",
+      "title": "Une queue qui remue peut exprimer bien des émotions",
+      "body": "Un remuement n'est pas toujours un joyeux bonjour. Un mouvement lent peut montrer qu'un chien hésite, tandis qu'un mouvement énergique avec une révérence de jeu peut être un salut amical."
+    },
+    {
+      "id": "f032",
+      "title": "Un chien devine la taille d'un autre à son grognement",
+      "body": "Une étude a montré que les chiens devinent la taille d'un autre chien rien qu'en écoutant son grognement. Dans le test, 20 chiens sur 24 ont regardé d'abord l'image du chien de la bonne taille."
+    },
+    {
+      "id": "f033",
+      "title": "La révérence de jeu veut dire : on joue !",
+      "body": "Le chien s'incline, l'arrière en l'air et les pattes avant au sol, pour dire qu'il veut jouer. Il signale aussi à l'autre chien que la suite n'est que du jeu."
+    },
+    {
+      "id": "f034",
+      "title": "Le halètement de jeu a un nom : le rire du chien",
+      "body": "Des chercheurs ont observé que les chiens font un halètement spécial et soufflé pendant le jeu, et l'ont appelé le rire du chien. Les autres chiens qui l'entendaient répondaient par une révérence, des remuements ou une poursuite."
+    },
+    {
+      "id": "f035",
+      "title": "Un éternuement de jeu peut vouloir dire « je joue »",
+      "body": "Les éternuements de jeu ne sont pas de vrais éternuements. Ce sont des souffles d'air qui surviennent souvent pendant le jeu et montrent que le chien joue, sans agressivité."
+    },
+    {
+      "id": "f036",
+      "title": "Un chien distingue un grognement de jeu d'un avertissement",
+      "body": "Des chercheurs ont diffusé des grognements enregistrés près d'un os. Les chiens restaient à l'écart de l'os pendant les grognements d'avertissement, mais le prenaient pendant les grognements de jeu."
+    },
+    {
+      "id": "f037",
+      "title": "Un gémissement peut être joyeux, pas seulement inquiet",
+      "body": "Les gémissements signalent souvent de la détresse, mais les chiens gémissent aussi d'excitation. Un gémissement inquiet monte en fin de son, alors qu'un gémissement excité descend ou reste stable."
+    },
+    {
+      "id": "f038",
+      "title": "Le soupir d'un chien peut montrer qu'il est content",
+      "body": "Quand un chien se couche, la tête sur les pattes, et soupire les yeux mi-clos, il montre son plaisir. Un soupir les yeux grands ouverts peut montrer de la déception."
+    },
+    {
+      "id": "f039",
+      "title": "Les chiens bâillent quand ils sont fatigués ou stressés",
+      "body": "Comme les humains, les chiens bâillent quand ils ont sommeil. Ils bâillent aussi quand ils sont stressés : un bâillement ne veut donc pas toujours dire fatigue."
+    },
+    {
+      "id": "f040",
+      "title": "Une queue qui remue peut jouer le rôle d'un sourire",
+      "body": "Les yeux des chiens sont très sensibles au mouvement, donc une queue en mouvement se voit facilement. Un remuement peut servir de sourire, de salut poli ou de signe de tête."
+    },
+    {
+      "id": "f041",
+      "title": "Les aboiements ont des sens différents",
+      "body": "Un aboiement rapide de ton moyen peut être une alerte, un ou deux aboiements courts et secs un bonjour, et un aboiement haché une invitation à jouer."
+    },
+    {
+      "id": "f042",
+      "title": "Les chiens attirent l'attention avant d'inviter à jouer",
+      "body": "Une étude a montré que les chiens n'envoyaient des signaux de jeu que si leur partenaire était attentif. Si le partenaire était distrait, le chien essayait d'abord d'attirer son attention."
+    },
+    {
+      "id": "f043",
+      "title": "Les chiens distinguent un rire d'un pleur",
+      "body": "Des chercheurs ont constaté que les chiens distinguent le son d'un rire de celui d'un pleur, rien que par l'ouïe. Les sons négatifs les perturbent plus que les sons joyeux."
+    },
+    {
+      "id": "f044",
+      "title": "Un chien peut entendre « assis » et « assit » pareil",
+      "body": "Dans une étude, les chiens ne remarquaient pas les petites différences entre des mots qui se ressemblent, un peu comme les bébés jusqu'à environ 14 mois. Ils écoutent quand même ce que disent les gens."
+    },
+    {
+      "id": "f045",
+      "title": "Les chiens prêtent plus attention au langage bébé",
+      "body": "Dans une étude de l'université de York, les chiens regardaient et s'asseyaient près de la personne qui parlait de friandises et de promenades d'une voix aiguë et chantante. La voix seule ne suffisait pas."
+    },
+    {
+      "id": "f046",
+      "title": "Un border collie connaissait 1 022 jouets par leur nom",
+      "body": "Chaser, une border collie, pouvait retrouver 1 022 jouets quand on les lui demandait par leur nom. On dit qu'elle avait la plus grande mémoire testée chez un animal non humain."
+    },
+    {
+      "id": "f047",
+      "title": "Un chien nommé Rico connaissait plus de 200 mots",
+      "body": "Des scientifiques ont testé un border collie nommé Rico, dont les maîtres disaient qu'il connaissait plus de 200 mots. Il rapportait le bon objet environ 37 fois sur 40."
+    },
+    {
+      "id": "f048",
+      "title": "Certains chiens devinent de nouveaux mots par élimination",
+      "body": "On a demandé à Rico un jouet avec un mot qu'il n'avait jamais entendu. Il a rapporté l'unique jouet nouveau parmi sept jouets connus, apparemment par élimination."
+    },
+    {
+      "id": "f049",
+      "title": "Certains chiens retiennent le nom d'un jouet en 4 essais",
+      "body": "Dans une étude universitaire, six chiens ont appris chacun 10 à 12 noms de jouets en une semaine. Certains ont retenu un nom après seulement quatre répétitions."
+    },
+    {
+      "id": "f050",
+      "title": "Les chiens suivent très bien un geste du doigt",
+      "body": "Dans un test, une personne montrait dans lequel de deux seaux se cachait une récompense, en pointant, en tapotant ou en regardant. Les chiens ont fait mieux que les chimpanzés, les loups et les bébés."
+    },
+    {
+      "id": "f051",
+      "title": "Les chiots apprennent plus vite en regardant un chien",
+      "body": "Des chiots teckels devaient tirer sur un ruban pour obtenir une récompense dans un chariot. Ceux qui avaient d'abord vu un chien expérimenté l'ont appris 15 fois plus vite que ceux laissés seuls."
+    },
+    {
+      "id": "f052",
+      "title": "Croiser le regard d'un chien peut libérer de l'ocytocine",
+      "body": "L'ocytocine est une hormone liée à l'amour et à la confiance. Selon des chercheurs, regarder un chien dans les yeux peut en libérer chez la personne comme chez le chien."
+    },
+    {
+      "id": "f053",
+      "title": "Pour beaucoup de chiens, un compliment vaut une friandise",
+      "body": "Dans une étude d'imagerie cérébrale sur 15 chiens de compagnie, la plupart montraient la même réaction du cerveau en attendant un compliment ou de la nourriture. Quatre chiens préféraient même les compliments."
+    },
+    {
+      "id": "f054",
+      "title": "Des chiens vont vers une personne en pleurs, maître ou non",
+      "body": "Dans une étude sur 18 chiens, la plupart sont allés vers une personne qui faisait semblant de pleurer, que ce soit leur maître ou un inconnu. Les chercheurs y ont vu un comportement attentionné."
+    },
+    {
+      "id": "f055",
+      "title": "Le cerveau des chiens s'active devant les sourires humains",
+      "body": "Sur des images cérébrales de huit chiens, les visages joyeux ont augmenté l'activité des zones liées à la réflexion et à la récompense. Selon les scientifiques, les visages heureux comptent beaucoup pour les chiens."
+    },
+    {
+      "id": "f056",
+      "title": "Les chiens peuvent attraper le bâillement d'une personne",
+      "body": "Dans une étude de l'université de Londres, 21 chiens sur 29 ont bâillé quand un inconnu bâillait devant eux. Ils ne bâillaient pas quand l'inconnu se contentait d'ouvrir la bouche."
+    },
+    {
+      "id": "f057",
+      "title": "Les chiens explorent plus quand leur humain est proche",
+      "body": "Les chiens explorent plus librement de nouveaux objets quand la personne qui s'occupe d'eux est près. Les psychologues pensent que le lien chien-humain ressemble à celui entre un adulte et un bébé."
+    },
+    {
+      "id": "f058",
+      "title": "Les chiens imitent leurs expressions pendant le jeu",
+      "body": "On a vu des chiens imiter les expressions du visage de l'autre pendant le jeu. Les séances de jeu duraient plus longtemps quand les chiens s'imitaient ainsi."
+    },
+    {
+      "id": "f059",
+      "title": "Un chien inquiet le montre d'abord par des signaux discrets",
+      "body": "Un chien inquiet « chuchote » souvent d'abord ses émotions par de petits signaux : se lécher les babines, rentrer la queue ou s'éloigner. Selon Dogs Trust, les chiens cherchent à éviter les conflits."
+    },
+    {
+      "id": "f060",
+      "title": "Les chiens reconnaissent peut-être leur propre odeur",
+      "body": "Les chiens ne se reconnaissent pas dans un miroir. Mais lors d'un test d'odorat, ils ont remarqué que leur propre odeur avait été modifiée. Les scientifiques débattent encore de ce que cela signifie."
+    },
+    {
+      "id": "f061",
+      "title": "Le chien fut le premier animal domestiqué",
+      "body": "Le chien est la première espèce domestiquée par les humains, il y a plus de 14 000 ans. C'était avant les débuts de l'agriculture."
+    },
+    {
+      "id": "f062",
+      "title": "Les chiens et les loups ont un ancêtre commun",
+      "body": "Les chiens ne descendent pas des loups gris d'aujourd'hui. Les chiens et le loup gris actuel ont un ancêtre commun."
+    },
+    {
+      "id": "f063",
+      "title": "Des chiens de traîneau ont porté des médicaments à Nome",
+      "body": "En 1925, 20 mushers et environ 150 chiens de traîneau se sont relayés pour porter des médicaments sur 674 miles (1 085 km) à travers l'Alaska en 5 jours et demi. Cela a sauvé la ville de Nome."
+    },
+    {
+      "id": "f064",
+      "title": "Les Romains avaient des panneaux « attention au chien »",
+      "body": "Une mosaïque de la maison du Poète tragique, à Pompéi en Italie, datant du Ier siècle apr. J.-C., porte la légende cave canem, un avertissement : attention au chien."
+    },
+    {
+      "id": "f065",
+      "title": "L'école Seeing Eye a ouvert en 1929",
+      "body": "The Seeing Eye, une école de chiens guides, a été cofondée en 1929 à Nashville, dans le Tennessee. En 1931, elle a déménagé dans le New Jersey."
+    },
+    {
+      "id": "f066",
+      "title": "Les chiens d'assistance auditive signalent les sons",
+      "body": "Les chiens d'assistance auditive aident les personnes sourdes ou malentendantes. Ils les alertent de sons comme les sonnettes, les détecteurs de fumée, les téléphones et les réveils."
+    },
+    {
+      "id": "f067",
+      "title": "Les chiens de thérapie apportent du réconfort",
+      "body": "Les chiens de thérapie sont dressés à donner de l'affection, du réconfort et du soutien. On peut les rencontrer dans des lieux comme les hôpitaux, les écoles et les bibliothèques."
+    },
+    {
+      "id": "f068",
+      "title": "Les chiens policiers s'appellent des K-9",
+      "body": "K-9 est une abréviation du mot anglais canine, écrite pour qu'elle se prononce pareil. Les chiens policiers sont dressés pour aider les policiers."
+    },
+    {
+      "id": "f069",
+      "title": "Certains chiens vivent avec le troupeau qu'ils gardent",
+      "body": "Les chiens de protection des troupeaux restent avec les animaux qu'ils protègent, comme membres à plein temps du troupeau. Ils se fondent dans le groupe et guettent les intrus."
+    },
+    {
+      "id": "f070",
+      "title": "Les huskies ont d'abord été élevés par les Tchouktches",
+      "body": "Le peuple tchouktche de Sibérie orientale a développé le husky sibérien. Les huskies ont été amenés à Nome, en Alaska, en 1908 pour servir de chiens de traîneau."
+    },
+    {
+      "id": "f071",
+      "title": "Le border collie doit son nom à une frontière",
+      "body": "Le nom de la race vient de son lieu d'origine probable, le long de la frontière entre l'Angleterre et l'Écosse. Il est surtout gardé comme chien de berger ou comme compagnon."
+    },
+    {
+      "id": "f072",
+      "title": "Des chiens renifleurs trouvent truffes et punaises de lit",
+      "body": "Les chiens de détection peuvent être dressés à repérer de nombreuses choses, comme les truffes, les termites, les moisissures et les punaises de lit."
+    },
+    {
+      "id": "f073",
+      "title": "Le lagotto romagnolo chasse les truffes",
+      "body": "Cette race est née dans les marais du delta du Pô. Quand les zones humides ont été asséchées, on l'a utilisée de plus en plus pour chasser les truffes."
+    },
+    {
+      "id": "f074",
+      "title": "Les terre-neuve ont les pattes palmées",
+      "body": "Les terre-neuve ont des pattes palmées et un épais double pelage. Ils ont été élevés comme chiens de travail pour les pêcheurs et excellent au sauvetage dans l'eau."
+    },
+    {
+      "id": "f075",
+      "title": "Les labradors descendent des chiens de Terre-Neuve",
+      "body": "Les labradors retrievers ont été créés au Royaume-Uni à partir des chiens d'eau de Saint-Jean de Terre-Neuve. La race porte le nom de la région du Labrador."
+    },
+    {
+      "id": "f076",
+      "title": "Teckel veut dire chien de blaireau",
+      "body": "Le nom allemand réunit Dachs, blaireau, et Hund, chien. Les teckels ont été élevés pour chasser les blaireaux et d'autres animaux qui vivent dans des terriers."
+    },
+    {
+      "id": "f077",
+      "title": "Corgi veut dire chien nain en gallois",
+      "body": "Corgi signifie chien nain en gallois. Le corgi gallois de Pembroke est une race de bouvier du Pembrokeshire, au pays de Galles."
+    },
+    {
+      "id": "f078",
+      "title": "Les samoyèdes sont surnommés les chiens souriants",
+      "body": "L'expression attentive et joyeuse du samoyède lui a valu les surnoms de Sammie smile et de chien souriant."
+    },
+    {
+      "id": "f079",
+      "title": "Le chihuahua est la plus petite race",
+      "body": "Le chihuahua, une race mexicaine, est la plus petite race de chien reconnue au monde."
+    },
+    {
+      "id": "f080",
+      "title": "Le chihuahua est un symbole national du Mexique",
+      "body": "Le chihuahua est un symbole national du Mexique. Sa lignée remonte aux anciens royaumes de l'époque précolombienne."
+    },
+    {
+      "id": "f081",
+      "title": "Le dogue allemand est une race allemande",
+      "body": "Malgré son nom, le dogue allemand vient d'Allemagne. En 1878, un comité de Berlin l'a nommé Deutsche Dogge, ou mastiff allemand."
+    },
+    {
+      "id": "f082",
+      "title": "Les ridgebacks ont une crête de poils à rebrousse-poil",
+      "body": "La marque de fabrique du rhodesian ridgeback est une crête, ou bande de poils, sur son dos, qui pousse à rebrousse-poil."
+    },
+    {
+      "id": "f083",
+      "title": "Les caniches sont une race de chiens d'eau",
+      "body": "Les caniches sont des chiens d'eau. La race s'appelle Pudel en allemand et Caniche en français."
+    },
+    {
+      "id": "f084",
+      "title": "Les loulous de Poméranie ont rapetissé sous Victoria",
+      "body": "La reine Victoria possédait un loulou de Poméranie très petit, et les plus petits sont devenus à la mode. De son vivant, la taille de la race a diminué de moitié."
+    },
+    {
+      "id": "f085",
+      "title": "Le lundehund a six doigts",
+      "body": "Le lundehund norvégien a six doigts, qui l'aident à s'agripper aux falaises où la race a été élevée."
+    },
+    {
+      "id": "f086",
+      "title": "L'alaskan malamute est le chien officiel de l'Alaska",
+      "body": "L'alaskan malamute est le chien officiel de l'Alaska. Il a d'abord été élevé pour sa force et son endurance, pour tirer de lourdes charges comme chien de traîneau."
+    },
+    {
+      "id": "f087",
+      "title": "Le concours canin de Westminster a débuté en 1877",
+      "body": "Le Westminster Kennel Club Dog Show a lieu chaque année dans la région de New York. Le premier s'est tenu en 1877."
+    },
+    {
+      "id": "f088",
+      "title": "La course de traîneaux Iditarod a débuté en 1973",
+      "body": "L'Iditarod est une course de chiens de traîneau en Alaska, d'Anchorage à Nome. Elle a été créée en 1973."
+    },
+    {
+      "id": "f089",
+      "title": "Les golden retrievers sont nés en Écosse",
+      "body": "Sir Dudley Marjoribanks, plus tard baron Tweedmouth, a créé le golden retriever en Écosse au dix-neuvième siècle."
+    },
+    {
+      "id": "f090",
+      "title": "Certains chiens ont été élevés pour mener des rennes",
+      "body": "Les races de berger ont été créées pour déplacer du bétail, notamment des moutons, des vaches et même des rennes."
+    },
+    {
+      "id": "f091",
+      "title": "Les loups ne hurlent pas vraiment à la lune",
+      "body": "Les phases de la lune n'influencent pas les hurlements des loups. Les loups hurlent pour communiquer à longue distance, rassembler la meute et donner l'alerte."
+    },
+    {
+      "id": "f092",
+      "title": "Un hurlement de loup porte sur une zone immense",
+      "body": "Dans les bonnes conditions, un hurlement de loup s'entend sur une zone allant jusqu'à 50 miles carrés (environ 130 km²)."
+    },
+    {
+      "id": "f093",
+      "title": "Les loups hurlent en harmonie, pas sur une seule note",
+      "body": "Quand des loups hurlent ensemble, ils font des harmonies au lieu de chanter tous la même note. Quelques loups peuvent ainsi sembler bien plus nombreux."
+    },
+    {
+      "id": "f094",
+      "title": "Les coyotes chantent un salut quand ils se retrouvent",
+      "body": "Quand des membres de la meute se retrouvent, les coyotes peuvent lancer un hurlement de groupe en jappements. Ce peut être la dernière étape d'une cérémonie de salutation complexe."
+    },
+    {
+      "id": "f095",
+      "title": "Les dingos peuvent hurler comme des loups",
+      "body": "Les dingos, chiens sauvages d'Australie, parcourent de grandes distances et communiquent par des hurlements proches de ceux des loups."
+    },
+    {
+      "id": "f096",
+      "title": "Le hurlement d'un loup peut déclencher tout un chœur",
+      "body": "Le hurlement des loups est souvent une activité de groupe. Le hurlement d'un loup peut déclencher une réaction en chaîne chez les autres loups."
+    },
+    {
+      "id": "f097",
+      "title": "Un chien peut hurler pour dire « Je suis là »",
+      "body": "Les scientifiques ne savent pas tout à fait pourquoi les chiens hurlent, mais cela semble être un signal social. C'est la façon qu'a un chien de dire « Je suis là »."
+    },
+    {
+      "id": "f098",
+      "title": "Certains chiens hurlent avec les sirènes",
+      "body": "Les sons aigus et plaintifs, comme les sirènes ou certaines notes de musique, font souvent hurler les chiens. Ils y entendent peut-être un hurlement et se joignent au chœur."
+    },
+    {
+      "id": "f099",
+      "title": "Les hurlements peuvent passer d'un chien à l'autre",
+      "body": "Un chien peut hurler dans le jardin pour attirer l'attention des chiens du quartier, peut-être juste pour dire bonjour. Et c'est certainement contagieux."
+    },
+    {
+      "id": "f100",
+      "title": "Les fennecs se servent de leurs oreilles pour se rafraîchir",
+      "body": "Les oreilles d'un fennec mesurent de 4 à 6 pouces (environ 10 à 15 cm). Elles l'aident à entendre ses proies sous terre et laissent s'échapper l'excès de chaleur du désert."
+    },
+    {
+      "id": "f101",
+      "title": "Les lycaons votent en éternuant",
+      "body": "Dans le delta de l'Okavango, en Afrique, les meutes se rassemblent avant de partir. Plus il y a de chiens qui éternuent, plus la meute entière a de chances de partir."
+    },
+    {
+      "id": "f102",
+      "title": "Chaque lycaon a un pelage unique",
+      "body": "Leur pelage tacheté mêle des taches rouges, noires, marron, blanches et jaunes. Le nom scientifique, Lycaon pictus, signifie « loup peint »."
+    },
+    {
+      "id": "f103",
+      "title": "Le loup à crinière n'est pas un proche cousin des renards",
+      "body": "Il ressemble à un renard, mais n'est pas de la famille proche des renards. C'est le plus grand canidé d'Amérique du Sud et il pèse de 20 à 30 kg (44 à 66 livres)."
+    },
+    {
+      "id": "f104",
+      "title": "La plupart des renards arctiques deviennent blancs l'hiver",
+      "body": "Environ 90 % des renards arctiques sont du type blanc, dont le pelage brun d'été devient entièrement blanc. Leur pelage d'hiver est aussi deux fois plus long que celui d'été."
+    },
+    {
+      "id": "f105",
+      "title": "Certains loups du Canada nagent d'île en île",
+      "body": "Les loups de la côte du Canada nagent d'île en île. Ils mangent des crabes, des palourdes et d'autres petits morceaux le long de la plage."
+    },
+    {
+      "id": "f106",
+      "title": "La gestation d'une chienne dure en moyenne 63 jours",
+      "body": "Les chiennes mettent généralement bas environ 63 jours après la fécondation, soit environ neuf semaines. Cela peut varier d'environ 58 à 68 jours."
+    },
+    {
+      "id": "f107",
+      "title": "Une portée moyenne compte environ six chiots",
+      "body": "Une portée est le groupe de chiots nés ensemble. En moyenne, une portée de chiens compte environ six chiots."
+    },
+    {
+      "id": "f108",
+      "title": "Les gros chiens ont généralement des portées plus grandes",
+      "body": "Les races miniatures et petites ont en moyenne trois à quatre chiots par portée. Les grandes et géantes en ont en moyenne environ sept."
+    },
+    {
+      "id": "f109",
+      "title": "Un chiot nouveau-né pèse environ 8 à 16 onces",
+      "body": "Peu après la naissance, un chiot pèse généralement de 8 à 16 onces (250 à 450 grammes), selon sa race."
+    },
+    {
+      "id": "f110",
+      "title": "Les chiots ouvrent les yeux à 9 à 11 jours",
+      "body": "Les chiots nouveau-nés ne peuvent pas ouvrir les yeux. Ils les ouvrent environ neuf à onze jours après la naissance, et au début ils ne voient pas aussi bien que les chiens adultes."
+    },
+    {
+      "id": "f111",
+      "title": "Les oreilles des chiots s'ouvrent à 13 à 17 jours",
+      "body": "Les oreilles d'un chiot restent fermées jusqu'à environ 13 à 17 jours après la naissance. Ensuite, les chiots réagissent plus activement aux sons."
+    },
+    {
+      "id": "f112",
+      "title": "Les chiots commencent à aboyer entre deux et quatre semaines",
+      "body": "Entre deux et quatre semaines, les chiots commencent généralement à grogner, à remuer la queue et à aboyer."
+    },
+    {
+      "id": "f113",
+      "title": "Les jeunes loups, phoques et requins sont aussi des « pups »",
+      "body": "En anglais, puppy désigne un jeune chien. Le mot pup s'emploie aussi pour les petits des loups, des phoques, des girafes, des cochons d'Inde, des rats et des requins."
+    },
+    {
+      "id": "f114",
+      "title": "Canis Major veut dire « grand chien » en latin",
+      "body": "Canis Major est une constellation dont le nom signifie « grand chien » en latin. Canis Minor veut dire « petit chien », et les deux suivent Orion dans le ciel."
+    },
+    {
+      "id": "f115",
+      "title": "L'étoile du Chien est l'étoile la plus brillante de la nuit",
+      "body": "L'étoile du Chien est Sirius, dans la constellation du Grand Chien. Elle est presque deux fois plus brillante que Canopus, la deuxième étoile la plus brillante."
+    },
+    {
+      "id": "f116",
+      "title": "La canicule doit son nom à une étoile",
+      "body": "Les Grecs de l'Antiquité associaient le retour de Sirius, l'étoile du Chien, à la période la plus chaude de l'été. Nous appelons encore ces jours chauds la canicule."
+    },
+    {
+      "id": "f117",
+      "title": "Dog days : en latin, les jours des chiots",
+      "body": "L'expression anglaise dog days vient du latin dies caniculares, qui signifie littéralement « les jours des chiots »."
+    },
+    {
+      "id": "f118",
+      "title": "Le Chien est le onzième signe du zodiaque chinois",
+      "body": "Le zodiaque chinois est un cycle de 12 ans d'animaux, et le Chien est le onzième. Parmi les années du Chien : 2018 et 2030."
+    },
+    {
+      "id": "f119",
+      "title": "Un roi de Prusse appelait son chien son meilleur ami",
+      "body": "Frédéric II de Prusse appelait son lévrier italien, Biche, son meilleur ami. C'est la première remarque connue sur un chien comme meilleur ami."
+    },
+    {
+      "id": "f120",
+      "title": "Une peinture rupestre ancienne montre un chien en laisse",
+      "body": "Dans les abris sous roche de Bhimbetka, en Inde, une peinture estimée à 9 000 ans montre un homme tenant un chien en laisse."
+    }
+  ]
+}

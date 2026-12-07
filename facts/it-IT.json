@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "I cani hanno 40 volte più recettori dell'olfatto",
+      "body": "Il naso di un cane ha circa quaranta volte più recettori sensibili agli odori di quello di una persona: da circa 125 milioni a quasi 300 milioni in alcune razze, come il bloodhound."
+    },
+    {
+      "id": "f002",
+      "title": "L'olfatto occupa un terzo del cervello del cane",
+      "body": "Nelle persone circa il 5 percento del cervello serve per gli odori. Nei cani la cifra è circa il 33 percento."
+    },
+    {
+      "id": "f003",
+      "title": "Il naso del cane è molto meglio del nostro",
+      "body": "L'olfatto di un cane è da 10.000 a 100.000 volte migliore del nostro."
+    },
+    {
+      "id": "f004",
+      "title": "Il naso umido aiuta a capire da dove viene l'odore",
+      "body": "La punta umida del naso aiuta il cane a capire in che direzione si muove l'aria e l'odore che porta. Anche le narici mobili aiutano a trovare la direzione di un odore."
+    },
+    {
+      "id": "f005",
+      "title": "I cani iniziano ad annusare con la narice destra",
+      "body": "Quando annusano, i cani iniziano usando solo la narice destra. Se l'odore è familiare, cominciano poi a usare anche la sinistra."
+    },
+    {
+      "id": "f006",
+      "title": "I cani vedono meno colori delle persone",
+      "body": "L'occhio del cane ha due tipi di coni per i colori, quello umano ne ha tre. I cani distinguono il giallo e il blu, ma per loro rosso e arancione sono difficili da vedere."
+    },
+    {
+      "id": "f007",
+      "title": "Gli occhi dei cani hanno uno specchio per la poca luce",
+      "body": "Uno strato riflettente dietro la retina, il tapetum lucidum, rimanda indietro la luce così l'occhio ha una seconda possibilità di usarla. Le persone non hanno questo strato."
+    },
+    {
+      "id": "f008",
+      "title": "Alcuni cani hanno una vista panoramica",
+      "body": "Alcune razze dal muso lungo, come i levrieri, possono avere un campo visivo fino a 270 gradi. Le persone vedono circa 180 gradi."
+    },
+    {
+      "id": "f009",
+      "title": "I cani muovono ogni orecchio con più di 18 muscoli",
+      "body": "Diciotto o più muscoli possono inclinare, ruotare, alzare o abbassare l'orecchio di un cane, e così il cane capisce subito da dove arriva un suono."
+    },
+    {
+      "id": "f010",
+      "title": "I cani sentono suoni deboli da lontano",
+      "body": "Un cane può percepire suoni molto bassi da circa 1.300 ft (circa 400 m) di distanza. Una persona ci riesce solo da circa 300 ft (circa 90 m)."
+    },
+    {
+      "id": "f011",
+      "title": "I cani sentono suoni più acuti dei nostri",
+      "body": "L'udito umano arriva fino a circa 13-20 kHz. I cani sentono fino a circa 45-60 kHz, molto sopra il limite del nostro udito."
+    },
+    {
+      "id": "f012",
+      "title": "I cani hanno papille gustative solo per l'acqua",
+      "body": "Si trovano sulla punta della lingua, la parte che il cane arrotola per bere. Le persone non le hanno."
+    },
+    {
+      "id": "f013",
+      "title": "I baffi del cane funzionano come antenne",
+      "body": "Alla base di ogni baffo ci sono molte cellule nervose sensibili al tatto. Anche la minima pressione sul pelo rigido fa scattare una risposta nervosa."
+    },
+    {
+      "id": "f014",
+      "title": "I baffi sentono un muro prima di toccarlo",
+      "body": "I baffi registrano anche piccoli cambiamenti nelle correnti d'aria, così il cane capisce che qualcosa è vicino molto prima di toccarlo."
+    },
+    {
+      "id": "f015",
+      "title": "I cani forse sentono il campo magnetico terrestre",
+      "body": "I sensi dei cani comprendono vista, udito, olfatto, gusto, tatto e magnetocezione. Uno studio suggerisce che possano percepire piccoli cambiamenti nel campo magnetico terrestre."
+    },
+    {
+      "id": "f016",
+      "title": "I cuccioli hanno 28 denti da latte",
+      "body": "Sono detti anche denti decidui e iniziano a comparire circa due settimane dopo la nascita. Poi cadono per far posto ai denti da adulto."
+    },
+    {
+      "id": "f017",
+      "title": "Un cane adulto ha 42 denti",
+      "body": "Sono 12 incisivi, 4 canini, 16 premolari e 10 molari. Ogni tipo di dente ha il suo compito, come afferrare, tagliare o macinare."
+    },
+    {
+      "id": "f018",
+      "title": "I canini rendono i cani bravi nel tira e molla",
+      "body": "I quattro canini di un cane, a volte chiamati zanne, servono per tenere saldo ciò che afferra. Per questo i cani sono così bravi nel tira e molla."
+    },
+    {
+      "id": "f019",
+      "title": "Gli scienziati pensano che i cani sognino come noi",
+      "body": "Gli scienziati pensano che i cani rivivano momenti della loro giornata mentre dormono profondamente. Nel sonno REM, la fase dei sogni, spesso abbaiano o hanno scatti nelle zampe."
+    },
+    {
+      "id": "f020",
+      "title": "La coda del cane è la fine della colonna vertebrale",
+      "body": "La coda di un cane è una fila di piccole ossa dette vertebre, avvolte da muscoli e pelle. Aiuta anche il cane a mantenere l'equilibrio."
+    },
+    {
+      "id": "f021",
+      "title": "I cani possono dormire metà giornata",
+      "body": "I cani tendono a passare fino alla metà della giornata a dormire, circa il 30 percento svegli ma rilassati e solo circa il 20 percento attivi."
+    },
+    {
+      "id": "f022",
+      "title": "L'ansimare fa la maggior parte del raffreddamento",
+      "body": "Quando un cane ansima, l'umidità evapora da lingua, naso e polmoni e abbassa la temperatura del corpo. Il sudore contribuisce pochissimo al raffreddamento."
+    },
+    {
+      "id": "f023",
+      "title": "I cani sudano dai cuscinetti delle zampe",
+      "body": "Le ghiandole aiutano a disperdere il calore quando il cane ha caldo, ed è per questo che nei giorni caldi puoi vedere impronte umide. Ma a raffreddare è soprattutto l'ansimare."
+    },
+    {
+      "id": "f024",
+      "title": "Anche i cani hanno l'ombelico",
+      "body": "L'ombelico di un cane è una minuscola cicatrice piatta nascosta sotto il pelo. Si forma dove era attaccato il cordone ombelicale prima della nascita."
+    },
+    {
+      "id": "f025",
+      "title": "Alcuni cani hanno un mantello a due strati",
+      "body": "Uno strato esterno di peli rigidi respinge acqua e sporco. Un sottopelo morbido isola dal freddo. I cani con entrambi gli strati hanno il doppio mantello."
+    },
+    {
+      "id": "f026",
+      "title": "I cuccioli di dalmata nascono tutti bianchi",
+      "body": "Le prime macchie di solito compaiono entro 10 giorni e continuano a svilupparsi finché il cane ha circa 18 mesi."
+    },
+    {
+      "id": "f027",
+      "title": "I labrador hanno le zampe completamente palmate",
+      "body": "Le zampe palmate, una coda simile a quella della lontra e il mantello impermeabile aiutano il labrador a nuotare."
+    },
+    {
+      "id": "f028",
+      "title": "I cuscinetti delle zampe risparmiano calore",
+      "body": "Quando i cuscinetti sono esposti al freddo, un adattamento del sistema sanguigno rimanda il calore nel corpo, e questo aiuta a evitare la perdita di calore."
+    },
+    {
+      "id": "f029",
+      "title": "I cani non hanno la clavicola delle persone",
+      "body": "Le ossa della spalla del cane non sono collegate da una clavicola come le nostre, e questo permette una falcata più lunga per correre e saltare."
+    },
+    {
+      "id": "f030",
+      "title": "I cani hanno taglie molto diverse",
+      "body": "Un chihuahua pesa da 1,1 a 6,6 lb (da 0,5 a 3 kg). Un alano pesa da 110 a 174 lb (da 50 a 79 kg)."
+    },
+    {
+      "id": "f031",
+      "title": "Scodinzolare può voler dire tante emozioni",
+      "body": "Scodinzolare non è sempre un saluto felice. Una scodinzolata lenta può voler dire che il cane è insicuro, mentre una energica con l'inchino di gioco può essere un saluto amichevole."
+    },
+    {
+      "id": "f032",
+      "title": "I cani capiscono la taglia di un cane dal ringhio",
+      "body": "Uno studio ha scoperto che i cani capiscono quanto è grosso un altro cane solo ascoltando il suo ringhio. Nel test, 20 cani su 24 hanno guardato per prima la foto del cane della taglia giusta."
+    },
+    {
+      "id": "f033",
+      "title": "L'inchino di gioco vuol dire: giochiamo!",
+      "body": "Il cane si inchina con il sedere in alto e le zampe davanti basse per dire che vuole giocare. Fa capire all'altro cane che tutto quello che segue è solo un gioco."
+    },
+    {
+      "id": "f034",
+      "title": "L'ansimare di gioco ha un nome: la risata del cane",
+      "body": "I ricercatori hanno scoperto che i cani fanno uno speciale ansimare soffiato durante il gioco e l'hanno chiamato risata del cane. Gli altri cani che lo sentivano rispondevano con l'inchino di gioco, scodinzolando o inseguendo."
+    },
+    {
+      "id": "f035",
+      "title": "Uno starnuto di gioco può dire: sto solo giocando",
+      "body": "Gli starnuti di gioco non sono veri starnuti. Sono sbuffi d'aria che capitano spesso durante il gioco e mostrano che il cane sta solo giocando, non è aggressivo."
+    },
+    {
+      "id": "f036",
+      "title": "Ringhio di gioco o di avvertimento: i cani lo sanno",
+      "body": "I ricercatori hanno riprodotto ringhi registrati vicino a un osso. I cani stavano lontani dall'osso durante i ringhi di avvertimento, ma lo afferravano durante quelli di gioco."
+    },
+    {
+      "id": "f037",
+      "title": "Un uggiolio può essere eccitazione, non solo ansia",
+      "body": "Gli uggiolii spesso mostrano disagio, ma i cani uggiolano anche per l'eccitazione. Un uggiolio ansioso sale di tono alla fine, uno eccitato scende o resta uguale."
+    },
+    {
+      "id": "f038",
+      "title": "Il sospiro di un cane può voler dire che è sereno",
+      "body": "Quando un cane si stende con la testa sulle zampe e sospira con gli occhi socchiusi, mostra piacere. Un sospiro con gli occhi spalancati può mostrare delusione."
+    },
+    {
+      "id": "f039",
+      "title": "I cani sbadigliano quando sono stanchi e quando sono tesi",
+      "body": "Come le persone, i cani sbadigliano quando hanno sonno. Sbadigliano anche quando sono sotto stress, quindi uno sbadiglio non è sempre di stanchezza."
+    },
+    {
+      "id": "f040",
+      "title": "Scodinzolare può funzionare come un sorriso",
+      "body": "Gli occhi dei cani sono molto sensibili al movimento, quindi una coda che si muove è facile da vedere per gli altri cani. Una scodinzolata può funzionare come un sorriso, un saluto educato o un cenno."
+    },
+    {
+      "id": "f041",
+      "title": "Abbaiare in modi diversi può significare cose diverse",
+      "body": "Un abbaio rapido di tono medio può essere un allarme, uno o due abbai brevi e secchi un saluto, e un abbaio a scatti un invito a giocare."
+    },
+    {
+      "id": "f042",
+      "title": "I cani prima cercano attenzione, poi invitano a giocare",
+      "body": "Uno studio ha scoperto che i cani mandavano segnali di gioco solo quando il compagno era attento. Se il compagno era distratto, il cane provava prima ad attirare la sua attenzione."
+    },
+    {
+      "id": "f043",
+      "title": "I cani distinguono una risata da un pianto",
+      "body": "I ricercatori hanno scoperto che i cani sanno distinguere il suono di una risata da quello di un pianto, usando solo l'udito. I suoni negativi li turbano più di quelli felici."
+    },
+    {
+      "id": "f044",
+      "title": "Per i cani «sit» e «sid» forse sono uguali",
+      "body": "In uno studio i cani non notavano le piccole differenze tra parole dal suono simile, un po' come i bambini piccoli fino a circa 14 mesi. Ascoltano comunque quello che dicono le persone."
+    },
+    {
+      "id": "f045",
+      "title": "I cani fanno più attenzione al linguaggio dei bebè",
+      "body": "In uno studio della University of York, i cani guardavano e si sedevano accanto alla persona che usava una voce acuta e cantilenante parlando di premi e passeggiate. La voce da sola non bastava."
+    },
+    {
+      "id": "f046",
+      "title": "Un border collie conosceva 1.022 giocattoli per nome",
+      "body": "Chaser, una border collie, riusciva a trovare 1.022 giocattoli quando le venivano chiesti per nome. Si dice abbia avuto la memoria più grande mai testata tra gli animali non umani."
+    },
+    {
+      "id": "f047",
+      "title": "Un cane di nome Rico conosceva oltre 200 parole",
+      "body": "Gli scienziati hanno testato un border collie di nome Rico, che secondo i padroni conosceva più di 200 parole. Portava l'oggetto giusto circa 37 volte su 40."
+    },
+    {
+      "id": "f048",
+      "title": "Alcuni cani scoprono parole nuove per esclusione",
+      "body": "A Rico fu chiesto un giocattolo con una parola mai sentita. Portò l'unico giocattolo nuovo tra sette già noti, apparentemente per esclusione."
+    },
+    {
+      "id": "f049",
+      "title": "Alcuni cani imparano il nome di un giocattolo in 4 prove",
+      "body": "In uno studio universitario, sei cani hanno imparato ciascuno da 10 a 12 nomi nuovi di giocattoli in una settimana. Alcuni hanno imparato un nome dopo sole quattro ripetizioni."
+    },
+    {
+      "id": "f050",
+      "title": "I cani sono bravissimi a seguire un gesto",
+      "body": "In una prova, una persona indicava quale di due secchi nascondeva un premio toccandolo, indicandolo o guardandolo. I cani sono andati meglio di scimpanzé, lupi e neonati umani."
+    },
+    {
+      "id": "f051",
+      "title": "I cuccioli imparano più in fretta guardando un cane",
+      "body": "Dei cuccioli di bassotto dovevano tirare un nastro per ottenere un premio da un carrello. I cuccioli che prima avevano guardato un cane esperto hanno imparato 15 volte più in fretta di quelli lasciati a capirlo da soli."
+    },
+    {
+      "id": "f052",
+      "title": "Guardare un cane negli occhi può liberare ossitocina",
+      "body": "L'ossitocina è un ormone legato ad amore e fiducia. I ricercatori dicono che guardare un cane negli occhi può liberarla sia nella persona sia nel cane."
+    },
+    {
+      "id": "f053",
+      "title": "Molti cani apprezzano le lodi quanto il cibo",
+      "body": "In uno studio con scansioni del cervello su 15 cani da compagnia, la maggior parte ha mostrato la stessa risposta cerebrale aspettando una lode e aspettando cibo. Quattro cani preferivano addirittura la lode."
+    },
+    {
+      "id": "f054",
+      "title": "I cani sono andati da chi piangeva, padrone o no",
+      "body": "In uno studio su 18 cani, la maggior parte è andata da una persona che fingeva di piangere, fosse il padrone o un estraneo. I ricercatori hanno detto che sembrava un comportamento di cura."
+    },
+    {
+      "id": "f055",
+      "title": "Il cervello dei cani si accende per i sorrisi",
+      "body": "Nelle scansioni del cervello di otto cani, i volti umani felici hanno aumentato l'attività nelle aree legate al pensiero e alla ricompensa. Gli scienziati dicono che i volti felici possono contare molto per i cani."
+    },
+    {
+      "id": "f056",
+      "title": "I cani possono prendere lo sbadiglio di una persona",
+      "body": "In uno studio della University of London, 21 cani su 29 hanno sbadigliato quando un estraneo sbadigliava davanti a loro. Non sbadigliavano quando l'estraneo apriva solo la bocca."
+    },
+    {
+      "id": "f057",
+      "title": "I cani esplorano di più se la loro persona è vicina",
+      "body": "I cani esplorano oggetti nuovi con più libertà quando chi si prende cura di loro è vicino. Gli psicologi ritengono che il legame tra cane e persona somigli a quello tra chi accudisce e un bambino piccolo."
+    },
+    {
+      "id": "f058",
+      "title": "I cani copiano le espressioni dell'altro giocando",
+      "body": "Si è visto che i cani copiano le espressioni del muso dell'altro durante il gioco. Le sessioni di gioco duravano di più quando c'era questo tipo di imitazione tra i cani."
+    },
+    {
+      "id": "f059",
+      "title": "I cani mostrano l'ansia prima con segnali silenziosi",
+      "body": "Un cane in ansia spesso «sussurra» prima i suoi sentimenti con piccoli segnali, come leccarsi le labbra, nascondere la coda o allontanarsi. Dogs Trust dice che i cani cercano di evitare i conflitti."
+    },
+    {
+      "id": "f060",
+      "title": "I cani forse riconoscono il proprio odore",
+      "body": "I cani non si riconoscono allo specchio. Ma in un test dell'olfatto hanno notato quando il loro odore era stato cambiato. Gli scienziati discutono ancora su cosa significhi."
+    },
+    {
+      "id": "f061",
+      "title": "I cani sono stati il primo animale addomesticato",
+      "body": "I cani sono stati la prima specie addomesticata dalle persone, più di 14.000 anni fa. Era prima dell'inizio dell'agricoltura."
+    },
+    {
+      "id": "f062",
+      "title": "Cani e lupi hanno un antenato in comune",
+      "body": "I cani non discendono dagli attuali lupi grigi. I cani e il moderno lupo grigio hanno un antenato comune."
+    },
+    {
+      "id": "f063",
+      "title": "I cani da slitta portarono le medicine a Nome",
+      "body": "Nel 1925, 20 musher e circa 150 cani da slitta si diedero il cambio per portare le medicine per 674 mi (1.085 km) attraverso l'Alaska in 5 giorni e mezzo. Salvarono la città di Nome."
+    },
+    {
+      "id": "f064",
+      "title": "Gli antichi Romani avevano i cartelli «attenti al cane»",
+      "body": "Un mosaico nella Casa del Poeta Tragico a Pompei, in Italia, del I secolo d.C., ha la scritta cave canem, un avvertimento: attenti al cane."
+    },
+    {
+      "id": "f065",
+      "title": "La scuola The Seeing Eye aprì nel 1929",
+      "body": "The Seeing Eye, una scuola per cani guida, fu fondata nel 1929 a Nashville, nel Tennessee, tra gli altri. Nel 1931 si trasferì nel New Jersey."
+    },
+    {
+      "id": "f066",
+      "title": "I cani per l'udito avvisano le persone dei suoni",
+      "body": "I cani per l'udito aiutano le persone sorde o con problemi di udito. Avvisano la loro persona di suoni come campanelli, allarmi antincendio, telefoni e sveglie."
+    },
+    {
+      "id": "f067",
+      "title": "I cani da terapia portano conforto alle persone",
+      "body": "I cani da terapia sono addestrati a dare affetto, conforto e sostegno. Puoi incontrarli in posti come ospedali, scuole e biblioteche."
+    },
+    {
+      "id": "f068",
+      "title": "I cani della polizia si chiamano K-9",
+      "body": "K-9 è un'abbreviazione della parola inglese canine, scritta in modo da suonare uguale. I cani della polizia sono addestrati ad aiutare gli agenti."
+    },
+    {
+      "id": "f069",
+      "title": "Alcuni cani vivono con il gregge che proteggono",
+      "body": "I cani da guardiania del bestiame restano con gli animali che proteggono come membri fissi del gregge. Si mimetizzano e vigilano contro gli intrusi."
+    },
+    {
+      "id": "f070",
+      "title": "Gli husky furono allevati la prima volta dai Chukchi",
+      "body": "I Chukchi, popolo della Siberia orientale, svilupparono l'husky siberiano. Gli husky furono portati a Nome, in Alaska, nel 1908 per lavorare come cani da slitta."
+    },
+    {
+      "id": "f071",
+      "title": "I border collie prendono il nome da un confine",
+      "body": "Il nome della razza viene dal suo probabile luogo d'origine lungo il confine anglo-scozzese. Si tiene soprattutto come cane da pastore per le pecore o come compagno."
+    },
+    {
+      "id": "f072",
+      "title": "I cani da fiuto trovano tartufi e cimici dei letti",
+      "body": "I cani da ricerca possono essere addestrati a fiutare molte cose, come tartufi, termiti, muffa e cimici dei letti."
+    },
+    {
+      "id": "f073",
+      "title": "Il lagotto romagnolo cerca i tartufi",
+      "body": "Questa razza è nata nelle paludi della zona del Delta del Po. Quando le zone umide furono bonificate, venne usata più spesso per cercare tartufi."
+    },
+    {
+      "id": "f074",
+      "title": "I terranova hanno le zampe palmate",
+      "body": "I terranova hanno zampe palmate e un fitto doppio mantello. Sono stati allevati come cani da lavoro per i pescatori e sono eccellenti nel salvataggio in acqua."
+    },
+    {
+      "id": "f075",
+      "title": "I labrador discendono dai cani di Terranova",
+      "body": "I labrador retriever sono stati sviluppati nel Regno Unito dai cani d'acqua di St. John's di Terranova. La razza prende il nome dalla regione del Labrador."
+    },
+    {
+      "id": "f076",
+      "title": "Dachshund significa cane tasso",
+      "body": "Il nome tedesco unisce Dachs, tasso, e Hund, cane. I bassotti sono stati allevati per inseguire tassi e altri animali che vivono nelle tane."
+    },
+    {
+      "id": "f077",
+      "title": "Corgi in gallese vuol dire cane nano",
+      "body": "Corgi in gallese significa cane nano. Il Pembroke Welsh Corgi è una razza da conduzione del bestiame del Pembrokeshire, in Galles."
+    },
+    {
+      "id": "f078",
+      "title": "I samoiedi sono soprannominati il cane sorridente",
+      "body": "L'espressione vigile e felice del samoiedo gli è valsa i soprannomi Sammie smile e cane sorridente."
+    },
+    {
+      "id": "f079",
+      "title": "Il chihuahua è la razza più piccola",
+      "body": "Il chihuahua, una razza messicana, è la più piccola razza di cane riconosciuta al mondo."
+    },
+    {
+      "id": "f080",
+      "title": "Il chihuahua è un simbolo nazionale del Messico",
+      "body": "Il chihuahua è un simbolo nazionale del Messico. La sua stirpe risale agli antichi regni dell'epoca precolombiana."
+    },
+    {
+      "id": "f081",
+      "title": "L'alano è una razza tedesca",
+      "body": "Nonostante il suo nome inglese, Great Dane (grande danese), l'alano viene dalla Germania. Nel 1878 un comitato a Berlino lo chiamò Deutsche Dogge, o dogo tedesco."
+    },
+    {
+      "id": "f082",
+      "title": "I ridgeback hanno una cresta di pelo al contrario",
+      "body": "Il segno distintivo del Rhodesian Ridgeback è una cresta, o striscia, di pelo sulla schiena che cresce al contrario."
+    },
+    {
+      "id": "f083",
+      "title": "I barboni sono una razza di cani d'acqua",
+      "body": "I barboni sono cani d'acqua. La razza si chiama Pudel in tedesco e Caniche in francese."
+    },
+    {
+      "id": "f084",
+      "title": "Il volpino di Pomerania rimpicciolì ai tempi di Vittoria",
+      "body": "La regina Vittoria possedeva un volpino di Pomerania molto piccolo, e quelli più piccoli diventarono popolari. Durante la sua vita la taglia della razza si dimezzò."
+    },
+    {
+      "id": "f085",
+      "title": "Il lundehund ha sei dita",
+      "body": "Il lundehund norvegese ha sei dita, che lo aiutano ad aggrapparsi alle scogliere dove è stato allevato."
+    },
+    {
+      "id": "f086",
+      "title": "L'alaskan malamute è il cane di stato dell'Alaska",
+      "body": "L'alaskan malamute è il cane di stato dell'Alaska. È stato allevato all'inizio per forza e resistenza, per trainare carichi pesanti come cane da slitta."
+    },
+    {
+      "id": "f087",
+      "title": "Il Westminster Dog Show è iniziato nel 1877",
+      "body": "Il Westminster Kennel Club Dog Show si tiene ogni anno nell'area di New York. Il primo fu nel 1877."
+    },
+    {
+      "id": "f088",
+      "title": "La corsa Iditarod è iniziata nel 1973",
+      "body": "L'Iditarod è una corsa di cani da slitta in Alaska che va da Anchorage a Nome. È stata istituita nel 1973."
+    },
+    {
+      "id": "f089",
+      "title": "I golden retriever sono nati in Scozia",
+      "body": "Sir Dudley Marjoribanks, poi barone Tweedmouth, sviluppò il golden retriever in Scozia nell'Ottocento."
+    },
+    {
+      "id": "f090",
+      "title": "Alcuni cani sono stati allevati per guidare le renne",
+      "body": "Le razze da pastore sono state sviluppate per spostare il bestiame, comprese pecore, mucche e perfino renne."
+    },
+    {
+      "id": "f091",
+      "title": "I lupi non ululano davvero alla luna",
+      "body": "Le fasi della luna non influenzano l'ululato dei lupi. I lupi ululano per comunicare a grandi distanze, richiamare il branco e dare l'allarme."
+    },
+    {
+      "id": "f092",
+      "title": "L'ululato di un lupo può coprire un'area enorme",
+      "body": "In condizioni giuste, l'ululato di un lupo si può sentire in un'area fino a 50 mi² (circa 130 km²)."
+    },
+    {
+      "id": "f093",
+      "title": "I lupi ululano in armonia, non su una nota sola",
+      "body": "Quando i lupi ululano insieme, fanno armonia invece di cantare tutti la stessa nota. Così pochi lupi sembrano molti di più."
+    },
+    {
+      "id": "f094",
+      "title": "I coyote cantano un saluto quando si ritrovano",
+      "body": "Quando i membri del branco si ritrovano, i coyote possono lanciare un coro di guaiti e ululati. Può essere l'ultimo passo di una complessa cerimonia di saluto."
+    },
+    {
+      "id": "f095",
+      "title": "I dingo possono ululare molto come i lupi",
+      "body": "I dingo, i cani selvatici dell'Australia, percorrono grandi distanze e comunicano con ululati simili a quelli dei lupi."
+    },
+    {
+      "id": "f096",
+      "title": "L'ululato di un lupo può far partire un coro",
+      "body": "L'ululato dei lupi è spesso un'attività di gruppo. L'ululato di un lupo può innescare una reazione a catena di ululati negli altri."
+    },
+    {
+      "id": "f097",
+      "title": "Un cane può ululare per dire «Sono qui»",
+      "body": "Gli scienziati non sono del tutto sicuri del perché i cani ululino, ma sembra un segnale sociale. È il modo del cane di dire «Sono qui»."
+    },
+    {
+      "id": "f098",
+      "title": "Alcuni cani ululano insieme alle sirene",
+      "body": "I suoni acuti e lamentosi, come le sirene o certe note musicali, spesso fanno ululare i cani. Forse sentono un ululato nel suono e si uniscono al coro."
+    },
+    {
+      "id": "f099",
+      "title": "Gli ululati possono passare da cane a cane",
+      "body": "Un cane può ululare in giardino per attirare l'attenzione dei cani del quartiere, magari solo per salutare. E di sicuro è contagioso."
+    },
+    {
+      "id": "f100",
+      "title": "I fennec usano le orecchie per rinfrescarsi",
+      "body": "Le orecchie di un fennec sono lunghe da 4 a 6 pollici (circa 10-15 cm). Lo aiutano a sentire le prede sottoterra e lasciano disperdere l'eccesso di calore del deserto."
+    },
+    {
+      "id": "f101",
+      "title": "I licaoni africani votano starnutendo",
+      "body": "Nel Delta dell'Okavango, in Africa, i branchi si riuniscono prima di partire. Più cani starnutiscono, più è probabile che parta l'intero branco."
+    },
+    {
+      "id": "f102",
+      "title": "Ogni licaone ha un mantello unico",
+      "body": "I loro mantelli screziati mescolano macchie rosse, nere, marroni, bianche e gialle. Il nome scientifico Lycaon pictus significa «lupo dipinto»."
+    },
+    {
+      "id": "f103",
+      "title": "Il lupo dalla criniera non è parente stretto delle volpi",
+      "body": "Sembra una volpe, ma non è strettamente imparentato con le volpi. È il canide più grande del Sudamerica e pesa da 44 a 66 lb (da 20 a 30 kg)."
+    },
+    {
+      "id": "f104",
+      "title": "La maggior parte delle volpi artiche imbianca d'inverno",
+      "body": "Circa il 90% delle volpi artiche è del tipo bianco, il cui mantello marrone estivo diventa interamente bianco. Il loro mantello invernale è anche lungo il doppio di quello estivo."
+    },
+    {
+      "id": "f105",
+      "title": "Alcuni lupi canadesi nuotano tra le isole",
+      "body": "I lupi sulla costa del Canada nuotano da un'isola all'altra. Mangiano granchi, vongole e altre prelibatezze lungo la spiaggia."
+    },
+    {
+      "id": "f106",
+      "title": "La gravidanza di una cagna dura in media 63 giorni",
+      "body": "Le cagne di solito partoriscono circa 63 giorni dopo il concepimento, cioè circa nove settimane. Può variare da circa 58 a 68 giorni."
+    },
+    {
+      "id": "f107",
+      "title": "Una cucciolata media ha circa sei cuccioli",
+      "body": "Una cucciolata è il gruppo di cuccioli nati insieme. In media, la cucciolata di una cagna conta circa sei cuccioli."
+    },
+    {
+      "id": "f108",
+      "title": "I cani più grandi hanno di solito cucciolate più grandi",
+      "body": "Le razze miniatura e piccole hanno in media da tre a quattro cuccioli per cucciolata. Quelle grandi e giganti in media circa sette."
+    },
+    {
+      "id": "f109",
+      "title": "I cuccioli appena nati pesano circa 8-16 oz",
+      "body": "Poco dopo la nascita, un cucciolo pesa di solito 8-16 oz (250-450 grammi), a seconda della razza."
+    },
+    {
+      "id": "f110",
+      "title": "I cuccioli aprono gli occhi a 9-11 giorni",
+      "body": "I cuccioli appena nati non riescono ad aprire gli occhi. Li aprono circa nove-undici giorni dopo la nascita e all'inizio non vedono bene come i cani adulti."
+    },
+    {
+      "id": "f111",
+      "title": "Le orecchie dei cuccioli si aprono a 13-17 giorni",
+      "body": "Le orecchie di un cucciolo restano chiuse fino a circa 13-17 giorni dopo la nascita. Dopo, i cuccioli rispondono più attivamente ai suoni."
+    },
+    {
+      "id": "f112",
+      "title": "I cuccioli iniziano ad abbaiare a due-quattro settimane",
+      "body": "Tra le due e le quattro settimane di vita, i cuccioli di solito iniziano a ringhiare, scodinzolare e abbaiare."
+    },
+    {
+      "id": "f113",
+      "title": "Anche i piccoli di lupi, foche e squali sono pup",
+      "body": "Puppy vuol dire cucciolo di cane. La parola inglese pup può essere usata anche per i piccoli di lupi, foche, giraffe, porcellini d'India, ratti e squali."
+    },
+    {
+      "id": "f114",
+      "title": "Canis Major in latino vuol dire cane maggiore",
+      "body": "Canis Major è una costellazione il cui nome in latino significa cane maggiore. Canis Minor significa cane minore, ed entrambe seguono Orione nel cielo."
+    },
+    {
+      "id": "f115",
+      "title": "La Stella del Cane è la stella più luminosa della notte",
+      "body": "La Stella del Cane è Sirio, nella costellazione del Cane Maggiore. È quasi due volte più luminosa di Canopo, la stella più luminosa successiva."
+    },
+    {
+      "id": "f116",
+      "title": "I giorni della canicola prendono il nome da una stella",
+      "body": "Gli antichi Greci collegavano il ritorno di Sirio, la Stella del Cane, al periodo più caldo dell'estate. Ancora oggi quei giorni caldi si chiamano giorni della canicola."
+    },
+    {
+      "id": "f117",
+      "title": "Dog days in latino voleva dire giorni dei cuccioli",
+      "body": "L'espressione inglese dog days viene dal latino dies caniculares, che significa letteralmente «i giorni dei cuccioli»."
+    },
+    {
+      "id": "f118",
+      "title": "Il Cane è l'undicesimo animale dello zodiaco cinese",
+      "body": "Lo zodiaco cinese è un ciclo di 12 anni di animali e il Cane è l'undicesimo. Tra gli anni del Cane ci sono il 2018 e il 2030."
+    },
+    {
+      "id": "f119",
+      "title": "Un re di Prussia chiamò un cane il suo migliore amico",
+      "body": "Federico II di Prussia chiamò il suo piccolo levriero italiano, Biche, il suo migliore amico. È la prima osservazione registrata del genere su un cane."
+    },
+    {
+      "id": "f120",
+      "title": "Un'antica pittura rupestre mostra un cane al guinzaglio",
+      "body": "Nei ripari rocciosi di Bhimbetka, in India, un dipinto stimato di 9.000 anni fa mostra un uomo che tiene un cane al guinzaglio."
+    }
+  ]
+}

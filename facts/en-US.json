@@ -1,0 +1,605 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "id": "f001",
+      "title": "Dogs have 40 times more smell sensors",
+      "body": "A dog's nose has roughly forty times more smell-sensitive receptors than a person's: about 125 million to nearly 300 million in some breeds, like bloodhounds."
+    },
+    {
+      "id": "f002",
+      "title": "Smell gets a third of a dog's brain",
+      "body": "In people, about 5 percent of the brain is used for odors. In dogs the figure is about 33 percent."
+    },
+    {
+      "id": "f003",
+      "title": "A dog's nose is far better than ours",
+      "body": "A dog's sense of smell is between 10,000 and 100,000 times better than our own."
+    },
+    {
+      "id": "f004",
+      "title": "A wet nose helps dogs tell smell direction",
+      "body": "The wet tip of the nose helps a dog work out which way the air, and the smell in it, is moving. Mobile nostrils help it find the direction of a scent too."
+    },
+    {
+      "id": "f005",
+      "title": "Dogs start sniffing with the right nostril",
+      "body": "When dogs sniff, they start by using only the right nostril. If they are comfortable with the smell, they then begin using the left nostril."
+    },
+    {
+      "id": "f006",
+      "title": "Dogs see fewer colors than people",
+      "body": "A dog's eye has two kinds of color cones and a person's has three. Dogs can make out yellow and blue, but red and orange are hard for them to see."
+    },
+    {
+      "id": "f007",
+      "title": "Dog eyes have a mirror for dim light",
+      "body": "A reflective layer behind the retina, the tapetum lucidum, bounces light back so the eye gets a second chance to use it. People do not have this layer."
+    },
+    {
+      "id": "f008",
+      "title": "Some dogs have a super-wide view",
+      "body": "Some long-muzzled breeds, such as sighthounds, can have a field of vision of up to 270 degrees. People see about 180 degrees."
+    },
+    {
+      "id": "f009",
+      "title": "Dogs move each ear with 18+ muscles",
+      "body": "Eighteen or more muscles can tilt, rotate, raise or lower a dog's ear, which helps the dog quickly pinpoint where a sound is coming from."
+    },
+    {
+      "id": "f010",
+      "title": "Dogs hear faint sounds from far away",
+      "body": "A dog can pick up very quiet sounds from about 1,300 feet (about 400 m) away. A person can do that only from about 300 feet (about 90 m)."
+    },
+    {
+      "id": "f011",
+      "title": "Dogs hear higher-pitched sounds than we do",
+      "body": "Human hearing reaches up to about 13 to 20 kHz. Dogs can hear up to roughly 45 to 60 kHz, which is well above the top of our hearing range."
+    },
+    {
+      "id": "f012",
+      "title": "Dogs have taste buds just for water",
+      "body": "These taste buds sit at the tip of the tongue, the part a dog curls to lap water. People do not have them."
+    },
+    {
+      "id": "f013",
+      "title": "A dog's whiskers work like feelers",
+      "body": "At the base of each whisker are many touch-sensitive nerve cells. The slightest pressure on the stiff hair triggers a nerve response."
+    },
+    {
+      "id": "f014",
+      "title": "Whiskers sense a wall before touching it",
+      "body": "Whiskers also register slight changes in air currents, so a dog can tell that something is near well before it touches it."
+    },
+    {
+      "id": "f015",
+      "title": "Dogs may sense Earth's magnetic field",
+      "body": "Dogs' senses include sight, hearing, smell, taste, touch and magnetoreception. One study suggests they can feel small changes in Earth's magnetic field."
+    },
+    {
+      "id": "f016",
+      "title": "Puppies have 28 baby teeth",
+      "body": "They are also called milk teeth, and they begin to appear about two weeks after birth. Later they fall out to make way for the adult teeth."
+    },
+    {
+      "id": "f017",
+      "title": "A grown dog has 42 teeth",
+      "body": "That is 12 incisors, 4 canines, 16 premolars and 10 molars. Each kind of tooth has its own job, like gripping, shearing or grinding."
+    },
+    {
+      "id": "f018",
+      "title": "Canine teeth make dogs good at tug-of-war",
+      "body": "A dog's four canine teeth, sometimes called fangs, are used to hold on to things. That is what makes dogs so good at tug-of-war."
+    },
+    {
+      "id": "f019",
+      "title": "Scientists think dogs dream like we do",
+      "body": "Scientists think dogs replay moments from their day while fast asleep. Dogs often bark or twitch their legs during REM sleep, the stage when dreams happen."
+    },
+    {
+      "id": "f020",
+      "title": "A dog's tail is the end of its backbone",
+      "body": "A dog's tail is a string of small bones called vertebrae, wrapped in muscle and skin. It also helps the dog keep its balance."
+    },
+    {
+      "id": "f021",
+      "title": "Dogs can sleep for half the day",
+      "body": "Dogs tend to spend as much as half of their day asleep, about 30 percent awake but relaxing, and only about 20 percent active."
+    },
+    {
+      "id": "f022",
+      "title": "Panting does most of a dog's cooling",
+      "body": "When a dog pants, moisture evaporates from its tongue, nose and lungs, which helps lower its body temperature. Sweating does very little of the cooling."
+    },
+    {
+      "id": "f023",
+      "title": "Dogs have sweat glands in their paw pads",
+      "body": "The glands help release heat when a dog gets hot, which is why you might see damp paw prints on warm days. Panting still does most of the cooling."
+    },
+    {
+      "id": "f024",
+      "title": "Dogs have belly buttons too",
+      "body": "A dog's belly button is a tiny, flat scar hidden under fur. It forms where the umbilical cord was attached before birth."
+    },
+    {
+      "id": "f025",
+      "title": "Some dogs wear a two-layer fur coat",
+      "body": "A top coat of stiff hairs repels water and dirt. A soft undercoat insulates. Dogs with both layers are said to have a double coat."
+    },
+    {
+      "id": "f026",
+      "title": "Dalmatian puppies are born plain white",
+      "body": "Their first spots usually appear within 10 days, and the spots keep developing until the dog is around 18 months old."
+    },
+    {
+      "id": "f027",
+      "title": "Labrador paws are fully webbed",
+      "body": "Webbed paws, an otter-like tail and a waterproof coat all help a Labrador swim."
+    },
+    {
+      "id": "f028",
+      "title": "Dog paw pads have a built-in heat saver",
+      "body": "When the pads are exposed to cold, an adaptation of the blood system sends heat back into the body, which helps prevent heat loss."
+    },
+    {
+      "id": "f029",
+      "title": "Dogs lack the collarbone people have",
+      "body": "A dog's shoulder bones are not connected by a collarbone like ours, which allows a longer stride for running and leaping."
+    },
+    {
+      "id": "f030",
+      "title": "Dogs come in a huge range of sizes",
+      "body": "A Chihuahua weighs 1.1 to 6.6 pounds (0.5 to 3 kg). A Great Dane weighs 110 to 174 pounds (50 to 79 kg)."
+    },
+    {
+      "id": "f031",
+      "title": "A wagging tail can mean many feelings",
+      "body": "A wag is not always a happy hello. A slow wag can mean a dog feels unsure, while an energetic wag with a play bow can be a friendly greeting."
+    },
+    {
+      "id": "f032",
+      "title": "Dogs can tell a dog's size by its growl",
+      "body": "A study found that dogs can tell how big another dog is just by listening to its growl. In the test, 20 of 24 dogs looked first at a picture of the right-sized dog."
+    },
+    {
+      "id": "f033",
+      "title": "A play bow means let's play",
+      "body": "A dog bows with its rear end up and its front legs down to say it wants to play. It also tells the other dog that whatever comes next is all in fun."
+    },
+    {
+      "id": "f034",
+      "title": "Play panting has a name: the dog-laugh",
+      "body": "Researchers found that dogs make a special breathy pant during play and named it the dog-laugh. Other dogs that heard it responded by play-bowing, wagging or chasing."
+    },
+    {
+      "id": "f035",
+      "title": "A play sneeze can signal just playing",
+      "body": "Play sneezes are not real sneezes. They are puffs of air that often happen during play and show a dog is just playing, not being aggressive."
+    },
+    {
+      "id": "f036",
+      "title": "Dogs can tell a play growl from a warning",
+      "body": "Researchers played recorded growls near a bone. Dogs stayed away from the bone during warning growls but grabbed it during play growls."
+    },
+    {
+      "id": "f037",
+      "title": "A whine can mean excitement, not just worry",
+      "body": "Whines often show distress, but dogs also whine with excitement. A worried whine rises in pitch at the end, while an excited one drops or stays level."
+    },
+    {
+      "id": "f038",
+      "title": "A dog's sigh can mean it is content",
+      "body": "When a dog lies down with its head on its paws and sighs with half-closed eyes, it shows pleasure. A sigh with wide-open eyes can show disappointment."
+    },
+    {
+      "id": "f039",
+      "title": "Dogs yawn when tired and when stressed",
+      "body": "Like people, dogs yawn when they are sleepy. They also yawn when they feel stress, so a yawn is not always a tired one."
+    },
+    {
+      "id": "f040",
+      "title": "A tail wag can work like a smile",
+      "body": "Dogs' eyes are very sensitive to movement, so a moving tail is easy for other dogs to see. A wag can work like a smile, a polite greeting or a nod."
+    },
+    {
+      "id": "f041",
+      "title": "Different barks can mean different things",
+      "body": "A rapid midrange bark can be an alarm, one or two short sharp barks a hello, and a stuttering bark an invitation to play."
+    },
+    {
+      "id": "f042",
+      "title": "Dogs get attention before they invite play",
+      "body": "A study found dogs sent play signals only when their partner was paying attention. If the partner was distracted, the dog first tried to get its attention."
+    },
+    {
+      "id": "f043",
+      "title": "Dogs can tell laughing from crying",
+      "body": "Researchers found that dogs can tell the sound of laughing from the sound of crying, using only their hearing. Negative sounds upset them more than happy ones."
+    },
+    {
+      "id": "f044",
+      "title": "Dogs may hear 'sit' and 'sid' as the same",
+      "body": "In a study, dogs did not notice small differences between similar-sounding words, a bit like babies up to about 14 months old. They still listen to what people say."
+    },
+    {
+      "id": "f045",
+      "title": "Dogs pay more attention to baby talk",
+      "body": "In a University of York study, dogs looked at and sat with the person who used a high, sing-song voice about treats and walks. The voice alone was not enough."
+    },
+    {
+      "id": "f046",
+      "title": "A Border Collie knew 1,022 toys by name",
+      "body": "Chaser, a Border Collie, could find 1,022 toys when asked for them by name. She is said to have had the largest tested memory of any non-human animal."
+    },
+    {
+      "id": "f047",
+      "title": "A dog called Rico knew over 200 words",
+      "body": "Scientists tested a Border Collie named Rico, whose owners said he knew more than 200 words. He fetched the right item about 37 times out of 40."
+    },
+    {
+      "id": "f048",
+      "title": "Some dogs work out new words by elimination",
+      "body": "Rico was asked for a toy with a word he had never heard. He fetched the one new toy among seven familiar ones, apparently by a process of elimination."
+    },
+    {
+      "id": "f049",
+      "title": "Some dogs learn a toy's name in 4 tries",
+      "body": "In a university study, six dogs each learned 10 to 12 new toy names in one week. Some learned a name after only four repetitions."
+    },
+    {
+      "id": "f050",
+      "title": "Dogs are very good at following a point",
+      "body": "In one task, a person showed which of two buckets hid a reward by pointing, tapping or looking at it. Dogs did better than chimpanzees, wolves and human infants."
+    },
+    {
+      "id": "f051",
+      "title": "Puppies learn faster by watching a dog",
+      "body": "Dachshund puppies had to tug a ribbon to get a reward from a cart. Puppies that watched an experienced dog first learned it 15 times faster than puppies left to work it out."
+    },
+    {
+      "id": "f052",
+      "title": "Eye contact with a dog can release oxytocin",
+      "body": "Oxytocin is a hormone linked to love and trust. Researchers say simply looking into a dog's eyes can release it in both the person and the dog."
+    },
+    {
+      "id": "f053",
+      "title": "Many dogs value praise as much as food",
+      "body": "In a brain-scan study of 15 pet dogs, most showed the same brain response to expecting praise as to expecting food. Four dogs even preferred praise."
+    },
+    {
+      "id": "f054",
+      "title": "Dogs went to a crying person, owner or not",
+      "body": "In a study of 18 dogs, most went to a person who pretended to cry, whether it was their owner or a stranger. Researchers said it looked like caring behavior."
+    },
+    {
+      "id": "f055",
+      "title": "Dog brains light up for human smiles",
+      "body": "In brain scans of eight dogs, happy human faces boosted activity in areas linked to thinking and reward. Scientists say happy faces may matter a lot to dogs."
+    },
+    {
+      "id": "f056",
+      "title": "Dogs can catch a person's yawn",
+      "body": "In a University of London study, 21 of 29 dogs yawned when a stranger yawned in front of them. They did not yawn when the stranger only opened his mouth."
+    },
+    {
+      "id": "f057",
+      "title": "Dogs explore more when their person is near",
+      "body": "Dogs explore new objects more freely when their caretaker is close. Psychologists believe the dog-person bond resembles the one between a caregiver and a baby."
+    },
+    {
+      "id": "f058",
+      "title": "Dogs copy each other's faces while playing",
+      "body": "Dogs have been seen copying each other's facial expressions during play. Play sessions lasted longer when there was this kind of face mimicry between the dogs."
+    },
+    {
+      "id": "f059",
+      "title": "Dogs show worry with quiet signals first",
+      "body": "A worried dog often 'whispers' its feelings first with small signals, such as licking its lips, tucking its tail or moving away. Dogs Trust says dogs try to avoid conflict."
+    },
+    {
+      "id": "f060",
+      "title": "Dogs may know their own smell",
+      "body": "Dogs do not recognize themselves in mirrors. But in a sniff test, they noticed when their own scent had been changed. Scientists still debate what that means."
+    },
+    {
+      "id": "f061",
+      "title": "Dogs were the first tamed animal",
+      "body": "Dogs were the first species people domesticated, over 14,000 years ago. That was before farming began."
+    },
+    {
+      "id": "f062",
+      "title": "Dogs and wolves share an ancestor",
+      "body": "Dogs did not descend from today's gray wolves. Dogs and the modern gray wolf share a common ancestor."
+    },
+    {
+      "id": "f063",
+      "title": "Sled dogs raced medicine to Nome",
+      "body": "In 1925, 20 mushers and about 150 sled dogs relayed medicine 674 miles (1,085 km) across Alaska in 5 and a half days. It saved the town of Nome."
+    },
+    {
+      "id": "f064",
+      "title": "Ancient Romans used beware-of-dog signs",
+      "body": "A mosaic at the House of the Tragic Poet in Pompeii, Italy, from the 1st century AD, is captioned cave canem, a warning to beware of the dog."
+    },
+    {
+      "id": "f065",
+      "title": "The Seeing Eye school opened in 1929",
+      "body": "The Seeing Eye, a school for guide dogs, was co-founded in 1929 in Nashville, Tennessee. In 1931 it moved to New Jersey."
+    },
+    {
+      "id": "f066",
+      "title": "Hearing dogs alert people to sounds",
+      "body": "Hearing dogs help people who are deaf or hard of hearing. They alert their person to sounds like doorbells, smoke alarms, phones and alarm clocks."
+    },
+    {
+      "id": "f067",
+      "title": "Therapy dogs bring comfort to people",
+      "body": "Therapy dogs are trained to give affection, comfort and support. You can meet them in places like hospitals, schools and libraries."
+    },
+    {
+      "id": "f068",
+      "title": "Police dogs are called K-9s",
+      "body": "K-9 is an abbreviation of the word canine, written so that it sounds the same. Police dogs are trained to help police officers."
+    },
+    {
+      "id": "f069",
+      "title": "Some dogs live with the flock they guard",
+      "body": "Livestock guardian dogs stay with the animals they protect as a full-time member of the flock. They blend in and watch for intruders."
+    },
+    {
+      "id": "f070",
+      "title": "Huskies were first bred by the Chukchi",
+      "body": "The Chukchi people of eastern Siberia developed the Siberian Husky. Huskies were brought to Nome, Alaska, in 1908 to work as sled dogs."
+    },
+    {
+      "id": "f071",
+      "title": "Border Collies are named for a border",
+      "body": "The breed's name comes from its probable place of origin along the Anglo-Scottish border. It is kept mostly as a sheep-herding dog or a companion."
+    },
+    {
+      "id": "f072",
+      "title": "Sniffer dogs can find truffles and bed bugs",
+      "body": "Detection dogs can be trained to sniff out many things, such as truffles, termites, mold and bed bugs."
+    },
+    {
+      "id": "f073",
+      "title": "The Lagotto Romagnolo hunts for truffles",
+      "body": "This breed began in the marshes of the Po Delta area. When wetlands were drained, it came to be used more often to hunt for truffles."
+    },
+    {
+      "id": "f074",
+      "title": "Newfoundlands have webbed paws",
+      "body": "Newfoundlands have webbed paws and a thick double coat. They were bred as working dogs for fishermen and excel at water rescue."
+    },
+    {
+      "id": "f075",
+      "title": "Labradors come from Newfoundland dogs",
+      "body": "Labrador Retrievers were developed in the UK from St. John's water dogs from Newfoundland. The breed is named after the Labrador region."
+    },
+    {
+      "id": "f076",
+      "title": "Dachshund means badger dog",
+      "body": "The German name joins Dachs, badger, and Hund, dog. Dachshunds were bred to chase badgers and other animals that live in burrows."
+    },
+    {
+      "id": "f077",
+      "title": "Corgi means dwarf dog in Welsh",
+      "body": "Corgi is Welsh for dwarf dog. The Pembroke Welsh Corgi is a cattle herding breed from Pembrokeshire, Wales."
+    },
+    {
+      "id": "f078",
+      "title": "Samoyeds are nicknamed the smiley dog",
+      "body": "The Samoyed's alert, happy expression has earned it the nicknames Sammie smile and smiley dog."
+    },
+    {
+      "id": "f079",
+      "title": "The Chihuahua is the smallest breed",
+      "body": "The Chihuahua, a Mexican breed, is the smallest recognized dog breed in the world."
+    },
+    {
+      "id": "f080",
+      "title": "Chihuahuas are a national symbol of Mexico",
+      "body": "The Chihuahua is a national symbol of Mexico. Its lineage goes back to the ancient kingdoms of pre-Columbian times."
+    },
+    {
+      "id": "f081",
+      "title": "The Great Dane is a German breed",
+      "body": "Despite its name, the Great Dane comes from Germany. In 1878 a committee in Berlin named it the Deutsche Dogge, or German mastiff."
+    },
+    {
+      "id": "f082",
+      "title": "Ridgebacks have a ridge of backward fur",
+      "body": "The Rhodesian Ridgeback's hallmark is a ridge, or stripe, of hair on its back that grows backward."
+    },
+    {
+      "id": "f083",
+      "title": "Poodles are a breed of water dog",
+      "body": "Poodles are water dogs. The breed is called Pudel in German and Caniche in French."
+    },
+    {
+      "id": "f084",
+      "title": "Pomeranians got smaller in Victoria's time",
+      "body": "Queen Victoria owned a very small Pomeranian, and smaller ones became popular. During her lifetime the breed's size decreased by half."
+    },
+    {
+      "id": "f085",
+      "title": "The Lundehund has six toes",
+      "body": "The Norwegian Lundehund has six toes, which help it cling to the cliffs where it was bred."
+    },
+    {
+      "id": "f086",
+      "title": "The Alaskan Malamute is Alaska's state dog",
+      "body": "The Alaskan Malamute is the state dog of Alaska. It was first bred for strength and endurance to haul heavy freight as a sled dog."
+    },
+    {
+      "id": "f087",
+      "title": "The Westminster dog show began in 1877",
+      "body": "The Westminster Kennel Club Dog Show is held every year in the New York area. The first one was in 1877."
+    },
+    {
+      "id": "f088",
+      "title": "The Iditarod sled race began in 1973",
+      "body": "The Iditarod is a sled dog race in Alaska that travels from Anchorage to Nome. It was established in 1973."
+    },
+    {
+      "id": "f089",
+      "title": "Golden Retrievers began in Scotland",
+      "body": "Sir Dudley Marjoribanks, later Baron Tweedmouth, developed the Golden Retriever in Scotland in the nineteenth century."
+    },
+    {
+      "id": "f090",
+      "title": "Some dogs were bred to herd reindeer",
+      "body": "Herding breeds were developed to move livestock, including sheep, cattle and even reindeer."
+    },
+    {
+      "id": "f091",
+      "title": "Wolves do not really howl at the moon",
+      "body": "The moon's phases do not affect wolf howling. Wolves howl to talk over long distances, call the pack together and signal alarm."
+    },
+    {
+      "id": "f092",
+      "title": "A wolf howl can carry across a huge area",
+      "body": "In the right conditions, a wolf howl can be heard over an area of up to 50 square miles (about 130 sq km)."
+    },
+    {
+      "id": "f093",
+      "title": "Wolves howl in harmony, not on one note",
+      "body": "When wolves howl together, they harmonize instead of all singing the same note. That can make a few wolves sound like many more."
+    },
+    {
+      "id": "f094",
+      "title": "Coyotes sing a greeting when they reunite",
+      "body": "When pack members meet up again, coyotes may let out a group yip howl. It may be the last step of a complex greeting ceremony."
+    },
+    {
+      "id": "f095",
+      "title": "Dingoes can howl a lot like wolves",
+      "body": "Dingoes, Australia's wild dogs, roam great distances and communicate with wolf-like howls."
+    },
+    {
+      "id": "f096",
+      "title": "One wolf's howl can set off a whole chorus",
+      "body": "Wolf howling is often a group activity. One wolf's howl can set off a chain reaction of howling in other wolves."
+    },
+    {
+      "id": "f097",
+      "title": "A dog may howl to say \"Here I am\"",
+      "body": "Scientists are not completely sure why dogs howl, but it seems to be a social signal. It works as a dog's way of saying \"Here I am.\""
+    },
+    {
+      "id": "f098",
+      "title": "Some dogs howl along with sirens",
+      "body": "High-pitched wailing sounds, like sirens or certain musical notes, often make dogs howl. They may hear a howl in the sound and join the chorus."
+    },
+    {
+      "id": "f099",
+      "title": "Howls can spread from dog to dog",
+      "body": "A dog may howl in the yard to catch the ear of neighborhood dogs, maybe just to say hello. And it is certainly contagious."
+    },
+    {
+      "id": "f100",
+      "title": "Fennec foxes use their ears to cool off",
+      "body": "A fennec fox's ears are 4 to 6 inches (about 10 to 15 cm) long. They help it hear prey underground and let extra desert heat escape."
+    },
+    {
+      "id": "f101",
+      "title": "African wild dogs vote by sneezing",
+      "body": "In Africa's Okavango Delta, packs gather before setting off. The more dogs that sneeze, the more likely the whole pack is to go."
+    },
+    {
+      "id": "f102",
+      "title": "Each African wild dog has a unique coat",
+      "body": "Their mottled coats mix red, black, brown, white and yellow patches. The scientific name, Lycaon pictus, means \"painted wolf\"."
+    },
+    {
+      "id": "f103",
+      "title": "The maned wolf is not a close cousin of foxes",
+      "body": "It looks fox-like, but it is not closely related to foxes. It is the largest canine in South America and weighs 44 to 66 pounds (20 to 30 kg)."
+    },
+    {
+      "id": "f104",
+      "title": "Most Arctic foxes turn white in winter",
+      "body": "About 90% of Arctic foxes are the white type, whose brown summer coat turns entirely white. Their winter coat is also twice as long as the summer one."
+    },
+    {
+      "id": "f105",
+      "title": "Some Canadian wolves swim between islands",
+      "body": "Wolves on the coast of Canada swim from island to island. They eat crabs, clams and other tidbits along the beach."
+    },
+    {
+      "id": "f106",
+      "title": "A dog's pregnancy averages 63 days",
+      "body": "Dogs usually have their puppies about 63 days after fertilization, which is about nine weeks. It can range from roughly 58 to 68 days."
+    },
+    {
+      "id": "f107",
+      "title": "An average dog litter has about six puppies",
+      "body": "A litter is the group of puppies born together. On average, a dog's litter holds about six puppies."
+    },
+    {
+      "id": "f108",
+      "title": "Bigger dogs usually have bigger litters",
+      "body": "Miniature and small breeds average three to four puppies per litter. Large and giant breeds average about seven."
+    },
+    {
+      "id": "f109",
+      "title": "Newborn puppies weigh about 8 to 16 ounces",
+      "body": "Shortly after birth, a puppy usually weighs 8 to 16 ounces (250 to 450 grams), depending on its breed."
+    },
+    {
+      "id": "f110",
+      "title": "Puppies open their eyes at 9 to 11 days",
+      "body": "Newborn puppies cannot open their eyes. They open them about nine to eleven days after birth, and at first they do not see as well as adult dogs."
+    },
+    {
+      "id": "f111",
+      "title": "Puppies' ears open at 13 to 17 days old",
+      "body": "A puppy's ears stay sealed until about 13 to 17 days after birth. After that, puppies respond more actively to sounds."
+    },
+    {
+      "id": "f112",
+      "title": "Puppies begin to bark at two to four weeks",
+      "body": "Between two and four weeks old, puppies usually begin to growl, wag their tails and bark."
+    },
+    {
+      "id": "f113",
+      "title": "Young wolves, seals and sharks are pups too",
+      "body": "Puppy means a young dog. The word pup can also be used for young wolves, seals, giraffes, guinea pigs, rats and sharks."
+    },
+    {
+      "id": "f114",
+      "title": "Canis Major means greater dog in Latin",
+      "body": "Canis Major is a constellation whose name is Latin for greater dog. Canis Minor means lesser dog, and both follow Orion across the sky."
+    },
+    {
+      "id": "f115",
+      "title": "The Dog Star is the brightest star at night",
+      "body": "The Dog Star is Sirius, in the constellation Canis Major. It is almost twice as bright as Canopus, the next brightest star."
+    },
+    {
+      "id": "f116",
+      "title": "Dog days of summer are named for a star",
+      "body": "Ancient Greeks linked the return of Sirius, the Dog Star, to the hottest part of summer. We still call those hot days the dog days."
+    },
+    {
+      "id": "f117",
+      "title": "Dog days once meant puppy days in Latin",
+      "body": "The English phrase dog days comes from the Latin dies caniculares, which literally means \"the puppy days\"."
+    },
+    {
+      "id": "f118",
+      "title": "The Dog is eleventh in the Chinese zodiac",
+      "body": "The Chinese zodiac is a 12-year cycle of animals, and the Dog comes eleventh. Years of the Dog include 2018 and 2030."
+    },
+    {
+      "id": "f119",
+      "title": "A Prussian king called a dog his best friend",
+      "body": "Frederick II of Prussia called his Italian Greyhound, Biche, his best friend. It is the first recorded best friend remark about a dog."
+    },
+    {
+      "id": "f120",
+      "title": "An old rock painting shows a dog on a leash",
+      "body": "At the Bhimbetka rock shelters in India, a painting estimated to be 9,000 years old shows a man holding a dog on a leash."
+    }
+  ]
+}
