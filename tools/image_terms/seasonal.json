@@ -1,0 +1,73 @@
+{
+  "terms": [
+    "dog in snow",
+    "dog autumn leaves",
+    "dog in rain",
+    "dog christmas"
+  ],
+  "expect": [],
+  "cover_terms": [
+    "dog christmas lights",
+    "dog in snow"
+  ],
+  "sounds": {
+    "seasonal-siren-howl-husky": [
+      "husky howling",
+      "husky in snow howling",
+      "howling dog"
+    ],
+    "seasonal-siren-howl-short": [
+      "dog howling",
+      "howling dog"
+    ],
+    "seasonal-siren-howl-police": [
+      "dog howling",
+      "dog howling at night"
+    ],
+    "seasonal-siren-howl-after": [
+      "dog howling",
+      "beagle howling"
+    ],
+    "seasonal-fireworks-barking": [
+      "scared dog hiding",
+      "dog fireworks",
+      "dog under blanket"
+    ],
+    "seasonal-fireworks-summer-night": [
+      "dog at night",
+      "dog summer night",
+      "dog fourth of july"
+    ],
+    "seasonal-fireworks-new-year": [
+      "dog new year",
+      "dog party hat",
+      "dog fireworks"
+    ],
+    "seasonal-rain-storm-barking": [
+      "dog in rain",
+      "wet dog in rain"
+    ],
+    "seasonal-thunder-rain-dog": [
+      "dog in rain",
+      "dog raincoat"
+    ],
+    "seasonal-thunder-night": [
+      "scared dog",
+      "dog under blanket",
+      "dog hiding under bed"
+    ],
+    "seasonal-thunder-far-barking": [
+      "dog storm",
+      "dog looking out window rain",
+      "dog barking"
+    ],
+    "seasonal-snow-dog-run": [
+      "dog running in snow",
+      "dog playing in snow"
+    ],
+    "seasonal-snow-playing": [
+      "dog playing in snow",
+      "dog in snow"
+    ]
+  }
+}

@@ -20,6 +20,13 @@
     "ko-KR": "계절과 명절",
     "it-IT": "Stagioni e feste"
   },
+  "image": "images/covers/seasonal.webp",
+  "image_credit": {
+    "title": "Dogs in Snow at Diamond Lake",
+    "author": "Forest Service Pacific Northwest Region",
+    "license": "PDM",
+    "source_url": "https://www.flickr.com/photos/135886671@N08/52001377325"
+  },
   "sounds": [
     {
       "id": "seasonal-siren-howl-husky",
@@ -47,7 +54,14 @@
       },
       "license": "CC0",
       "author": "pluralz",
-      "source_url": "https://freesound.org/people/pluralz/sounds/735626/"
+      "source_url": "https://freesound.org/people/pluralz/sounds/735626/",
+      "image": "images/seasonal/seasonal-siren-howl-husky.webp",
+      "image_credit": {
+        "title": "2022/365/38 Dog Deep Snow",
+        "author": "cogdogblog",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/37996646802@N01/51880421131"
+      }
     },
     {
       "id": "seasonal-siren-howl-short",
@@ -75,7 +89,14 @@
       },
       "license": "CC0",
       "author": "luckylittleraven",
-      "source_url": "https://freesound.org/people/luckylittleraven/sounds/208651/"
+      "source_url": "https://freesound.org/people/luckylittleraven/sounds/208651/",
+      "image": "images/seasonal/seasonal-siren-howl-short.webp",
+      "image_credit": {
+        "title": "Free dog standing snow image",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5910058/image-background-public-domain-dog"
+      }
     },
     {
       "id": "seasonal-siren-howl-police",
@@ -103,7 +124,14 @@
       },
       "license": "CC0",
       "author": "luckylittleraven",
-      "source_url": "https://freesound.org/people/luckylittleraven/sounds/208652/"
+      "source_url": "https://freesound.org/people/luckylittleraven/sounds/208652/",
+      "image": "images/seasonal/seasonal-siren-howl-police.webp",
+      "image_credit": {
+        "title": "brown dog inspects snow ground",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3296773/free-photo-image-cow-animal-animals-images-pictures"
+      }
     },
     {
       "id": "seasonal-siren-howl-after",
@@ -131,7 +159,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "chris5s",
-      "source_url": "https://freesound.org/people/chris5s/sounds/835850/"
+      "source_url": "https://freesound.org/people/chris5s/sounds/835850/",
+      "image": "images/seasonal/seasonal-siren-howl-after.webp",
+      "image_credit": {
+        "title": "Free black dog running snow",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5909906/photo-image-background-public-domain-dog"
+      }
     },
     {
       "id": "seasonal-fireworks-barking",
@@ -159,7 +194,14 @@
       },
       "license": "CC0",
       "author": "kyles",
-      "source_url": "https://freesound.org/people/kyles/sounds/404996/"
+      "source_url": "https://freesound.org/people/kyles/sounds/404996/",
+      "image": "images/seasonal/seasonal-fireworks-barking.webp",
+      "image_credit": {
+        "title": "Black dog sitting snow",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6040913/photo-image-public-domain-black-dog"
+      }
     },
     {
       "id": "seasonal-fireworks-summer-night",
@@ -187,7 +229,14 @@
       },
       "license": "CC0",
       "author": "0alexis0",
-      "source_url": "https://freesound.org/people/0alexis0/sounds/194450/"
+      "source_url": "https://freesound.org/people/0alexis0/sounds/194450/",
+      "image": "images/seasonal/seasonal-fireworks-summer-night.webp",
+      "image_credit": {
+        "title": "brown and white short coated dog lying on white and red textile on green grass field",
+        "author": "Alyssa Graham",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/brown-and-white-short-coated-dog-lying-on-white-and-red-textile-on-green-grass-field-hMjKoP4as9A"
+      }
     },
     {
       "id": "seasonal-rain-storm-barking",
@@ -215,7 +264,14 @@
       },
       "license": "CC0",
       "author": "freemanwalking",
-      "source_url": "https://freesound.org/people/freemanwalking/sounds/741201/"
+      "source_url": "https://freesound.org/people/freemanwalking/sounds/741201/",
+      "image": "images/seasonal/seasonal-rain-storm-barking.webp",
+      "image_credit": {
+        "title": "Farm Dog in the Rain (Unsplash)",
+        "author": "Overture Creations overture_creations",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Farm_Dog_in_the_Rain_(Unsplash).jpg"
+      }
     },
     {
       "id": "seasonal-thunder-rain-dog",
@@ -243,7 +299,14 @@
       },
       "license": "CC0",
       "author": "lukabea",
-      "source_url": "https://freesound.org/people/lukabea/sounds/707668/"
+      "source_url": "https://freesound.org/people/lukabea/sounds/707668/",
+      "image": "images/seasonal/seasonal-thunder-rain-dog.webp",
+      "image_credit": {
+        "title": "Gismo-Regenmantel-01",
+        "author": "Priwo",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gismo-Regenmantel-01.jpg"
+      }
     },
     {
       "id": "seasonal-thunder-night",
@@ -271,7 +334,14 @@
       },
       "license": "CC-BY-3.0",
       "author": "leocaute",
-      "source_url": "https://freesound.org/people/leocaute/sounds/441109/"
+      "source_url": "https://freesound.org/people/leocaute/sounds/441109/",
+      "image": "images/seasonal/seasonal-thunder-night.webp",
+      "image_credit": {
+        "title": "Animals Dog",
+        "author": "cam adams",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/animals-dog-4ZRO2V14DB"
+      }
     },
     {
       "id": "seasonal-thunder-far-barking",
@@ -299,7 +369,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "RandomRecord19",
-      "source_url": "https://freesound.org/people/RandomRecord19/sounds/753301/"
+      "source_url": "https://freesound.org/people/RandomRecord19/sounds/753301/",
+      "image": "images/seasonal/seasonal-thunder-far-barking.webp",
+      "image_credit": {
+        "title": "Dog Friendly (28308926482)",
+        "author": "BLMUtah",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dog_Friendly_(28308926482).jpg"
+      }
     },
     {
       "id": "seasonal-snow-dog-run",
@@ -327,7 +404,14 @@
       },
       "license": "CC0",
       "author": "bruno.auzet",
-      "source_url": "https://freesound.org/people/bruno.auzet/sounds/559063/"
+      "source_url": "https://freesound.org/people/bruno.auzet/sounds/559063/",
+      "image": "images/seasonal/seasonal-snow-dog-run.webp",
+      "image_credit": {
+        "title": "Austrailian shepherd dog running in the snow",
+        "author": "Michelle Buntin",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Austrailian_shepherd_dog_running_in_the_snow.jpg"
+      }
     },
     {
       "id": "seasonal-fireworks-new-year",
@@ -355,7 +439,14 @@
       },
       "license": "CC0",
       "author": "conleec",
-      "source_url": "https://freesound.org/people/conleec/sounds/173868/"
+      "source_url": "https://freesound.org/people/conleec/sounds/173868/",
+      "image": "images/seasonal/seasonal-fireworks-new-year.webp",
+      "image_credit": {
+        "title": "Happy New Year Everyone! 🐝🎥📷️",
+        "author": "JOHN K THORNE",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/89918055@N05/53432922588"
+      }
     },
     {
       "id": "seasonal-snow-playing",
@@ -383,7 +474,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "leonseptavaux",
-      "source_url": "https://freesound.org/people/leonseptavaux/sounds/420731/"
+      "source_url": "https://freesound.org/people/leonseptavaux/sounds/420731/",
+      "image": "images/seasonal/seasonal-snow-playing.webp",
+      "image_credit": {
+        "title": "Cute dog playing on snow",
+        "author": "Savexig63",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cute_dog_playing_on_snow.jpg"
+      }
     }
   ]
 }
