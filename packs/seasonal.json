@@ -1,0 +1,389 @@
+{
+  "id": "seasonal",
+  "emoji": "🎆",
+  "color": "blush",
+  "locked": true,
+  "order": 13,
+  "titles": {
+    "en": "Seasonal",
+    "en-US": "Seasonal",
+    "ar-EG": "مواسم وأعياد",
+    "de-DE": "Saisonal",
+    "es-ES": "De temporada",
+    "fil-PH": "Pana-panahon",
+    "fr-FR": "Saisons et fêtes",
+    "hi-IN": "त्योहार और मौसम",
+    "id-ID": "Musiman",
+    "pt-BR": "Datas e estações",
+    "ru-RU": "Праздники и сезоны",
+    "ja-JP": "季節とイベント",
+    "ko-KR": "계절과 명절",
+    "it-IT": "Stagioni e feste"
+  },
+  "sounds": [
+    {
+      "id": "seasonal-siren-howl-husky",
+      "file": "sounds/seasonal/siren-howl-husky.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "Husky Howls with the Siren",
+        "en-US": "Husky Howls with the Siren",
+        "ar-EG": "هاسكي بيعوي مع السرينة",
+        "de-DE": "Husky heult mit der Sirene",
+        "es-ES": "Husky aullando con la sirena",
+        "fil-PH": "Husky na Umaalulong sa Sirena",
+        "fr-FR": "Husky qui hurle avec la sirène",
+        "hi-IN": "सायरन के साथ हस्की की हूक",
+        "id-ID": "Husky Melolong Ikut Sirene",
+        "pt-BR": "Husky uivando com a sirene",
+        "ru-RU": "Хаски воет под сирену",
+        "ja-JP": "サイレンと遠吠えするハスキー",
+        "ko-KR": "사이렌 따라 우는 허스키",
+        "it-IT": "Husky che ulula con la sirena"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "pluralz",
+      "source_url": "https://freesound.org/people/pluralz/sounds/735626/"
+    },
+    {
+      "id": "seasonal-siren-howl-short",
+      "file": "sounds/seasonal/siren-howl-short.mp3",
+      "duration_ms": 6827,
+      "titles": {
+        "en": "Siren Howl",
+        "en-US": "Siren Howl",
+        "ar-EG": "عوا السرينة",
+        "de-DE": "Sirenengeheul",
+        "es-ES": "Aullido de sirena",
+        "fil-PH": "Alulong sa Sirena",
+        "fr-FR": "Hurlement de sirène",
+        "hi-IN": "सायरन वाली हूक",
+        "id-ID": "Lolongan Sirene",
+        "pt-BR": "Uivo de sirene",
+        "ru-RU": "Вой под сирену",
+        "ja-JP": "サイレン遠吠え",
+        "ko-KR": "사이렌 하울링",
+        "it-IT": "Ululato da sirena"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "luckylittleraven",
+      "source_url": "https://freesound.org/people/luckylittleraven/sounds/208651/"
+    },
+    {
+      "id": "seasonal-siren-howl-police",
+      "file": "sounds/seasonal/siren-howl-police.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "Police Siren Sing-Along",
+        "en-US": "Police Siren Sing-Along",
+        "ar-EG": "بيغني مع سرينة البوليس",
+        "de-DE": "Singt mit der Polizeisirene",
+        "es-ES": "Cantando con la policía",
+        "fil-PH": "Kumakanta Kasabay ng Pulis",
+        "fr-FR": "Chante avec la police",
+        "hi-IN": "पुलिस सायरन के साथ गाना",
+        "id-ID": "Bernyanyi Ikut Sirene Polisi",
+        "pt-BR": "Cantando com a sirene da polícia",
+        "ru-RU": "Подпевает полицейской сирене",
+        "ja-JP": "パトカーと大合唱",
+        "ko-KR": "경찰차 따라 부르기",
+        "it-IT": "Canta con la sirena della polizia"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "luckylittleraven",
+      "source_url": "https://freesound.org/people/luckylittleraven/sounds/208652/"
+    },
+    {
+      "id": "seasonal-siren-howl-after",
+      "file": "sounds/seasonal/siren-howl-after.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "Howling After the Siren",
+        "en-US": "Howling After the Siren",
+        "ar-EG": "عوا بعد السرينة",
+        "de-DE": "Heulen nach der Sirene",
+        "es-ES": "Aullando tras la sirena",
+        "fil-PH": "Alulong Pagkatapos ng Sirena",
+        "fr-FR": "Hurle après la sirène",
+        "hi-IN": "सायरन के बाद हूक",
+        "id-ID": "Melolong Setelah Sirene",
+        "pt-BR": "Uivando depois da sirene",
+        "ru-RU": "Воет после сирены",
+        "ja-JP": "サイレンのあとの遠吠え",
+        "ko-KR": "사이렌 뒤 하울링",
+        "it-IT": "Ulula dopo la sirena"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC-BY-4.0",
+      "author": "chris5s",
+      "source_url": "https://freesound.org/people/chris5s/sounds/835850/"
+    },
+    {
+      "id": "seasonal-fireworks-barking",
+      "file": "sounds/seasonal/fireworks-barking.mp3",
+      "duration_ms": 9309,
+      "titles": {
+        "en": "Barking at Firecrackers",
+        "en-US": "Barking at Firecrackers",
+        "ar-EG": "بينبح على الصواريخ",
+        "de-DE": "Bellt Böller an",
+        "es-ES": "Ladrando a los petardos",
+        "fil-PH": "Tumatahol sa Paputok",
+        "fr-FR": "Aboie aux pétards",
+        "hi-IN": "पटाखों पर भौंकना",
+        "id-ID": "Menggonggong ke Petasan",
+        "pt-BR": "Latindo para os rojões",
+        "ru-RU": "Лает на петарды",
+        "ja-JP": "爆竹に吠える",
+        "ko-KR": "폭죽 보고 짖기",
+        "it-IT": "Abbaia ai petardi"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "kyles",
+      "source_url": "https://freesound.org/people/kyles/sounds/404996/"
+    },
+    {
+      "id": "seasonal-fireworks-summer-night",
+      "file": "sounds/seasonal/fireworks-summer-night.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "Fireworks Night Barks",
+        "en-US": "Fireworks Night Barks",
+        "ar-EG": "نباح ليلة الألعاب النارية",
+        "de-DE": "Bellen in der Feuerwerksnacht",
+        "es-ES": "Ladridos en noche de fuegos",
+        "fil-PH": "Tahol sa Gabi ng Paputok",
+        "fr-FR": "Aboiements un soir de feu d'artifice",
+        "hi-IN": "आतिशबाज़ी की रात का भौंकना",
+        "id-ID": "Gonggongan Malam Kembang Api",
+        "pt-BR": "Latidos na noite de fogos",
+        "ru-RU": "Лай под салют",
+        "ja-JP": "花火の夜に吠える",
+        "ko-KR": "불꽃놀이 밤에 짖기",
+        "it-IT": "Abbai nella notte dei fuochi"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "0alexis0",
+      "source_url": "https://freesound.org/people/0alexis0/sounds/194450/"
+    },
+    {
+      "id": "seasonal-rain-storm-barking",
+      "file": "sounds/seasonal/rain-storm-barking.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "Barking in the Rainstorm",
+        "en-US": "Barking in the Rainstorm",
+        "ar-EG": "نباح في العاصفة",
+        "de-DE": "Bellen im Gewitterregen",
+        "es-ES": "Ladrando bajo la tormenta",
+        "fil-PH": "Tahol sa Bagyo",
+        "fr-FR": "Aboie sous l'orage",
+        "hi-IN": "तूफ़ानी बारिश में भौंकना",
+        "id-ID": "Menggonggong saat Badai",
+        "pt-BR": "Latindo na tempestade",
+        "ru-RU": "Лай в грозу",
+        "ja-JP": "嵐の中で吠える",
+        "ko-KR": "폭풍우 속 짖기",
+        "it-IT": "Abbaia nel temporale"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "freemanwalking",
+      "source_url": "https://freesound.org/people/freemanwalking/sounds/741201/"
+    },
+    {
+      "id": "seasonal-thunder-rain-dog",
+      "file": "sounds/seasonal/thunder-rain-dog.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "Thunder and Rain Barks",
+        "en-US": "Thunder and Rain Barks",
+        "ar-EG": "رعد ومطر ونباح",
+        "de-DE": "Donner, Regen und Bellen",
+        "es-ES": "Truenos, lluvia y ladridos",
+        "fil-PH": "Kulog, Ulan at Tahol",
+        "fr-FR": "Tonnerre, pluie et aboiements",
+        "hi-IN": "गरज, बारिश और भौंक",
+        "id-ID": "Guntur, Hujan dan Gonggongan",
+        "pt-BR": "Trovão, chuva e latidos",
+        "ru-RU": "Гром, дождь и лай",
+        "ja-JP": "雷と雨と吠え声",
+        "ko-KR": "천둥, 비, 그리고 멍멍",
+        "it-IT": "Tuoni, pioggia e abbai"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "lukabea",
+      "source_url": "https://freesound.org/people/lukabea/sounds/707668/"
+    },
+    {
+      "id": "seasonal-thunder-night",
+      "file": "sounds/seasonal/thunder-night.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "Thunder on a Summer Night",
+        "en-US": "Thunder on a Summer Night",
+        "ar-EG": "رعد في ليلة صيف",
+        "de-DE": "Donner in der Sommernacht",
+        "es-ES": "Truenos en noche de verano",
+        "fil-PH": "Kulog sa Gabi ng Tag-init",
+        "fr-FR": "Tonnerre un soir d'été",
+        "hi-IN": "गर्मी की रात की गरज",
+        "id-ID": "Guntur di Malam Musim Panas",
+        "pt-BR": "Trovão em noite de verão",
+        "ru-RU": "Гром летней ночью",
+        "ja-JP": "夏の夜の雷",
+        "ko-KR": "여름밤 천둥",
+        "it-IT": "Tuoni in una notte d'estate"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "shock"
+      },
+      "license": "CC-BY-3.0",
+      "author": "leocaute",
+      "source_url": "https://freesound.org/people/leocaute/sounds/441109/"
+    },
+    {
+      "id": "seasonal-thunder-far-barking",
+      "file": "sounds/seasonal/thunder-far-barking.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "Barking at Far Thunder",
+        "en-US": "Barking at Far Thunder",
+        "ar-EG": "نباح على رعد بعيد",
+        "de-DE": "Bellt fernen Donner an",
+        "es-ES": "Ladrando al trueno lejano",
+        "fil-PH": "Tumatahol sa Malayong Kulog",
+        "fr-FR": "Aboie au tonnerre lointain",
+        "hi-IN": "दूर की गरज पर भौंकना",
+        "id-ID": "Menggonggong ke Guntur Jauh",
+        "pt-BR": "Latindo para o trovão",
+        "ru-RU": "Лает на дальний гром",
+        "ja-JP": "遠雷に吠える",
+        "ko-KR": "먼 천둥에 짖기",
+        "it-IT": "Abbaia al tuono lontano"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC-BY-4.0",
+      "author": "RandomRecord19",
+      "source_url": "https://freesound.org/people/RandomRecord19/sounds/753301/"
+    },
+    {
+      "id": "seasonal-snow-dog-run",
+      "file": "sounds/seasonal/snow-dog-run.mp3",
+      "duration_ms": 4818,
+      "titles": {
+        "en": "Running in the Snow",
+        "en-US": "Running in the Snow",
+        "ar-EG": "جري في التلج",
+        "de-DE": "Rennen im Schnee",
+        "es-ES": "Corriendo en la nieve",
+        "fil-PH": "Tumatakbo sa Niyebe",
+        "fr-FR": "Course dans la neige",
+        "hi-IN": "बर्फ़ में दौड़",
+        "id-ID": "Berlari di Salju",
+        "pt-BR": "Correndo na neve",
+        "ru-RU": "Бег по снегу",
+        "ja-JP": "雪の中を走る",
+        "ko-KR": "눈밭 달리기",
+        "it-IT": "Corsa nella neve"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "bruno.auzet",
+      "source_url": "https://freesound.org/people/bruno.auzet/sounds/559063/"
+    },
+    {
+      "id": "seasonal-fireworks-new-year",
+      "file": "sounds/seasonal/fireworks-new-year.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "New Year's Eve Barking",
+        "en-US": "New Year's Eve Barking",
+        "ar-EG": "نباح ليلة رأس السنة",
+        "de-DE": "Silvester-Gebell",
+        "es-ES": "Ladridos de Nochevieja",
+        "fil-PH": "Tahol sa Bisperas ng Bagong Taon",
+        "fr-FR": "Aboiements du Nouvel An",
+        "hi-IN": "नए साल की रात का भौंकना",
+        "id-ID": "Gonggongan Malam Tahun Baru",
+        "pt-BR": "Latidos de Réveillon",
+        "ru-RU": "Новогодний лай",
+        "ja-JP": "大晦日に吠える",
+        "ko-KR": "새해 전야 짖기",
+        "it-IT": "Abbai di Capodanno"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "conleec",
+      "source_url": "https://freesound.org/people/conleec/sounds/173868/"
+    },
+    {
+      "id": "seasonal-snow-playing",
+      "file": "sounds/seasonal/snow-playing.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "Playing in the Snow",
+        "en-US": "Playing in the Snow",
+        "ar-EG": "لعب في التلج",
+        "de-DE": "Spielen im Schnee",
+        "es-ES": "Jugando en la nieve",
+        "fil-PH": "Naglalaro sa Niyebe",
+        "fr-FR": "Jeux dans la neige",
+        "hi-IN": "बर्फ़ में खेलना",
+        "id-ID": "Bermain di Salju",
+        "pt-BR": "Brincando na neve",
+        "ru-RU": "Игры в снегу",
+        "ja-JP": "雪遊び",
+        "ko-KR": "눈 놀이",
+        "it-IT": "Giochi nella neve"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC-BY-4.0",
+      "author": "leonseptavaux",
+      "source_url": "https://freesound.org/people/leonseptavaux/sounds/420731/"
+    }
+  ]
+}
