@@ -20,6 +20,13 @@
     "ko-KR": "강아지",
     "it-IT": "Cuccioli"
   },
+  "image": "images/covers/puppies.webp",
+  "image_credit": {
+    "title": "Dog Puppy",
+    "author": "Matt Bango",
+    "license": "CC0",
+    "source_url": "https://stocksnap.io/photo/dog-puppy-TBA5BQMCQE"
+  },
   "sounds": [
     {
       "id": "puppies-puppy-whine",
@@ -47,7 +54,14 @@
       },
       "license": "CC0",
       "author": "johnnypanic",
-      "source_url": "https://freesound.org/people/johnnypanic/sounds/728030/"
+      "source_url": "https://freesound.org/people/johnnypanic/sounds/728030/",
+      "image": "images/puppies/puppies-puppy-whine.webp",
+      "image_credit": {
+        "title": "Cute Baby Dog Sad Eyes",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6077790/cute-baby-dog-with-sad-eyes"
+      }
     },
     {
       "id": "puppies-lonely-puppy",
@@ -75,7 +89,14 @@
       },
       "license": "CC0",
       "author": "bsperan",
-      "source_url": "https://freesound.org/people/bsperan/sounds/110817/"
+      "source_url": "https://freesound.org/people/bsperan/sounds/110817/",
+      "image": "images/puppies/puppies-lonely-puppy.webp",
+      "image_credit": {
+        "title": "Free puppy image",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5914432/free-puppy-image-public-domain-animal-cc0-photo"
+      }
     },
     {
       "id": "puppies-puppy-tantrum",
@@ -103,7 +124,14 @@
       },
       "license": "CC0",
       "author": "Alejandrodiaz17",
-      "source_url": "https://freesound.org/people/Alejandrodiaz17/sounds/610540/"
+      "source_url": "https://freesound.org/people/Alejandrodiaz17/sounds/610540/",
+      "image": "images/puppies/puppies-puppy-tantrum.webp",
+      "image_credit": {
+        "title": "Shih tzu",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6025718/shih-tzu-free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "puppies-tiny-whimper",
@@ -131,7 +159,14 @@
       },
       "license": "CC0",
       "author": "AustinXYZ",
-      "source_url": "https://freesound.org/people/AustinXYZ/sounds/350593/"
+      "source_url": "https://freesound.org/people/AustinXYZ/sounds/350593/",
+      "image": "images/puppies/puppies-tiny-whimper.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6064691/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "puppies-cute-squeal",
@@ -159,7 +194,14 @@
       },
       "license": "CC0",
       "author": "kyles",
-      "source_url": "https://freesound.org/people/kyles/sounds/454121/"
+      "source_url": "https://freesound.org/people/kyles/sounds/454121/",
+      "image": "images/puppies/puppies-cute-squeal.webp",
+      "image_credit": {
+        "title": "Cute yorkshire terrier's close face",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3338447/free-photo-image-animal-canine-cc0"
+      }
     },
     {
       "id": "puppies-fussy-puppy",
@@ -187,7 +229,14 @@
       },
       "license": "CC0",
       "author": "YUXUANZHAO",
-      "source_url": "https://freesound.org/people/YUXUANZHAO/sounds/625282/"
+      "source_url": "https://freesound.org/people/YUXUANZHAO/sounds/625282/",
+      "image": "images/puppies/puppies-fussy-puppy.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6056574/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "puppies-puppy-woof",
@@ -215,7 +264,14 @@
       },
       "license": "CC0",
       "author": "YUXUANZHAO",
-      "source_url": "https://freesound.org/people/YUXUANZHAO/sounds/625274/"
+      "source_url": "https://freesound.org/people/YUXUANZHAO/sounds/625274/",
+      "image": "images/puppies/puppies-puppy-woof.webp",
+      "image_credit": {
+        "title": "Free white fluffy puppy standing",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5925271/photo-image-background-public-domain-green"
+      }
     },
     {
       "id": "puppies-newborn-litter",
@@ -243,7 +299,14 @@
       },
       "license": "CC0",
       "author": "Taika",
-      "source_url": "https://freesound.org/people/Taika/sounds/148450/"
+      "source_url": "https://freesound.org/people/Taika/sounds/148450/",
+      "image": "images/puppies/puppies-newborn-litter.webp",
+      "image_credit": {
+        "title": "Puppies dog house book dogs",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/16595120/image-dog-animal-book"
+      }
     },
     {
       "id": "puppies-baby-bulldog",
@@ -271,7 +334,14 @@
       },
       "license": "CC0",
       "author": "poodaddy69",
-      "source_url": "https://freesound.org/people/poodaddy69/sounds/519127/"
+      "source_url": "https://freesound.org/people/poodaddy69/sounds/519127/",
+      "image": "images/puppies/puppies-baby-bulldog.webp",
+      "image_credit": {
+        "title": "Bulldog Puppy",
+        "author": "Skitter Photo",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/bulldog-puppy-A6715651B3"
+      }
     },
     {
       "id": "puppies-chihuahua-pup",
@@ -299,7 +369,14 @@
       },
       "license": "CC0",
       "author": "Mewsel",
-      "source_url": "https://freesound.org/people/Mewsel/sounds/208030/"
+      "source_url": "https://freesound.org/people/Mewsel/sounds/208030/",
+      "image": "images/puppies/puppies-chihuahua-pup.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6067105/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "puppies-puppy-growl",
@@ -327,7 +404,14 @@
       },
       "license": "CC0",
       "author": "YUXUANZHAO",
-      "source_url": "https://freesound.org/people/YUXUANZHAO/sounds/625279/"
+      "source_url": "https://freesound.org/people/YUXUANZHAO/sounds/625279/",
+      "image": "images/puppies/puppies-puppy-growl.webp",
+      "image_credit": {
+        "title": "2020-03-14_09-10-53_Costa_Rica_-_San_Gerardo_K70_JH",
+        "author": "Juhele_CZ",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/96541566@N06/53726100546"
+      }
     },
     {
       "id": "puppies-puppy-playtime",
@@ -355,7 +439,14 @@
       },
       "license": "CC0",
       "author": "maaaks",
-      "source_url": "https://freesound.org/people/maaaks/sounds/521143/"
+      "source_url": "https://freesound.org/people/maaaks/sounds/521143/",
+      "image": "images/puppies/puppies-puppy-playtime.webp",
+      "image_credit": {
+        "title": "Puppy Play Dance 4/4",
+        "author": "Alan Kyker",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/188479097@N07/53739450547"
+      }
     },
     {
       "id": "puppies-backyard-play",
@@ -383,7 +474,14 @@
       },
       "license": "CC0",
       "author": "cribbler",
-      "source_url": "https://freesound.org/people/cribbler/sounds/396312/"
+      "source_url": "https://freesound.org/people/cribbler/sounds/396312/",
+      "image": "images/puppies/puppies-backyard-play.webp",
+      "image_credit": {
+        "title": "Golden retriever puppy lying grass",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3299950/free-photo-image-dog-golden-retriever-animal"
+      }
     },
     {
       "id": "puppies-rottie-pups",
@@ -411,7 +509,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "designerschoice",
-      "source_url": "https://freesound.org/people/designerschoice/sounds/803716/"
+      "source_url": "https://freesound.org/people/designerschoice/sounds/803716/",
+      "image": "images/puppies/puppies-rottie-pups.webp",
+      "image_credit": {
+        "title": "Rottweiler face",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6040709/rottweiler-face-free-public-domain-cc0-photo"
+      }
     }
   ]
 }

@@ -1,0 +1,74 @@
+{
+  "terms": [
+    "puppy",
+    "cute puppy",
+    "young puppy portrait",
+    "puppy playing",
+    "small puppy"
+  ],
+  "expect": [],
+  "cover_terms": [
+    "puppy portrait",
+    "cute puppy close up"
+  ],
+  "sounds": {
+    "puppies-puppy-whine": [
+      "sad puppy",
+      "puppy lying down"
+    ],
+    "puppies-lonely-puppy": [
+      "lonely puppy",
+      "sad puppy"
+    ],
+    "puppies-puppy-tantrum": [
+      "shih tzu puppy",
+      "puppy crying"
+    ],
+    "puppies-tiny-whimper": [
+      "chihuahua puppy",
+      "tiny puppy"
+    ],
+    "puppies-cute-squeal": [
+      "cute puppy face",
+      "small puppy"
+    ],
+    "puppies-fussy-puppy": [
+      "maltipoo puppy",
+      "fluffy puppy"
+    ],
+    "puppies-puppy-woof": [
+      "fluffy puppy",
+      "puppy sitting",
+      "cute puppy"
+    ],
+    "puppies-newborn-litter": [
+      "newborn puppies",
+      "litter of puppies",
+      "labrador puppies"
+    ],
+    "puppies-baby-bulldog": [
+      "bulldog puppy",
+      "french bulldog puppy"
+    ],
+    "puppies-chihuahua-pup": [
+      "chihuahua puppy",
+      "chihuahua"
+    ],
+    "puppies-puppy-growl": [
+      "puppy growling",
+      "puppy playing with toy"
+    ],
+    "puppies-puppy-playtime": [
+      "puppies playing",
+      "two puppies"
+    ],
+    "puppies-backyard-play": [
+      "puppy in grass",
+      "puppy running"
+    ],
+    "puppies-rottie-pups": [
+      "rottweiler puppy",
+      "rottweiler puppies"
+    ]
+  }
+}
