@@ -20,6 +20,13 @@
     "ko-KR": "하울링",
     "it-IT": "Ululati"
   },
+  "image": "images/covers/howls.webp",
+  "image_credit": {
+    "title": "Howling My Innocence",
+    "author": "cogdogblog",
+    "license": "CC0",
+    "source_url": "https://www.flickr.com/photos/37996646802@N01/51839942075"
+  },
   "sounds": [
     {
       "id": "howls-hound-howl",
@@ -47,7 +54,14 @@
       },
       "license": "CC0",
       "author": "abhisheky948",
-      "source_url": "https://freesound.org/people/abhisheky948/sounds/625499/"
+      "source_url": "https://freesound.org/people/abhisheky948/sounds/625499/",
+      "image": "images/howls/howls-hound-howl.webp",
+      "image_credit": {
+        "title": "4monthrbch",
+        "author": "Zakk Whites",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:4monthrbch.jpg"
+      }
     },
     {
       "id": "howls-happy-howl",
@@ -75,7 +89,14 @@
       },
       "license": "CC0",
       "author": "schots",
-      "source_url": "https://freesound.org/people/schots/sounds/382736/"
+      "source_url": "https://freesound.org/people/schots/sounds/382736/",
+      "image": "images/howls/howls-happy-howl.webp",
+      "image_credit": {
+        "title": "adult cream golden retriever laying on floor",
+        "author": "Stephen Andrews",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/adult-cream-golden-retriever-laying-on-floor-lEe3-hTg4Vg"
+      }
     },
     {
       "id": "howls-beagle-howl",
@@ -103,7 +124,14 @@
       },
       "license": "CC0",
       "author": "frontiersoundfx",
-      "source_url": "https://freesound.org/people/frontiersoundfx/sounds/456750/"
+      "source_url": "https://freesound.org/people/frontiersoundfx/sounds/456750/",
+      "image": "images/howls/howls-beagle-howl.webp",
+      "image_credit": {
+        "title": "Beagle dog walking grass",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6036806/photo-image-public-domain-plant-green"
+      }
     },
     {
       "id": "howls-hound-baying",
@@ -131,7 +159,14 @@
       },
       "license": "CC0",
       "author": "craigsmith",
-      "source_url": "https://freesound.org/people/craigsmith/sounds/479618/"
+      "source_url": "https://freesound.org/people/craigsmith/sounds/479618/",
+      "image": "images/howls/howls-hound-baying.webp",
+      "image_credit": {
+        "title": "Bloodhound dog",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/9658645/bloodhound-dog"
+      }
     },
     {
       "id": "howls-howling-together",
@@ -159,7 +194,14 @@
       },
       "license": "CC0",
       "author": "AmberdeMeillon",
-      "source_url": "https://freesound.org/people/AmberdeMeillon/sounds/443046/"
+      "source_url": "https://freesound.org/people/AmberdeMeillon/sounds/443046/",
+      "image": "images/howls/howls-howling-together.webp",
+      "image_credit": {
+        "title": "Two dogs sitting wearing bandanas",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/11524441/photo-image-dog-animal-blue"
+      }
     },
     {
       "id": "howls-puppy-awoo",
@@ -187,7 +229,14 @@
       },
       "license": "CC0",
       "author": "craigsmith",
-      "source_url": "https://freesound.org/people/craigsmith/sounds/479636/"
+      "source_url": "https://freesound.org/people/craigsmith/sounds/479636/",
+      "image": "images/howls/howls-puppy-awoo.webp",
+      "image_credit": {
+        "title": "Free Siberian Husky puppies image",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5904214/photo-image-background-public-domain-dog"
+      }
     },
     {
       "id": "howls-lonesome-howl",
@@ -215,7 +264,14 @@
       },
       "license": "CC0",
       "author": "Pierre Grandjean",
-      "source_url": "https://freesound.org/people/Pierre%20Grandjean/sounds/347148/"
+      "source_url": "https://freesound.org/people/Pierre%20Grandjean/sounds/347148/",
+      "image": "images/howls/howls-lonesome-howl.webp",
+      "image_credit": {
+        "title": "A lonely dog at frozen Tsomgo lake.",
+        "author": "Rudolph.A.furtado",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_lonely_dog_at_frozen_Tsomgo_lake..JPG"
+      }
     },
     {
       "id": "howls-talking-howl",
@@ -243,7 +299,14 @@
       },
       "license": "CC0",
       "author": "Filmscore",
-      "source_url": "https://freesound.org/people/Filmscore/sounds/340991/"
+      "source_url": "https://freesound.org/people/Filmscore/sounds/340991/",
+      "image": "images/howls/howls-talking-howl.webp",
+      "image_credit": {
+        "title": "Free dog howling back yard",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5901252/photo-image-public-domain-dog-free"
+      }
     },
     {
       "id": "howls-night-singer",
@@ -271,7 +334,14 @@
       },
       "license": "CC0",
       "author": "felix.blume",
-      "source_url": "https://freesound.org/people/felix.blume/sounds/463694/"
+      "source_url": "https://freesound.org/people/felix.blume/sounds/463694/",
+      "image": "images/howls/howls-night-singer.webp",
+      "image_credit": {
+        "title": "Schnoodle Sitting Outside",
+        "author": "Reid Campbell",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/195591092@N07/52065384037"
+      }
     },
     {
       "id": "howls-basset-howl",
@@ -299,7 +369,14 @@
       },
       "license": "CC0",
       "author": "mpfeiffer",
-      "source_url": "https://freesound.org/people/mpfeiffer/sounds/115423/"
+      "source_url": "https://freesound.org/people/mpfeiffer/sounds/115423/",
+      "image": "images/howls/howls-basset-howl.webp",
+      "image_credit": {
+        "title": "Basset Hound Relaxing",
+        "author": "Chase Bohannon, Thom Bohannon",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Basset_Hound_Relaxing.jpg"
+      }
     },
     {
       "id": "howls-husky-pack",
@@ -327,7 +404,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "YleArkisto",
-      "source_url": "https://freesound.org/people/YleArkisto/sounds/249725/"
+      "source_url": "https://freesound.org/people/YleArkisto/sounds/249725/",
+      "image": "images/howls/howls-husky-pack.webp",
+      "image_credit": {
+        "title": "Husky dog",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3370224/free-photo-image-animal-canine-cc0"
+      }
     },
     {
       "id": "howls-four-dog-chorus",
@@ -355,7 +439,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "GB01",
-      "source_url": "https://freesound.org/people/GB01/sounds/155476/"
+      "source_url": "https://freesound.org/people/GB01/sounds/155476/",
+      "image": "images/howls/howls-four-dog-chorus.webp",
+      "image_credit": {
+        "title": "It's a Dogs Life",
+        "author": "William01",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:It%27s_a_Dogs_Life.jpg"
+      }
     },
     {
       "id": "howls-labrador-howl",
@@ -383,7 +474,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "MeicalJones",
-      "source_url": "https://freesound.org/people/MeicalJones/sounds/788619/"
+      "source_url": "https://freesound.org/people/MeicalJones/sounds/788619/",
+      "image": "images/howls/howls-labrador-howl.webp",
+      "image_credit": {
+        "title": "Free black labrador retriever puppy",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5921956/photo-image-background-public-domain-green"
+      }
     }
   ]
 }

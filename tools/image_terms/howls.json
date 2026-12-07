@@ -1,0 +1,20 @@
+{
+  "terms": ["howling dog", "dog howling", "husky howling", "beagle howling", "dog head up howling", "dog singing"],
+  "expect": [],
+  "cover_terms": ["dog howling outdoors", "husky howling"],
+  "sounds": {
+    "howls-hound-howl": ["redbone coonhound", "foxhound", "hound dog howling"],
+    "howls-happy-howl": ["happy dog howling", "dog singing"],
+    "howls-beagle-howl": ["beagle howling", "beagle dog"],
+    "howls-hound-baying": ["bloodhound portrait", "bloodhound dog", "hound dog baying"],
+    "howls-howling-together": ["dogs howling together", "two dogs"],
+    "howls-puppy-awoo": ["puppy howling", "husky puppy"],
+    "howls-lonesome-howl": ["lonely dog", "dog alone at night"],
+    "howls-talking-howl": ["husky talking", "dog howling indoors"],
+    "howls-night-singer": ["dog sunset", "dog looking up", "dog howling at night"],
+    "howls-basset-howl": ["basset hound", "basset hound howling"],
+    "howls-husky-pack": ["sled dogs huskies", "siberian husky"],
+    "howls-four-dog-chorus": ["group of dogs", "dogs together"],
+    "howls-labrador-howl": ["labrador howling", "labrador retriever"]
+  }
+}
