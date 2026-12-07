@@ -89,7 +89,14 @@
       },
       "license": "CC0",
       "author": "yunjish",
-      "source_url": "https://freesound.org/people/yunjish/sounds/608732/"
+      "source_url": "https://freesound.org/people/yunjish/sounds/608732/",
+      "image": "images/barks/barks-tiny-yap.webp",
+      "image_credit": {
+        "title": "Free brown pomeranian dog smiling",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5914846/image-background-public-domain-dog"
+      }
     },
     {
       "id": "barks-distant-bark",
@@ -117,7 +124,14 @@
       },
       "license": "CC0",
       "author": "SpaceJoe",
-      "source_url": "https://freesound.org/people/SpaceJoe/sounds/485961/"
+      "source_url": "https://freesound.org/people/SpaceJoe/sounds/485961/",
+      "image": "images/barks/barks-distant-bark.webp",
+      "image_credit": {
+        "title": "Brown dog standing grass field",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6025514/photo-image-public-domain-dog-free"
+      }
     },
     {
       "id": "barks-big-dog-woof",
@@ -145,7 +159,14 @@
       },
       "license": "CC0",
       "author": "v23",
-      "source_url": "https://freesound.org/people/v23/sounds/440866/"
+      "source_url": "https://freesound.org/people/v23/sounds/440866/",
+      "image": "images/barks/barks-big-dog-woof.webp",
+      "image_credit": {
+        "title": "Military dog barking (cropped)",
+        "author": "U.S. Air Force Photo by Josh Plueger",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Military_dog_barking_(cropped).JPG"
+      }
     },
     {
       "id": "barks-single-woof",
@@ -173,7 +194,14 @@
       },
       "license": "CC0",
       "author": "haulaway",
-      "source_url": "https://freesound.org/people/haulaway/sounds/630648/"
+      "source_url": "https://freesound.org/people/haulaway/sounds/630648/",
+      "image": "images/barks/barks-single-woof.webp",
+      "image_credit": {
+        "title": "Cute Small Senior Mixed-Breed Dog",
+        "author": "Twawri",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cute_Small_Senior_Mixed-Breed_Dog.jpg"
+      }
     },
     {
       "id": "barks-small-guard-dog",
@@ -201,7 +229,14 @@
       },
       "license": "CC0",
       "author": "Jofae",
-      "source_url": "https://freesound.org/people/Jofae/sounds/361544/"
+      "source_url": "https://freesound.org/people/Jofae/sounds/361544/",
+      "image": "images/barks/barks-small-guard-dog.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6065942/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "barks-happy-terrier",
@@ -229,7 +264,14 @@
       },
       "license": "CC0",
       "author": "MisterTood",
-      "source_url": "https://freesound.org/people/MisterTood/sounds/9031/"
+      "source_url": "https://freesound.org/people/MisterTood/sounds/9031/",
+      "image": "images/barks/barks-happy-terrier.webp",
+      "image_credit": {
+        "title": "Brown dog lying grass field",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6038537/photo-image-public-domain-plant-dog"
+      }
     },
     {
       "id": "barks-yappy-barks",
@@ -257,7 +299,14 @@
       },
       "license": "CC0",
       "author": "ivolipa",
-      "source_url": "https://freesound.org/people/ivolipa/sounds/332457/"
+      "source_url": "https://freesound.org/people/ivolipa/sounds/332457/",
+      "image": "images/barks/barks-yappy-barks.webp",
+      "image_credit": {
+        "title": "Dog",
+        "author": "dahuny999",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/202648618@N04/54830234032"
+      }
     },
     {
       "id": "barks-yard-dog",
@@ -285,7 +334,14 @@
       },
       "license": "CC0",
       "author": "mernantau",
-      "source_url": "https://freesound.org/people/mernantau/sounds/766162/"
+      "source_url": "https://freesound.org/people/mernantau/sounds/766162/",
+      "image": "images/barks/barks-yard-dog.webp",
+      "image_credit": {
+        "title": "vigilant dog lying blades grass",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3304567/free-photo-image-puppy-animal-animals-images-pictures"
+      }
     },
     {
       "id": "barks-barking-back",
@@ -313,7 +369,14 @@
       },
       "license": "CC0",
       "author": "wateenfotos",
-      "source_url": "https://freesound.org/people/wateenfotos/sounds/749352/"
+      "source_url": "https://freesound.org/people/wateenfotos/sounds/749352/",
+      "image": "images/barks/barks-barking-back.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5937485/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "barks-door-alarm",
@@ -341,7 +404,14 @@
       },
       "license": "CC0",
       "author": "f-r-a-g-i-l-e",
-      "source_url": "https://freesound.org/people/f-r-a-g-i-l-e/sounds/450885/"
+      "source_url": "https://freesound.org/people/f-r-a-g-i-l-e/sounds/450885/",
+      "image": "images/barks/barks-door-alarm.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6064579/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "barks-little-barker",
@@ -369,7 +439,14 @@
       },
       "license": "CC0",
       "author": "Garuda1982",
-      "source_url": "https://freesound.org/people/Garuda1982/sounds/528284/"
+      "source_url": "https://freesound.org/people/Garuda1982/sounds/528284/",
+      "image": "images/barks/barks-little-barker.webp",
+      "image_credit": {
+        "title": "Cute yorkshire terrier's close face",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3337777/free-photo-image-animal-canine-cc0"
+      }
     },
     {
       "id": "barks-village-bark",
@@ -397,7 +474,14 @@
       },
       "license": "CC0",
       "author": "felix.blume",
-      "source_url": "https://freesound.org/people/felix.blume/sounds/832435/"
+      "source_url": "https://freesound.org/people/felix.blume/sounds/832435/",
+      "image": "images/barks/barks-village-bark.webp",
+      "image_credit": {
+        "title": "Resting Dog, Albion Street, Rotherhithe, London",
+        "author": "barry.marsh1944",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/126409951@N04/32388930117"
+      }
     },
     {
       "id": "barks-husky-woof",
@@ -425,7 +509,14 @@
       },
       "license": "CC0",
       "author": "Wdomino",
-      "source_url": "https://freesound.org/people/Wdomino/sounds/517128/"
+      "source_url": "https://freesound.org/people/Wdomino/sounds/517128/",
+      "image": "images/barks/barks-husky-woof.webp",
+      "image_credit": {
+        "title": "Black white dog barking",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6038836/photo-image-public-domain-dog-cute"
+      }
     },
     {
       "id": "barks-double-woof",
@@ -453,7 +544,14 @@
       },
       "license": "CC0",
       "author": "ivolipa",
-      "source_url": "https://freesound.org/people/ivolipa/sounds/328729/"
+      "source_url": "https://freesound.org/people/ivolipa/sounds/328729/",
+      "image": "images/barks/barks-double-woof.webp",
+      "image_credit": {
+        "title": "Siculus Alma Tisza",
+        "author": "sajat keszites",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Siculus_Alma_Tisza.JPG"
+      }
     },
     {
       "id": "barks-hound-bark",
@@ -481,7 +579,14 @@
       },
       "license": "CC0",
       "author": "tbsounddesigns",
-      "source_url": "https://freesound.org/people/tbsounddesigns/sounds/475360/"
+      "source_url": "https://freesound.org/people/tbsounddesigns/sounds/475360/",
+      "image": "images/barks/barks-hound-bark.webp",
+      "image_credit": {
+        "title": "Dog leash standing snow",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6031804/photo-image-public-domain-dog-snow"
+      }
     },
     {
       "id": "barks-coonhound",
@@ -509,7 +614,14 @@
       },
       "license": "CC0",
       "author": "hawkradio",
-      "source_url": "https://freesound.org/people/hawkradio/sounds/750459/"
+      "source_url": "https://freesound.org/people/hawkradio/sounds/750459/",
+      "image": "images/barks/barks-coonhound.webp",
+      "image_credit": {
+        "title": "Treeing Walker Coonhound dog",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/9677116/treeing-walker-coonhound-dog"
+      }
     },
     {
       "id": "barks-delivery-alert",
@@ -537,7 +649,14 @@
       },
       "license": "CC0",
       "author": "JPBILLINGSLEYJR",
-      "source_url": "https://freesound.org/people/JPBILLINGSLEYJR/sounds/779209/"
+      "source_url": "https://freesound.org/people/JPBILLINGSLEYJR/sounds/779209/",
+      "image": "images/barks/barks-delivery-alert.webp",
+      "image_credit": {
+        "title": "The Dog Looking Out of The Window",
+        "author": "JOHN K THORNE",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/89918055@N05/54225853132"
+      }
     }
   ]
 }

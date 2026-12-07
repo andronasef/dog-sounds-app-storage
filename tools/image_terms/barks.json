@@ -1,8 +1,92 @@
 {
-  "terms": ["barking dog", "dog barking outdoors", "alert dog portrait", "dog portrait"],
+  "terms": [
+    "barking dog",
+    "dog barking outdoors",
+    "alert dog portrait",
+    "dog portrait"
+  ],
   "expect": [],
-  "cover_terms": ["barking dog close up"],
+  "cover_terms": [
+    "barking dog close up"
+  ],
   "sounds": {
-    "barks-classic": ["barking dog"]
+    "barks-classic": [
+      "barking dog"
+    ],
+    "barks-tiny-yap": [
+      "pomeranian barking",
+      "pomeranian",
+      "small dog barking"
+    ],
+    "barks-distant-bark": [
+      "dog standing in field",
+      "dog barking outdoors"
+    ],
+    "barks-big-dog-woof": [
+      "big dog barking",
+      "german shepherd barking",
+      "large dog portrait"
+    ],
+    "barks-single-woof": [
+      "terrier barking",
+      "small dog barking"
+    ],
+    "barks-small-guard-dog": [
+      "small dog barking",
+      "jack russell barking",
+      "small dog alert"
+    ],
+    "barks-happy-terrier": [
+      "terrier dog happy",
+      "jack russell terrier"
+    ],
+    "barks-yappy-barks": [
+      "small dog barking",
+      "chihuahua barking"
+    ],
+    "barks-yard-dog": [
+      "dog lying in grass",
+      "dog sitting in garden",
+      "mixed breed dog outdoors"
+    ],
+    "barks-barking-back": [
+      "dog barking",
+      "dog barking outdoors"
+    ],
+    "barks-door-alarm": [
+      "dog barking at door",
+      "dog at door"
+    ],
+    "barks-little-barker": [
+      "small dog barking",
+      "little dog portrait",
+      "yorkshire terrier"
+    ],
+    "barks-village-bark": [
+      "street dog portrait",
+      "dog on street",
+      "rural dog"
+    ],
+    "barks-husky-woof": [
+      "husky barking",
+      "husky dog portrait"
+    ],
+    "barks-double-woof": [
+      "hound dog barking",
+      "dog barking"
+    ],
+    "barks-hound-bark": [
+      "hound dog barking",
+      "beagle barking"
+    ],
+    "barks-coonhound": [
+      "coonhound portrait",
+      "bluetick coonhound",
+      "hound dog portrait"
+    ],
+    "barks-delivery-alert": [
+      "dog barking at window",
+      "dog looking out window"
+    ]
   }
 }
