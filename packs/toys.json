@@ -20,6 +20,13 @@
     "ko-KR": "삑삑이 장난감",
     "it-IT": "Giochi sonori"
   },
+  "image": "images/covers/toys.webp",
+  "image_credit": {
+    "title": "An Old Hand (43628255872)",
+    "author": "Pete from Liverpool, UK",
+    "license": "PDM",
+    "source_url": "https://commons.wikimedia.org/wiki/File:An_Old_Hand_(43628255872).jpg"
+  },
   "sounds": [
     {
       "id": "toys-squeak-honk",
@@ -47,7 +54,14 @@
       },
       "license": "CC0",
       "author": "Breviceps",
-      "source_url": "https://freesound.org/people/Breviceps/sounds/483921/"
+      "source_url": "https://freesound.org/people/Breviceps/sounds/483921/",
+      "image": "images/toys/toys-squeak-honk.webp",
+      "image_credit": {
+        "title": "The dogs of war, saving lives but paying the price 120404-N-UR169-421",
+        "author": "L.A. Shively",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_dogs_of_war,_saving_lives_but_paying_the_price_120404-N-UR169-421.jpg"
+      }
     },
     {
       "id": "toys-dog-plays-squeaky",
@@ -75,7 +89,14 @@
       },
       "license": "CC0",
       "author": "qubodup",
-      "source_url": "https://freesound.org/people/qubodup/sounds/828229/"
+      "source_url": "https://freesound.org/people/qubodup/sounds/828229/",
+      "image": "images/toys/toys-dog-plays-squeaky.webp",
+      "image_credit": {
+        "title": "Dog playing rope toy",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6033343/photo-image-public-domain-dog-free"
+      }
     },
     {
       "id": "toys-rubber-chicken",
@@ -103,7 +124,14 @@
       },
       "license": "CC0",
       "author": "Breviceps",
-      "source_url": "https://freesound.org/people/Breviceps/sounds/468443/"
+      "source_url": "https://freesound.org/people/Breviceps/sounds/468443/",
+      "image": "images/toys/toys-rubber-chicken.webp",
+      "image_credit": {
+        "title": "To Play is Diving",
+        "author": "cogdogblog",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/37996646802@N01/55229010328"
+      }
     },
     {
       "id": "toys-single-squeak",
@@ -131,7 +159,14 @@
       },
       "license": "CC0",
       "author": "aunrea",
-      "source_url": "https://freesound.org/people/aunrea/sounds/485959/"
+      "source_url": "https://freesound.org/people/aunrea/sounds/485959/",
+      "image": "images/toys/toys-single-squeak.webp",
+      "image_credit": {
+        "title": "golden retriever puppy biting orange and white plush toy on green grass field during daytime",
+        "author": "Samantha Fortney",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/golden-retriever-puppy-biting-orange-and-white-plush-toy-on-green-grass-field-during-daytime-o8CA1Kj8TJU"
+      }
     },
     {
       "id": "toys-squeak-spree",
@@ -159,7 +194,14 @@
       },
       "license": "CC0",
       "author": "jocelynlopez",
-      "source_url": "https://freesound.org/people/jocelynlopez/sounds/635116/"
+      "source_url": "https://freesound.org/people/jocelynlopez/sounds/635116/",
+      "image": "images/toys/toys-squeak-spree.webp",
+      "image_credit": {
+        "title": "Free pug dog image",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5907712/photo-image-background-public-domain-cute"
+      }
     },
     {
       "id": "toys-loud-squeaker",
@@ -187,7 +229,14 @@
       },
       "license": "CC0",
       "author": "Alejandrodiaz17",
-      "source_url": "https://freesound.org/people/Alejandrodiaz17/sounds/609531/"
+      "source_url": "https://freesound.org/people/Alejandrodiaz17/sounds/609531/",
+      "image": "images/toys/toys-loud-squeaker.webp",
+      "image_credit": {
+        "title": "Free-Run Pen (1e11e53c-110c-4cba-9d5c-1baa9f2fdf82)",
+        "author": "Mary Lewandowski",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Free-Run_Pen_(1e11e53c-110c-4cba-9d5c-1baa9f2fdf82).jpg"
+      }
     },
     {
       "id": "toys-chewing-rubber-toy",
@@ -215,7 +264,14 @@
       },
       "license": "CC0",
       "author": "mudflea2",
-      "source_url": "https://freesound.org/people/mudflea2/sounds/705721/"
+      "source_url": "https://freesound.org/people/mudflea2/sounds/705721/",
+      "image": "images/toys/toys-chewing-rubber-toy.webp",
+      "image_credit": {
+        "title": "Air Force military working dog teams sharpen skills at JBER, Alaska",
+        "author": "Joint Base Elmendorf-Richardson",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/47082109@N02/52736949666"
+      }
     },
     {
       "id": "toys-double-squeak",
@@ -243,7 +299,14 @@
       },
       "license": "CC0",
       "author": "Nickh69",
-      "source_url": "https://freesound.org/people/Nickh69/sounds/507866/"
+      "source_url": "https://freesound.org/people/Nickh69/sounds/507866/",
+      "image": "images/toys/toys-double-squeak.webp",
+      "image_credit": {
+        "title": "Free Border Collie running, holding",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5912599/photo-image-background-public-domain-dog"
+      }
     },
     {
       "id": "toys-dog-chomps-squeaker",
@@ -271,7 +334,14 @@
       },
       "license": "CC0",
       "author": "vdimitro6497",
-      "source_url": "https://freesound.org/people/vdimitro6497/sounds/620362/"
+      "source_url": "https://freesound.org/people/vdimitro6497/sounds/620362/",
+      "image": "images/toys/toys-dog-chomps-squeaker.webp",
+      "image_credit": {
+        "title": "A New Home (9562581)",
+        "author": "U.S. Army video by Sgt. 1st Class Tanisha Karn",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_New_Home_(9562581).jpg"
+      }
     },
     {
       "id": "toys-rope-tug",
@@ -299,7 +369,14 @@
       },
       "license": "CC0",
       "author": "Geekilee",
-      "source_url": "https://freesound.org/people/Geekilee/sounds/690708/"
+      "source_url": "https://freesound.org/people/Geekilee/sounds/690708/",
+      "image": "images/toys/toys-rope-tug.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6068985/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "toys-big-squeaky-toy",
@@ -327,7 +404,14 @@
       },
       "license": "CC0",
       "author": "speedygonzo",
-      "source_url": "https://freesound.org/people/speedygonzo/sounds/235722/"
+      "source_url": "https://freesound.org/people/speedygonzo/sounds/235722/",
+      "image": "images/toys/toys-big-squeaky-toy.webp",
+      "image_credit": {
+        "title": "Beat the heat with MWDs (8336073)",
+        "author": "U.S. Air Force AFCENT by Airman 1st Class Derrick Bole",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Beat_the_heat_with_MWDs_(8336073).jpg"
+      }
     },
     {
       "id": "toys-rubber-ducky",
@@ -355,7 +439,14 @@
       },
       "license": "CC0",
       "author": "Squidems",
-      "source_url": "https://freesound.org/people/Squidems/sounds/709964/"
+      "source_url": "https://freesound.org/people/Squidems/sounds/709964/",
+      "image": "images/toys/toys-rubber-ducky.webp",
+      "image_credit": {
+        "title": "Airman's Best Friend (9903205)",
+        "author": "U.S. Air Force photo by Senior Airman Cody Mott",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Airman%27s_Best_Friend_(9903205).jpg"
+      }
     },
     {
       "id": "toys-tennis-ball-bounce",
@@ -383,7 +474,14 @@
       },
       "license": "CC0",
       "author": "drivr3joe",
-      "source_url": "https://freesound.org/people/drivr3joe/sounds/533410/"
+      "source_url": "https://freesound.org/people/drivr3joe/sounds/533410/",
+      "image": "images/toys/toys-tennis-ball-bounce.webp",
+      "image_credit": {
+        "title": "Free brown dog lying tile",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5910424/image-background-public-domain-dog"
+      }
     },
     {
       "id": "toys-squeaky-bone",
@@ -411,7 +509,14 @@
       },
       "license": "CC0",
       "author": "High3eam",
-      "source_url": "https://freesound.org/people/High3eam/sounds/319769/"
+      "source_url": "https://freesound.org/people/High3eam/sounds/319769/",
+      "image": "images/toys/toys-squeaky-bone.webp",
+      "image_credit": {
+        "title": "Give a Dog a Bone!",
+        "author": "MarkvanJaarsveld",
+        "license": "CC0",
+        "source_url": "https://wordpress.org/photos/photo/575622a6f0/"
+      }
     },
     {
       "id": "toys-wheezy-squeak",
@@ -439,7 +544,14 @@
       },
       "license": "CC0",
       "author": "SoundBiterSFX",
-      "source_url": "https://freesound.org/people/SoundBiterSFX/sounds/730946/"
+      "source_url": "https://freesound.org/people/SoundBiterSFX/sounds/730946/",
+      "image": "images/toys/toys-wheezy-squeak.webp",
+      "image_credit": {
+        "title": "Dog with Goofy plush toy",
+        "author": "www.Pixel.la Free Stock Photos",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dog_with_Goofy_plush_toy.jpg"
+      }
     },
     {
       "id": "toys-tug-of-war",
@@ -467,7 +579,14 @@
       },
       "license": "CC0",
       "author": "TravieDoodle",
-      "source_url": "https://freesound.org/people/TravieDoodle/sounds/569177/"
+      "source_url": "https://freesound.org/people/TravieDoodle/sounds/569177/",
+      "image": "images/toys/toys-tug-of-war.webp",
+      "image_credit": {
+        "title": "Animals Dogs",
+        "author": "Andrew Branch",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/animals-dogs-9U4HOT0AOU"
+      }
     },
     {
       "id": "toys-jingle-ball",
@@ -495,7 +614,14 @@
       },
       "license": "CC0",
       "author": "vanessabarcelos",
-      "source_url": "https://freesound.org/people/vanessabarcelos/sounds/407228/"
+      "source_url": "https://freesound.org/people/vanessabarcelos/sounds/407228/",
+      "image": "images/toys/toys-jingle-ball.webp",
+      "image_credit": {
+        "title": "Here's a rare sight in Vancouver. A dog playing in the snow. I hope we don't have a 2016-2017 42 days of snow on the gro",
+        "author": "roland",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/35034347371@N01/51776549317"
+      }
     },
     {
       "id": "toys-squeaker-pumped",
@@ -523,7 +649,14 @@
       },
       "license": "CC0",
       "author": "sentryx86",
-      "source_url": "https://freesound.org/people/sentryx86/sounds/52203/"
+      "source_url": "https://freesound.org/people/sentryx86/sounds/52203/",
+      "image": "images/toys/toys-squeaker-pumped.webp",
+      "image_credit": {
+        "title": "Puppy playing with a toy (Unsplash)",
+        "author": "Justin Veenema justinveenema",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Puppy_playing_with_a_toy_(Unsplash).jpg"
+      }
     },
     {
       "id": "toys-pet-toy-squeal",
@@ -551,7 +684,14 @@
       },
       "license": "CC0",
       "author": "Caitlin_100",
-      "source_url": "https://freesound.org/people/Caitlin_100/sounds/365517/"
+      "source_url": "https://freesound.org/people/Caitlin_100/sounds/365517/",
+      "image": "images/toys/toys-pet-toy-squeal.webp",
+      "image_credit": {
+        "title": "MWD capability brief and demo for USAG Benelux Commander (6634614)",
+        "author": "U.S. Army photo by Pierre Courtejoie",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MWD_capability_brief_and_demo_for_USAG_Benelux_Commander_(6634614).jpg"
+      }
     },
     {
       "id": "toys-loud-squeaks",
@@ -579,7 +719,14 @@
       },
       "license": "CC0",
       "author": "Scottrex05",
-      "source_url": "https://freesound.org/people/Scottrex05/sounds/593493/"
+      "source_url": "https://freesound.org/people/Scottrex05/sounds/593493/",
+      "image": "images/toys/toys-loud-squeaks.webp",
+      "image_credit": {
+        "title": "MWDs showcase IED detection skills during joint training (8373852)",
+        "author": "U.S. Air Force AFCENT by Senior Airman Zachary Foster",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MWDs_showcase_IED_detection_skills_during_joint_training_(8373852).jpg"
+      }
     },
     {
       "id": "toys-sniffing-ball",
@@ -607,7 +754,14 @@
       },
       "license": "CC0",
       "author": "NathanaelBray",
-      "source_url": "https://freesound.org/people/NathanaelBray/sounds/650981/"
+      "source_url": "https://freesound.org/people/NathanaelBray/sounds/650981/",
+      "image": "images/toys/toys-sniffing-ball.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6064484/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "toys-rubber-chicken-honk",
@@ -635,7 +789,14 @@
       },
       "license": "CC0",
       "author": "nathanmanaker",
-      "source_url": "https://freesound.org/people/nathanmanaker/sounds/486956/"
+      "source_url": "https://freesound.org/people/nathanmanaker/sounds/486956/",
+      "image": "images/toys/toys-rubber-chicken-honk.webp",
+      "image_credit": {
+        "title": "Military Working Dog Teams Conduct Readiness Training at RAF Fairford (10031691)",
+        "author": "U.S. Air Force photo by Senior Airman Adam Enbal",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Military_Working_Dog_Teams_Conduct_Readiness_Training_at_RAF_Fairford_(10031691).jpg"
+      }
     },
     {
       "id": "toys-squeaky-toy",
@@ -663,7 +824,14 @@
       },
       "license": "CC0",
       "author": "randbsoundbites",
-      "source_url": "https://freesound.org/people/randbsoundbites/sounds/844284/"
+      "source_url": "https://freesound.org/people/randbsoundbites/sounds/844284/",
+      "image": "images/toys/toys-squeaky-toy.webp",
+      "image_credit": {
+        "title": "Mellow Chihuahua Dog with Favorite Toy",
+        "author": "birminghomerealty",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/194286549@N03/51641630752"
+      }
     },
     {
       "id": "toys-toot-squeak",
@@ -691,7 +859,14 @@
       },
       "license": "CC0",
       "author": "Breviceps",
-      "source_url": "https://freesound.org/people/Breviceps/sounds/483922/"
+      "source_url": "https://freesound.org/people/Breviceps/sounds/483922/",
+      "image": "images/toys/toys-toot-squeak.webp",
+      "image_credit": {
+        "title": "black labrador retriever puppy biting yellow ball",
+        "author": "Jusdevoyage",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/black-labrador-retriever-puppy-biting-yellow-ball--JdgI7j3vgM"
+      }
     }
   ]
 }

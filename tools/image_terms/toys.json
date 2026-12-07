@@ -1,0 +1,113 @@
+{
+  "terms": [
+    "dog playing with toy",
+    "dog with squeaky toy",
+    "dog chewing toy",
+    "dog with toy in mouth",
+    "dog with ball"
+  ],
+  "expect": [],
+  "cover_terms": [
+    "happy dog with toy",
+    "dog with rope toy",
+    "dog with frisbee"
+  ],
+  "sounds": {
+    "toys-squeak-honk": [
+      "dog with squeaky toy in mouth",
+      "dog with toy in mouth"
+    ],
+    "toys-dog-plays-squeaky": [
+      "dog playing with squeaky toy",
+      "dog playing with toy"
+    ],
+    "toys-rubber-chicken": [
+      "dog rubber chicken",
+      "dog with rubber chicken toy"
+    ],
+    "toys-single-squeak": [
+      "fox terrier puppy",
+      "puppy playing with a toy"
+    ],
+    "toys-squeak-spree": [
+      "dog playing with toy",
+      "excited dog with toy"
+    ],
+    "toys-loud-squeaker": [
+      "dog with squeaky toy",
+      "dog toy in mouth"
+    ],
+    "toys-chewing-rubber-toy": [
+      "dog chewing rubber toy",
+      "dog chewing toy"
+    ],
+    "toys-double-squeak": [
+      "dog with toy in mouth",
+      "dog holding toy"
+    ],
+    "toys-dog-chomps-squeaker": [
+      "dog chewing stuffed toy",
+      "dog chewing toy"
+    ],
+    "toys-rope-tug": [
+      "dog tug rope",
+      "dog rope toy"
+    ],
+    "toys-big-squeaky-toy": [
+      "dog with big stuffed toy",
+      "dog with teddy bear"
+    ],
+    "toys-rubber-ducky": [
+      "dog with duck toy",
+      "dog toy duck"
+    ],
+    "toys-tennis-ball-bounce": [
+      "dog tennis ball",
+      "dog chasing ball"
+    ],
+    "toys-squeaky-bone": [
+      "dog chewing bone",
+      "dog with bone toy"
+    ],
+    "toys-wheezy-squeak": [
+      "dog plush toy",
+      "dog with stuffed toy"
+    ],
+    "toys-tug-of-war": [
+      "dog rope toy",
+      "dog with rope"
+    ],
+    "toys-jingle-ball": [
+      "puppy with ball",
+      "dog ball grass"
+    ],
+    "toys-squeaker-pumped": [
+      "dog playing with toy",
+      "dog with squeaky toy"
+    ],
+    "toys-pet-toy-squeal": [
+      "puppy with squeaky toy",
+      "puppy playing with toy"
+    ],
+    "toys-loud-squeaks": [
+      "dog with toy in mouth",
+      "dog carrying toy"
+    ],
+    "toys-sniffing-ball": [
+      "dog sniffing ball",
+      "dog with ball on grass"
+    ],
+    "toys-rubber-chicken-honk": [
+      "dog rubber chicken",
+      "dog with chicken toy"
+    ],
+    "toys-squeaky-toy": [
+      "dog squeaky toy",
+      "dog with toy"
+    ],
+    "toys-toot-squeak": [
+      "terrier with toy",
+      "small dog with ball"
+    ]
+  }
+}
