@@ -20,6 +20,13 @@
     "ko-KR": "대형견과 늑대",
     "it-IT": "Cani grandi e lupi"
   },
+  "image": "images/covers/bigdogs.webp",
+  "image_credit": {
+    "title": "Wolf close face",
+    "author": "Openverse",
+    "license": "CC0",
+    "source_url": "https://www.rawpixel.com/image/6016043/wolf-close-face-free-public-domain-cc0-photo"
+  },
   "sounds": [
     {
       "id": "bigdogs-great-dane",
@@ -47,7 +54,14 @@
       },
       "license": "CC0",
       "author": "minniemighty",
-      "source_url": "https://freesound.org/people/minniemighty/sounds/729597/"
+      "source_url": "https://freesound.org/people/minniemighty/sounds/729597/",
+      "image": "images/bigdogs/bigdogs-great-dane.webp",
+      "image_credit": {
+        "title": "Great Dane Blue",
+        "author": "jacque.visel",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/200699177@N03/53728779085"
+      }
     },
     {
       "id": "bigdogs-great-dane-bark",
@@ -75,7 +89,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "minniemighty",
-      "source_url": "https://freesound.org/people/minniemighty/sounds/729598/"
+      "source_url": "https://freesound.org/people/minniemighty/sounds/729598/",
+      "image": "images/bigdogs/bigdogs-great-dane-bark.webp",
+      "image_credit": {
+        "title": "P1020110 - Copy",
+        "author": "Greatdanedude",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:P1020110_-_Copy.JPG"
+      }
     },
     {
       "id": "bigdogs-bullmastiff",
@@ -103,7 +124,14 @@
       },
       "license": "CC-BY-3.0",
       "author": "Tomlija",
-      "source_url": "https://freesound.org/people/Tomlija/sounds/101415/"
+      "source_url": "https://freesound.org/people/Tomlija/sounds/101415/",
+      "image": "images/bigdogs/bigdogs-bullmastiff.webp",
+      "image_credit": {
+        "title": "A large brown dog sits against a dark background",
+        "author": "Ingo W. Dühring",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-large-brown-dog-sits-against-a-dark-background-wXsQExRGMl0"
+      }
     },
     {
       "id": "bigdogs-doberman",
@@ -131,7 +159,14 @@
       },
       "license": "CC0",
       "author": "stomachache",
-      "source_url": "https://freesound.org/people/stomachache/sounds/53257/"
+      "source_url": "https://freesound.org/people/stomachache/sounds/53257/",
+      "image": "images/bigdogs/bigdogs-doberman.webp",
+      "image_credit": {
+        "title": "Nellie the Doberman",
+        "author": "milwaukeeva",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/119019781@N02/53680969003"
+      }
     },
     {
       "id": "bigdogs-deep-woof",
@@ -159,7 +194,14 @@
       },
       "license": "CC0",
       "author": "JoMungus",
-      "source_url": "https://freesound.org/people/JoMungus/sounds/719810/"
+      "source_url": "https://freesound.org/people/JoMungus/sounds/719810/",
+      "image": "images/bigdogs/bigdogs-deep-woof.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6050989/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "bigdogs-lone-wolf",
@@ -187,7 +229,14 @@
       },
       "license": "CC0",
       "author": "betchkal",
-      "source_url": "https://freesound.org/people/betchkal/sounds/500646/"
+      "source_url": "https://freesound.org/people/betchkal/sounds/500646/",
+      "image": "images/bigdogs/bigdogs-lone-wolf.webp",
+      "image_credit": {
+        "title": "Free wolf howling snow image",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5924491/photo-image-background-public-domain-tree"
+      }
     },
     {
       "id": "bigdogs-coyotes",
@@ -215,7 +264,14 @@
       },
       "license": "CC0",
       "author": "SamsterBirdies",
-      "source_url": "https://freesound.org/people/SamsterBirdies/sounds/640059/"
+      "source_url": "https://freesound.org/people/SamsterBirdies/sounds/640059/",
+      "image": "images/bigdogs/bigdogs-coyotes.webp",
+      "image_credit": {
+        "title": "Coyote hunting sequence (2)",
+        "author": "YellowstoneNPS",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/80223459@N05/52184961541"
+      }
     },
     {
       "id": "bigdogs-lone-coyote",
@@ -243,7 +299,14 @@
       },
       "license": "CC0",
       "author": "Danjocross",
-      "source_url": "https://freesound.org/people/Danjocross/sounds/164268/"
+      "source_url": "https://freesound.org/people/Danjocross/sounds/164268/",
+      "image": "images/bigdogs/bigdogs-lone-coyote.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6045730/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "bigdogs-mountain-dogs",
@@ -271,7 +334,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "kevp888",
-      "source_url": "https://freesound.org/people/kevp888/sounds/753388/"
+      "source_url": "https://freesound.org/people/kevp888/sounds/753388/",
+      "image": "images/bigdogs/bigdogs-mountain-dogs.webp",
+      "image_credit": {
+        "title": "EnglishMastiffChurchill",
+        "author": "No machine-readable author provided. Blikly~commonswiki assumed (based on copyri",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:EnglishMastiffChurchill.JPG"
+      }
     },
     {
       "id": "bigdogs-wolf-pack",
@@ -299,7 +369,14 @@
       },
       "license": "CC0",
       "author": "Paresh",
-      "source_url": "https://freesound.org/people/Paresh/sounds/158780/"
+      "source_url": "https://freesound.org/people/Paresh/sounds/158780/",
+      "image": "images/bigdogs/bigdogs-wolf-pack.webp",
+      "image_credit": {
+        "title": "Free 2 wolf resting together",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5908028/photo-image-background-public-domain-tree"
+      }
     },
     {
       "id": "bigdogs-wolves-chorus",
@@ -327,7 +404,14 @@
       },
       "license": "CC0",
       "author": "ondrosik",
-      "source_url": "https://freesound.org/people/ondrosik/sounds/143568/"
+      "source_url": "https://freesound.org/people/ondrosik/sounds/143568/",
+      "image": "images/bigdogs/bigdogs-wolves-chorus.webp",
+      "image_credit": {
+        "title": "Canadian Timber Wolf",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5938553/canadian-timber-wolf"
+      }
     }
   ]
 }

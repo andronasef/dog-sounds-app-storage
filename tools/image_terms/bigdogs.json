@@ -1,0 +1,18 @@
+{
+  "terms": ["big dog", "large dog breed", "mastiff dog"],
+  "expect": ["coyote_wolf"],
+  "cover_terms": ["gray wolf portrait", "great dane"],
+  "sounds": {
+    "bigdogs-great-dane": ["great dane", "great dane dog"],
+    "bigdogs-great-dane-bark": ["harlequin great dane", "black great dane", "great dane"],
+    "bigdogs-bullmastiff": ["bullmastiff", "bull mastiff dog"],
+    "bigdogs-doberman": ["doberman", "doberman pinscher"],
+    "bigdogs-mountain-dogs": ["english mastiff", "mastiff", "pyrenean mastiff"],
+    "bigdogs-deep-woof": ["newfoundland dog", "saint bernard dog", "bernese mountain dog"],
+    "bigdogs-lone-wolf": ["wolf howling", "gray wolf"],
+    "bigdogs-wolf-pack": ["wolf pack", "wolves", "gray wolf"],
+    "bigdogs-wolves-chorus": ["wolves howling", "timber wolf", "gray wolf"],
+    "bigdogs-coyotes": ["coyote", "coyote howling"],
+    "bigdogs-lone-coyote": ["coyote portrait", "coyote"]
+  }
+}
