@@ -1,0 +1,445 @@
+{
+  "id": "everyday",
+  "emoji": "🐾",
+  "color": "butter",
+  "locked": true,
+  "order": 12,
+  "titles": {
+    "en": "Everyday Dog",
+    "en-US": "Everyday Dog",
+    "ar-EG": "يوميات الكلب",
+    "de-DE": "Hundealltag",
+    "es-ES": "Perro en casa",
+    "fil-PH": "Araw-araw ni Aso",
+    "fr-FR": "Chien au quotidien",
+    "hi-IN": "कुत्ते की दिनचर्या",
+    "id-ID": "Keseharian Anjing",
+    "pt-BR": "Dia a dia do cão",
+    "ru-RU": "Собака дома",
+    "ja-JP": "犬の日常",
+    "ko-KR": "강아지의 하루",
+    "it-IT": "Cane di tutti i giorni"
+  },
+  "sounds": [
+    {
+      "id": "everyday-panting-old-dog",
+      "file": "sounds/everyday/panting-old-dog.mp3",
+      "duration_ms": 10377,
+      "titles": {
+        "en": "Old Dog Panting",
+        "en-US": "Old Dog Panting",
+        "ar-EG": "كلب عجوز بينهج",
+        "de-DE": "Alter Hund hechelt",
+        "es-ES": "Perro mayor jadeando",
+        "fil-PH": "Matandang Asong Humihingal",
+        "fr-FR": "Vieux chien qui halète",
+        "hi-IN": "बूढ़ा कुत्ता हाँफता",
+        "id-ID": "Anjing Tua Terengah",
+        "pt-BR": "Cão velhinho ofegante",
+        "ru-RU": "Старый пёс дышит",
+        "ja-JP": "老犬のハアハア",
+        "ko-KR": "노견의 헥헥",
+        "it-IT": "Vecchio cane ansimante"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "PanFlutist",
+      "source_url": "https://freesound.org/people/PanFlutist/sounds/724909/"
+    },
+    {
+      "id": "everyday-snoring-afternoon",
+      "file": "sounds/everyday/snoring-afternoon.mp3",
+      "duration_ms": 14303,
+      "titles": {
+        "en": "Afternoon Snore",
+        "en-US": "Afternoon Snore",
+        "ar-EG": "شخير بعد الضهر",
+        "de-DE": "Nachmittagsschnarchen",
+        "es-ES": "Siesta con ronquidos",
+        "fil-PH": "Hilik sa Hapon",
+        "fr-FR": "Ronflement de sieste",
+        "hi-IN": "दोपहर के खर्राटे",
+        "id-ID": "Dengkuran Siang",
+        "pt-BR": "Ronco da tarde",
+        "ru-RU": "Дневной храп",
+        "ja-JP": "お昼寝のいびき",
+        "ko-KR": "낮잠 코골이",
+        "it-IT": "Russata pomeridiana"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "alexdecastro",
+      "source_url": "https://freesound.org/people/alexdecastro/sounds/709430/"
+    },
+    {
+      "id": "everyday-snoring-small-dog",
+      "file": "sounds/everyday/snoring-small-dog.mp3",
+      "duration_ms": 14937,
+      "titles": {
+        "en": "Little Dog Snoring",
+        "en-US": "Little Dog Snoring",
+        "ar-EG": "كلب صغير بيشخر",
+        "de-DE": "Kleiner Hund schnarcht",
+        "es-ES": "Perrito roncando",
+        "fil-PH": "Maliit na Asong Humihilik",
+        "fr-FR": "Petit chien qui ronfle",
+        "hi-IN": "छोटे कुत्ते के खर्राटे",
+        "id-ID": "Anjing Kecil Mendengkur",
+        "pt-BR": "Cãozinho roncando",
+        "ru-RU": "Маленький пёс храпит",
+        "ja-JP": "小型犬のいびき",
+        "ko-KR": "작은 강아지 코골이",
+        "it-IT": "Cagnolino che russa"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "Filmscore",
+      "source_url": "https://freesound.org/people/Filmscore/sounds/516872/"
+    },
+    {
+      "id": "everyday-drinking-water-bowl",
+      "file": "sounds/everyday/drinking-water-bowl.mp3",
+      "duration_ms": 10952,
+      "titles": {
+        "en": "Drinking from the Bowl",
+        "en-US": "Drinking from the Bowl",
+        "ar-EG": "بيشرب من الطبق",
+        "de-DE": "Trinkt aus dem Napf",
+        "es-ES": "Bebiendo del cuenco",
+        "fil-PH": "Umiinom sa Mangkok",
+        "fr-FR": "Boit dans sa gamelle",
+        "hi-IN": "कटोरे से पानी पीना",
+        "id-ID": "Minum dari Mangkuk",
+        "pt-BR": "Bebendo no potinho",
+        "ru-RU": "Пьёт из миски",
+        "ja-JP": "お皿から水を飲む",
+        "ko-KR": "물그릇에서 할짝",
+        "it-IT": "Beve dalla ciotola"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "artemditkovsky",
+      "source_url": "https://freesound.org/people/artemditkovsky/sounds/860331/"
+    },
+    {
+      "id": "everyday-drinking-sloppy",
+      "file": "sounds/everyday/drinking-sloppy.mp3",
+      "duration_ms": 17326,
+      "titles": {
+        "en": "Sloppy Drinker",
+        "en-US": "Sloppy Drinker",
+        "ar-EG": "بيشرب وبيبهدل الدنيا",
+        "de-DE": "Schlabber-Trinker",
+        "es-ES": "Bebedor desastroso",
+        "fil-PH": "Makalat Uminom",
+        "fr-FR": "Buveur baveux",
+        "hi-IN": "छप-छप पानी पीना",
+        "id-ID": "Minum Berantakan",
+        "pt-BR": "Bebendo todo babão",
+        "ru-RU": "Неаккуратно пьёт",
+        "ja-JP": "ガブガブ飲む",
+        "ko-KR": "철벅철벅 물 마시기",
+        "it-IT": "Bevitore pasticcione"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "RCSound99",
+      "source_url": "https://freesound.org/people/RCSound99/sounds/654042/"
+    },
+    {
+      "id": "everyday-eating-milk-bone",
+      "file": "sounds/everyday/eating-milk-bone.mp3",
+      "duration_ms": 11822,
+      "titles": {
+        "en": "Crunching a Biscuit",
+        "en-US": "Crunching a Biscuit",
+        "ar-EG": "بيقرمش بسكوتة",
+        "de-DE": "Knabbert einen Keks",
+        "es-ES": "Crujiendo una galleta",
+        "fil-PH": "Kumakagat ng Biskwit",
+        "fr-FR": "Croque un biscuit",
+        "hi-IN": "बिस्कुट कुरकुराना",
+        "id-ID": "Mengunyah Biskuit",
+        "pt-BR": "Crocando um biscoito",
+        "ru-RU": "Хрустит печеньем",
+        "ja-JP": "ビスケットをカリカリ",
+        "ko-KR": "비스킷 오도독",
+        "it-IT": "Sgranocchia un biscotto"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "aunrea",
+      "source_url": "https://freesound.org/people/aunrea/sounds/495657/"
+    },
+    {
+      "id": "everyday-eating-kibble",
+      "file": "sounds/everyday/eating-kibble.mp3",
+      "duration_ms": 11945,
+      "titles": {
+        "en": "Eating Kibble",
+        "en-US": "Eating Kibble",
+        "ar-EG": "بياكل الأكل الناشف",
+        "de-DE": "Frisst Trockenfutter",
+        "es-ES": "Comiendo pienso",
+        "fil-PH": "Kumakain ng Kibble",
+        "fr-FR": "Mange ses croquettes",
+        "hi-IN": "सूखा खाना खाना",
+        "id-ID": "Makan Kibble",
+        "pt-BR": "Comendo ração",
+        "ru-RU": "Ест сухой корм",
+        "ja-JP": "カリカリを食べる",
+        "ko-KR": "사료 먹기",
+        "it-IT": "Mangia le crocchette"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "aisselles",
+      "source_url": "https://freesound.org/people/aisselles/sounds/645560/"
+    },
+    {
+      "id": "everyday-shaking-off",
+      "file": "sounds/everyday/shaking-off.mp3",
+      "duration_ms": 3830,
+      "titles": {
+        "en": "Shake It Off",
+        "en-US": "Shake It Off",
+        "ar-EG": "بينفض نفسه",
+        "de-DE": "Schüttelt sich ab",
+        "es-ES": "Sacudiéndose",
+        "fil-PH": "Nagpapagpag",
+        "fr-FR": "S'ébroue",
+        "hi-IN": "शरीर झटकना",
+        "id-ID": "Mengibas Badan",
+        "pt-BR": "Se sacudindo",
+        "ru-RU": "Отряхивается",
+        "ja-JP": "ブルブル身震い",
+        "ko-KR": "털 털기",
+        "it-IT": "Si scrolla"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "jocelynlopez",
+      "source_url": "https://freesound.org/people/jocelynlopez/sounds/635115/"
+    },
+    {
+      "id": "everyday-shaking-collar",
+      "file": "sounds/everyday/shaking-collar.mp3",
+      "duration_ms": 1703,
+      "titles": {
+        "en": "Collar Shake",
+        "en-US": "Collar Shake",
+        "ar-EG": "هزة الطوق",
+        "de-DE": "Halsband-Schütteln",
+        "es-ES": "Sacudida del collar",
+        "fil-PH": "Kalog ng Kuwelyo",
+        "fr-FR": "Secoue son collier",
+        "hi-IN": "पट्टे की खनक",
+        "id-ID": "Kalung Bergoyang",
+        "pt-BR": "Chacoalhando a coleira",
+        "ru-RU": "Звон ошейника",
+        "ja-JP": "首輪がチャリン",
+        "ko-KR": "목줄 찰랑",
+        "it-IT": "Scossa del collare"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "jedg",
+      "source_url": "https://freesound.org/people/jedg/sounds/505822/"
+    },
+    {
+      "id": "everyday-shaking-ears",
+      "file": "sounds/everyday/shaking-ears.mp3",
+      "duration_ms": 408,
+      "titles": {
+        "en": "Ear Flaps",
+        "en-US": "Ear Flaps",
+        "ar-EG": "رفرفة الودان",
+        "de-DE": "Ohrenflattern",
+        "es-ES": "Orejas al viento",
+        "fil-PH": "Pagaspas ng Tainga",
+        "fr-FR": "Oreilles qui claquent",
+        "hi-IN": "कान फड़फड़ाना",
+        "id-ID": "Kibasan Telinga",
+        "pt-BR": "Orelhas balançando",
+        "ru-RU": "Хлопают уши",
+        "ja-JP": "耳がパタパタ",
+        "ko-KR": "귀 펄럭펄럭",
+        "it-IT": "Orecchie che sbattono"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "AmberdeMeillon",
+      "source_url": "https://freesound.org/people/AmberdeMeillon/sounds/443042/"
+    },
+    {
+      "id": "everyday-scratching-door",
+      "file": "sounds/everyday/scratching-door.mp3",
+      "duration_ms": 381,
+      "titles": {
+        "en": "Scratching at the Door",
+        "en-US": "Scratching at the Door",
+        "ar-EG": "بيخربش في الباب",
+        "de-DE": "Kratzt an der Tür",
+        "es-ES": "Rascando la puerta",
+        "fil-PH": "Kinakalmot ang Pinto",
+        "fr-FR": "Gratte à la porte",
+        "hi-IN": "दरवाज़ा खरोंचना",
+        "id-ID": "Mencakar Pintu",
+        "pt-BR": "Arranhando a porta",
+        "ru-RU": "Скребётся в дверь",
+        "ja-JP": "ドアをカリカリ",
+        "ko-KR": "문 긁기",
+        "it-IT": "Gratta la porta"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Anthousai",
+      "source_url": "https://freesound.org/people/Anthousai/sounds/398728/"
+    },
+    {
+      "id": "everyday-scratching-floor",
+      "file": "sounds/everyday/scratching-floor.mp3",
+      "duration_ms": 3914,
+      "titles": {
+        "en": "Scratching the Floor",
+        "en-US": "Scratching the Floor",
+        "ar-EG": "بيخربش في الأرض",
+        "de-DE": "Kratzt am Boden",
+        "es-ES": "Rascando el suelo",
+        "fil-PH": "Kinakalmot ang Sahig",
+        "fr-FR": "Gratte le sol",
+        "hi-IN": "फ़र्श खरोंचना",
+        "id-ID": "Mencakar Lantai",
+        "pt-BR": "Arranhando o chão",
+        "ru-RU": "Скребёт пол",
+        "ja-JP": "床をカリカリ",
+        "ko-KR": "바닥 긁기",
+        "it-IT": "Gratta il pavimento"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "slv1",
+      "source_url": "https://freesound.org/people/slv1/sounds/461563/"
+    },
+    {
+      "id": "everyday-panting-hot-day",
+      "file": "sounds/everyday/panting-hot-day.mp3",
+      "duration_ms": 10942,
+      "titles": {
+        "en": "Panting on a Hot Day",
+        "en-US": "Panting on a Hot Day",
+        "ar-EG": "نهجان في يوم حر",
+        "de-DE": "Hecheln an heißem Tag",
+        "es-ES": "Jadeo en día caluroso",
+        "fil-PH": "Hingal sa Mainit na Araw",
+        "fr-FR": "Halète par forte chaleur",
+        "hi-IN": "गर्मी में हाँफना",
+        "id-ID": "Terengah di Hari Panas",
+        "pt-BR": "Ofegante no calor",
+        "ru-RU": "Дышит в жару",
+        "ja-JP": "暑い日のハアハア",
+        "ko-KR": "더운 날 헥헥",
+        "it-IT": "Ansima per il caldo"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "SavReese",
+      "source_url": "https://freesound.org/people/SavReese/sounds/595484/"
+    },
+    {
+      "id": "everyday-snoring-frenchie",
+      "file": "sounds/everyday/snoring-frenchie.mp3",
+      "duration_ms": 15756,
+      "titles": {
+        "en": "Frenchie Snoring",
+        "en-US": "Frenchie Snoring",
+        "ar-EG": "بولدوج فرنساوي بيشخر",
+        "de-DE": "Frenchie schnarcht",
+        "es-ES": "Bulldog francés roncando",
+        "fil-PH": "Humihilik na Frenchie",
+        "fr-FR": "Bouledogue qui ronfle",
+        "hi-IN": "फ़्रेंच बुलडॉग के खर्राटे",
+        "id-ID": "Frenchie Mendengkur",
+        "pt-BR": "Buldogue francês roncando",
+        "ru-RU": "Храп французского бульдога",
+        "ja-JP": "フレブルのいびき",
+        "ko-KR": "프렌치불독 코골이",
+        "it-IT": "Bulldog francese che russa"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "daddy_z",
+      "source_url": "https://freesound.org/people/daddy_z/sounds/700316/"
+    },
+    {
+      "id": "everyday-scratching-and-shaking",
+      "file": "sounds/everyday/scratching-and-shaking.mp3",
+      "duration_ms": 11814,
+      "titles": {
+        "en": "Scratch and Shake",
+        "en-US": "Scratch and Shake",
+        "ar-EG": "هرش ونفضة",
+        "de-DE": "Kratzen und Schütteln",
+        "es-ES": "Rascarse y sacudirse",
+        "fil-PH": "Kamot at Pagpag",
+        "fr-FR": "Gratouille et s'ébroue",
+        "hi-IN": "खुजाना और झटकना",
+        "id-ID": "Garuk dan Kibas",
+        "pt-BR": "Coçando e sacudindo",
+        "ru-RU": "Чешется и отряхивается",
+        "ja-JP": "カイカイとブルブル",
+        "ko-KR": "벅벅 긁고 털기",
+        "it-IT": "Grattata e scrollata"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "peridactyloptrix",
+      "source_url": "https://freesound.org/people/peridactyloptrix/sounds/237123/"
+    }
+  ]
+}
