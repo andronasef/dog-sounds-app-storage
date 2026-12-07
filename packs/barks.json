@@ -90,6 +90,454 @@
       "license": "CC0",
       "author": "yunjish",
       "source_url": "https://freesound.org/people/yunjish/sounds/608732/"
+    },
+    {
+      "id": "barks-distant-bark",
+      "file": "sounds/barks/distant-bark.mp3",
+      "duration_ms": 589,
+      "titles": {
+        "en": "Distant Bark",
+        "en-US": "Distant Bark",
+        "ar-EG": "نباح من بعيد",
+        "de-DE": "Fernes Bellen",
+        "es-ES": "Ladrido lejano",
+        "fil-PH": "Malayong Tahol",
+        "fr-FR": "Aboiement lointain",
+        "hi-IN": "दूर की भौंक",
+        "id-ID": "Gonggongan Jauh",
+        "pt-BR": "Latido distante",
+        "ru-RU": "Далёкий лай",
+        "ja-JP": "遠くの吠え声",
+        "ko-KR": "멀리서 짖는 소리",
+        "it-IT": "Abbaio lontano"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "SpaceJoe",
+      "source_url": "https://freesound.org/people/SpaceJoe/sounds/485961/"
+    },
+    {
+      "id": "barks-big-dog-woof",
+      "file": "sounds/barks/big-dog-woof.mp3",
+      "duration_ms": 4198,
+      "titles": {
+        "en": "Big Dog Woof",
+        "en-US": "Big Dog Woof",
+        "ar-EG": "نباح كلب كبير",
+        "de-DE": "Großes Wuff",
+        "es-ES": "Guau de perro grande",
+        "fil-PH": "Kahol ng Malaking Aso",
+        "fr-FR": "Gros wouf",
+        "hi-IN": "बड़े कुत्ते की भौंक",
+        "id-ID": "Guk Anjing Besar",
+        "pt-BR": "Au-au de cão grande",
+        "ru-RU": "Басистый гав",
+        "ja-JP": "大型犬のワン",
+        "ko-KR": "큰 개의 멍멍",
+        "it-IT": "Bau del cagnone"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "v23",
+      "source_url": "https://freesound.org/people/v23/sounds/440866/"
+    },
+    {
+      "id": "barks-single-woof",
+      "file": "sounds/barks/single-woof.mp3",
+      "duration_ms": 337,
+      "titles": {
+        "en": "Single Woof",
+        "en-US": "Single Woof",
+        "ar-EG": "نبحة واحدة",
+        "de-DE": "Einmal Wuff",
+        "es-ES": "Un solo guau",
+        "fil-PH": "Isang Kahol",
+        "fr-FR": "Un seul wouf",
+        "hi-IN": "एक भौंक",
+        "id-ID": "Satu Guk",
+        "pt-BR": "Um só au",
+        "ru-RU": "Одиночный гав",
+        "ja-JP": "ワン！",
+        "ko-KR": "멍 한 번",
+        "it-IT": "Un solo bau"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "haulaway",
+      "source_url": "https://freesound.org/people/haulaway/sounds/630648/"
+    },
+    {
+      "id": "barks-small-guard-dog",
+      "file": "sounds/barks/small-guard-dog.mp3",
+      "duration_ms": 5131,
+      "titles": {
+        "en": "Small Guard Dog",
+        "en-US": "Small Guard Dog",
+        "ar-EG": "حارس صغير",
+        "de-DE": "Kleiner Wachhund",
+        "es-ES": "Pequeño guardián",
+        "fil-PH": "Maliit na Bantay",
+        "fr-FR": "Petit chien de garde",
+        "hi-IN": "छोटा पहरेदार",
+        "id-ID": "Penjaga Mungil",
+        "pt-BR": "Pequeno guarda",
+        "ru-RU": "Маленький сторож",
+        "ja-JP": "小さな番犬",
+        "ko-KR": "작은 경비견",
+        "it-IT": "Piccolo guardiano"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Jofae",
+      "source_url": "https://freesound.org/people/Jofae/sounds/361544/"
+    },
+    {
+      "id": "barks-happy-terrier",
+      "file": "sounds/barks/happy-terrier.mp3",
+      "duration_ms": 4000,
+      "titles": {
+        "en": "Happy Terrier",
+        "en-US": "Happy Terrier",
+        "ar-EG": "ترير سعيد",
+        "de-DE": "Fröhlicher Terrier",
+        "es-ES": "Terrier feliz",
+        "fil-PH": "Masayang Terrier",
+        "fr-FR": "Terrier joyeux",
+        "hi-IN": "खुश टेरियर",
+        "id-ID": "Terrier Ceria",
+        "pt-BR": "Terrier feliz",
+        "ru-RU": "Весёлый терьер",
+        "ja-JP": "ご機嫌なテリア",
+        "ko-KR": "신난 테리어",
+        "it-IT": "Terrier felice"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "MisterTood",
+      "source_url": "https://freesound.org/people/MisterTood/sounds/9031/"
+    },
+    {
+      "id": "barks-yappy-barks",
+      "file": "sounds/barks/yappy-barks.mp3",
+      "duration_ms": 4000,
+      "titles": {
+        "en": "Yappy Barks",
+        "en-US": "Yappy Barks",
+        "ar-EG": "نباح حاد",
+        "de-DE": "Kläffkonzert",
+        "es-ES": "Ladridos agudos",
+        "fil-PH": "Matinis na Kahol",
+        "fr-FR": "Jappements",
+        "hi-IN": "तीखी भौंक",
+        "id-ID": "Gonggongan Nyaring",
+        "pt-BR": "Latidos agudos",
+        "ru-RU": "Звонкий лай",
+        "ja-JP": "キャンキャン吠え",
+        "ko-KR": "앙앙 짖기",
+        "it-IT": "Abbai acuti"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "ivolipa",
+      "source_url": "https://freesound.org/people/ivolipa/sounds/332457/"
+    },
+    {
+      "id": "barks-yard-dog",
+      "file": "sounds/barks/yard-dog.mp3",
+      "duration_ms": 5406,
+      "titles": {
+        "en": "Yard Dog",
+        "en-US": "Yard Dog",
+        "ar-EG": "كلب الحوش",
+        "de-DE": "Hofhund",
+        "es-ES": "Perro del patio",
+        "fil-PH": "Aso sa Bakuran",
+        "fr-FR": "Chien de cour",
+        "hi-IN": "आँगन का कुत्ता",
+        "id-ID": "Anjing Halaman",
+        "pt-BR": "Cão do quintal",
+        "ru-RU": "Дворовый пёс",
+        "ja-JP": "庭の番犬",
+        "ko-KR": "마당 개",
+        "it-IT": "Cane da cortile"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "mernantau",
+      "source_url": "https://freesound.org/people/mernantau/sounds/766162/"
+    },
+    {
+      "id": "barks-barking-back",
+      "file": "sounds/barks/barking-back.mp3",
+      "duration_ms": 3654,
+      "titles": {
+        "en": "Barking Back",
+        "en-US": "Barking Back",
+        "ar-EG": "نباح متبادل",
+        "de-DE": "Zurückbellen",
+        "es-ES": "Ladrando de vuelta",
+        "fil-PH": "Gantihang Kahol",
+        "fr-FR": "Il répond en aboyant",
+        "hi-IN": "जवाबी भौंक",
+        "id-ID": "Balas Menggonggong",
+        "pt-BR": "Latindo de volta",
+        "ru-RU": "Перелай",
+        "ja-JP": "吠え返し",
+        "ko-KR": "맞받아 짖기",
+        "it-IT": "Abbaia in risposta"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "wateenfotos",
+      "source_url": "https://freesound.org/people/wateenfotos/sounds/749352/"
+    },
+    {
+      "id": "barks-door-alarm",
+      "file": "sounds/barks/door-alarm.mp3",
+      "duration_ms": 5544,
+      "titles": {
+        "en": "Door Alarm",
+        "en-US": "Door Alarm",
+        "ar-EG": "إنذار عند الباب",
+        "de-DE": "Alarm an der Tür",
+        "es-ES": "Alarma en la puerta",
+        "fil-PH": "Alarma sa Pinto",
+        "fr-FR": "Alerte à la porte",
+        "hi-IN": "दरवाज़े पर अलार्म",
+        "id-ID": "Siaga di Pintu",
+        "pt-BR": "Alarme na porta",
+        "ru-RU": "Тревога у двери",
+        "ja-JP": "玄関で警戒",
+        "ko-KR": "현관 경보",
+        "it-IT": "Allarme alla porta"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "f-r-a-g-i-l-e",
+      "source_url": "https://freesound.org/people/f-r-a-g-i-l-e/sounds/450885/"
+    },
+    {
+      "id": "barks-little-barker",
+      "file": "sounds/barks/little-barker.mp3",
+      "duration_ms": 5960,
+      "titles": {
+        "en": "Little Barker",
+        "en-US": "Little Barker",
+        "ar-EG": "النباح الصغير",
+        "de-DE": "Kleiner Beller",
+        "es-ES": "Pequeño ladrador",
+        "fil-PH": "Maliit na Tahulero",
+        "fr-FR": "Petit aboyeur",
+        "hi-IN": "नन्हा भौंकू",
+        "id-ID": "Penggonggong Kecil",
+        "pt-BR": "Latidor pequeno",
+        "ru-RU": "Маленький брехун",
+        "ja-JP": "小さな吠え犬",
+        "ko-KR": "꼬마 멍멍이",
+        "it-IT": "Piccolo abbaiatore"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Garuda1982",
+      "source_url": "https://freesound.org/people/Garuda1982/sounds/528284/"
+    },
+    {
+      "id": "barks-village-bark",
+      "file": "sounds/barks/village-bark.mp3",
+      "duration_ms": 1706,
+      "titles": {
+        "en": "Village Bark",
+        "en-US": "Village Bark",
+        "ar-EG": "نباح في القرية",
+        "de-DE": "Dorfhund",
+        "es-ES": "Ladrido del pueblo",
+        "fil-PH": "Tahol sa Baryo",
+        "fr-FR": "Aboiement au village",
+        "hi-IN": "गाँव की भौंक",
+        "id-ID": "Gonggongan Desa",
+        "pt-BR": "Latido na vila",
+        "ru-RU": "Деревенский лай",
+        "ja-JP": "村の吠え声",
+        "ko-KR": "시골 개 짖는 소리",
+        "it-IT": "Abbaio di paese"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "felix.blume",
+      "source_url": "https://freesound.org/people/felix.blume/sounds/832435/"
+    },
+    {
+      "id": "barks-husky-woof",
+      "file": "sounds/barks/husky-woof.mp3",
+      "duration_ms": 1365,
+      "titles": {
+        "en": "Husky Woof",
+        "en-US": "Husky Woof",
+        "ar-EG": "نبحة هاسكي",
+        "de-DE": "Husky-Wuff",
+        "es-ES": "Guau de husky",
+        "fil-PH": "Kahol ng Husky",
+        "fr-FR": "Wouf de husky",
+        "hi-IN": "हस्की की भौंक",
+        "id-ID": "Guk Husky",
+        "pt-BR": "Au de husky",
+        "ru-RU": "Гав хаски",
+        "ja-JP": "ハスキーのワン",
+        "ko-KR": "허스키의 멍",
+        "it-IT": "Bau di husky"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Wdomino",
+      "source_url": "https://freesound.org/people/Wdomino/sounds/517128/"
+    },
+    {
+      "id": "barks-double-woof",
+      "file": "sounds/barks/double-woof.mp3",
+      "duration_ms": 2737,
+      "titles": {
+        "en": "Double Woof",
+        "en-US": "Double Woof",
+        "ar-EG": "نبحتان",
+        "de-DE": "Doppel-Wuff",
+        "es-ES": "Doble guau",
+        "fil-PH": "Dobleng Kahol",
+        "fr-FR": "Double wouf",
+        "hi-IN": "दोहरी भौंक",
+        "id-ID": "Guk Guk",
+        "pt-BR": "Au-au duplo",
+        "ru-RU": "Двойной гав",
+        "ja-JP": "ワンワン",
+        "ko-KR": "멍멍 두 번",
+        "it-IT": "Doppio bau"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "ivolipa",
+      "source_url": "https://freesound.org/people/ivolipa/sounds/328729/"
+    },
+    {
+      "id": "barks-hound-bark",
+      "file": "sounds/barks/hound-bark.mp3",
+      "duration_ms": 4000,
+      "titles": {
+        "en": "Hound Bark",
+        "en-US": "Hound Bark",
+        "ar-EG": "نباح كلب صيد",
+        "de-DE": "Jagdhund-Bellen",
+        "es-ES": "Ladrido de sabueso",
+        "fil-PH": "Kahol ng Hound",
+        "fr-FR": "Aboiement de chien courant",
+        "hi-IN": "शिकारी कुत्ते की भौंक",
+        "id-ID": "Gonggongan Anjing Pemburu",
+        "pt-BR": "Latido de sabujo",
+        "ru-RU": "Лай гончей",
+        "ja-JP": "猟犬の吠え声",
+        "ko-KR": "사냥개 짖는 소리",
+        "it-IT": "Abbaio di segugio"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "tbsounddesigns",
+      "source_url": "https://freesound.org/people/tbsounddesigns/sounds/475360/"
+    },
+    {
+      "id": "barks-coonhound",
+      "file": "sounds/barks/coonhound.mp3",
+      "duration_ms": 4261,
+      "titles": {
+        "en": "Coonhound Bay",
+        "en-US": "Coonhound Bay",
+        "ar-EG": "نباح كونهاوند",
+        "de-DE": "Coonhound-Gebell",
+        "es-ES": "Aullido de coonhound",
+        "fil-PH": "Alulong ng Coonhound",
+        "fr-FR": "Récri du coonhound",
+        "hi-IN": "कूनहाउंड की पुकार",
+        "id-ID": "Salakan Coonhound",
+        "pt-BR": "Latido de coonhound",
+        "ru-RU": "Голос кунхаунда",
+        "ja-JP": "クーンハウンドの声",
+        "ko-KR": "쿤하운드의 울음",
+        "it-IT": "Latrato del coonhound"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "hawkradio",
+      "source_url": "https://freesound.org/people/hawkradio/sounds/750459/"
+    },
+    {
+      "id": "barks-delivery-alert",
+      "file": "sounds/barks/delivery-alert.mp3",
+      "duration_ms": 2925,
+      "titles": {
+        "en": "Delivery Alert",
+        "en-US": "Delivery Alert",
+        "ar-EG": "تنبيه عامل التوصيل",
+        "de-DE": "Paketbote-Alarm",
+        "es-ES": "Aviso al repartidor",
+        "fil-PH": "Babala sa Kartero",
+        "fr-FR": "Alerte au livreur",
+        "hi-IN": "डिलीवरी पर चेतावनी",
+        "id-ID": "Siaga Kurir",
+        "pt-BR": "Alerta do entregador",
+        "ru-RU": "Тревога: курьер!",
+        "ja-JP": "配達員に警戒",
+        "ko-KR": "택배 경보",
+        "it-IT": "Allerta corriere"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "JPBILLINGSLEYJR",
+      "source_url": "https://freesound.org/people/JPBILLINGSLEYJR/sounds/779209/"
     }
   ]
 }
