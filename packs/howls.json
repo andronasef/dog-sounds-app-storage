@@ -1,0 +1,53 @@
+{
+  "id": "howls",
+  "emoji": "🌕",
+  "color": "lilac",
+  "locked": false,
+  "order": 5,
+  "titles": {
+    "en": "Howls",
+    "en-US": "Howls",
+    "ar-EG": "عواء",
+    "de-DE": "Heulen",
+    "es-ES": "Aullidos",
+    "fil-PH": "Alulong",
+    "fr-FR": "Hurlements",
+    "hi-IN": "हुआँ-हुआँ",
+    "id-ID": "Lolongan",
+    "pt-BR": "Uivos",
+    "ru-RU": "Вой",
+    "ja-JP": "遠吠え",
+    "ko-KR": "하울링",
+    "it-IT": "Ululati"
+  },
+  "sounds": [
+    {
+      "id": "howls-hound-howl",
+      "file": "sounds/howls/hound-howl.mp3",
+      "duration_ms": 3340,
+      "titles": {
+        "en": "Hound Howl",
+        "en-US": "Hound Howl",
+        "ar-EG": "عواء كلب صيد",
+        "de-DE": "Jagdhund-Heulen",
+        "es-ES": "Aullido de sabueso",
+        "fil-PH": "Alulong ng Hound",
+        "fr-FR": "Hurlement de chien courant",
+        "hi-IN": "शिकारी कुत्ते का हुआँ",
+        "id-ID": "Lolongan Anjing Pemburu",
+        "pt-BR": "Uivo de cão de caça",
+        "ru-RU": "Вой гончей",
+        "ja-JP": "猟犬の遠吠え",
+        "ko-KR": "사냥개 하울링",
+        "it-IT": "Ululato del segugio"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "abhisheky948",
+      "source_url": "https://freesound.org/people/abhisheky948/sounds/625499/"
+    }
+  ]
+}
