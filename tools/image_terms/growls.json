@@ -1,0 +1,22 @@
+{
+  "terms": ["growling dog", "dog showing teeth", "angry dog", "guard dog", "dog tug of war", "dog snarling"],
+  "expect": [],
+  "cover_terms": ["dog snarling", "growling dog close up", "dog bared teeth"],
+  "sounds": {
+    "growls-low-growl": ["growling dog", "dog staring"],
+    "growls-bark-and-growl": ["guard dog barking", "angry dog"],
+    "growls-mirror-growl": ["dog looking in mirror", "dog reflection"],
+    "growls-warning-growl": ["dog showing teeth", "guard dog"],
+    "growls-mystery-growl": ["alert dog", "dog on guard"],
+    "growls-tug-growl": ["dog tug of war", "belgian malinois"],
+    "growls-small-dog-grumble": ["grumpy chihuahua", "small dog portrait"],
+    "growls-shih-tzu-growl": ["shih tzu", "shih tzu dog"],
+    "growls-snarl": ["dog snarling", "snarling dog teeth"],
+    "growls-play-growl": ["dog playing with toy", "dog playing rope"],
+    "growls-playful-grumble": ["playful dog", "dog play bow"],
+    "growls-dachshund-play-growl": ["dachshund playing", "dachshund"],
+    "growls-small-snarl-bark": ["small terrier barking", "jack russell barking"],
+    "growls-very-angry-dog": ["dog barking aggressive", "dog growling teeth", "grumpy dog face"],
+    "growls-shepherd-tug-growl": ["german shepherd tug", "german shepherd"]
+  }
+}

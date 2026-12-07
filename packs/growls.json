@@ -20,6 +20,13 @@
     "ko-KR": "으르렁",
     "it-IT": "Ringhi"
   },
+  "image": "images/covers/growls.webp",
+  "image_credit": {
+    "title": "Canines bite into work 131125-F-BH151-183",
+    "author": "Senior Airman LAUSANNE KINDER",
+    "license": "PDM",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Canines_bite_into_work_131125-F-BH151-183.jpg"
+  },
   "sounds": [
     {
       "id": "growls-low-growl",
@@ -47,7 +54,14 @@
       },
       "license": "CC0",
       "author": "randbsoundbites",
-      "source_url": "https://freesound.org/people/randbsoundbites/sounds/829986/"
+      "source_url": "https://freesound.org/people/randbsoundbites/sounds/829986/",
+      "image": "images/growls/growls-low-growl.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6046157/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "growls-bark-and-growl",
@@ -75,7 +89,14 @@
       },
       "license": "CC0",
       "author": "abhisheky948",
-      "source_url": "https://freesound.org/people/abhisheky948/sounds/625501/"
+      "source_url": "https://freesound.org/people/abhisheky948/sounds/625501/",
+      "image": "images/growls/growls-bark-and-growl.webp",
+      "image_credit": {
+        "title": "Free angry dog muzzle image",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5922810/photo-image-background-public-domain-green"
+      }
     },
     {
       "id": "growls-mirror-growl",
@@ -103,7 +124,14 @@
       },
       "license": "CC0",
       "author": "Mystikuum",
-      "source_url": "https://freesound.org/people/Mystikuum/sounds/401820/"
+      "source_url": "https://freesound.org/people/Mystikuum/sounds/401820/",
+      "image": "images/growls/growls-mirror-growl.webp",
+      "image_credit": {
+        "title": "Bernese mountain dog in mirror",
+        "author": "BunbunYU",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bernese_mountain_dog_in_mirror.jpg"
+      }
     },
     {
       "id": "growls-warning-growl",
@@ -131,7 +159,14 @@
       },
       "license": "CC0",
       "author": "15GPanskaBokstefflova_Nicola",
-      "source_url": "https://freesound.org/people/15GPanskaBokstefflova_Nicola/sounds/461519/"
+      "source_url": "https://freesound.org/people/15GPanskaBokstefflova_Nicola/sounds/461519/",
+      "image": "images/growls/growls-warning-growl.webp",
+      "image_credit": {
+        "title": "Guarding The Bone",
+        "author": "cogdogblog",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/37996646802@N01/35227005251"
+      }
     },
     {
       "id": "growls-mystery-growl",
@@ -159,7 +194,14 @@
       },
       "license": "CC0",
       "author": "akiuee",
-      "source_url": "https://freesound.org/people/akiuee/sounds/337167/"
+      "source_url": "https://freesound.org/people/akiuee/sounds/337167/",
+      "image": "images/growls/growls-mystery-growl.webp",
+      "image_credit": {
+        "title": "Husky Animal",
+        "author": "Matt Bango",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/husky-animal-SLL65ROOYO"
+      }
     },
     {
       "id": "growls-tug-growl",
@@ -187,7 +229,14 @@
       },
       "license": "CC0",
       "author": "qubodup",
-      "source_url": "https://freesound.org/people/qubodup/sounds/823544/"
+      "source_url": "https://freesound.org/people/qubodup/sounds/823544/",
+      "image": "images/growls/growls-tug-growl.webp",
+      "image_credit": {
+        "title": "K-9 Kahr Retires",
+        "author": "blmcalifornia",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/50976304@N07/51913288432"
+      }
     },
     {
       "id": "growls-small-dog-grumble",
@@ -215,7 +264,14 @@
       },
       "license": "CC0",
       "author": "michorvath",
-      "source_url": "https://freesound.org/people/michorvath/sounds/388245/"
+      "source_url": "https://freesound.org/people/michorvath/sounds/388245/",
+      "image": "images/growls/growls-small-dog-grumble.webp",
+      "image_credit": {
+        "title": "Small munsterlander",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6035181/small-munsterlander-free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "growls-shih-tzu-growl",
@@ -243,7 +299,14 @@
       },
       "license": "CC0",
       "author": "Glitchedtones",
-      "source_url": "https://freesound.org/people/Glitchedtones/sounds/372537/"
+      "source_url": "https://freesound.org/people/Glitchedtones/sounds/372537/",
+      "image": "images/growls/growls-shih-tzu-growl.webp",
+      "image_credit": {
+        "title": "Free close brown shih tzu",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5925426/photo-image-background-face-public-domain"
+      }
     },
     {
       "id": "growls-snarl",
@@ -271,7 +334,14 @@
       },
       "license": "CC0",
       "author": "DaniloSFX",
-      "source_url": "https://freesound.org/people/DaniloSFX/sounds/672736/"
+      "source_url": "https://freesound.org/people/DaniloSFX/sounds/672736/",
+      "image": "images/growls/growls-snarl.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6057814/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "growls-play-growl",
@@ -299,7 +369,14 @@
       },
       "license": "CC0",
       "author": "AntManB",
-      "source_url": "https://freesound.org/people/AntManB/sounds/593707/"
+      "source_url": "https://freesound.org/people/AntManB/sounds/593707/",
+      "image": "images/growls/growls-play-growl.webp",
+      "image_credit": {
+        "title": "Cocker spaniel playing grass",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3286727/free-photo-image-dog-playing-animal-brown"
+      }
     },
     {
       "id": "growls-playful-grumble",
@@ -327,7 +404,14 @@
       },
       "license": "CC0",
       "author": "Steph_Rabe_Bern",
-      "source_url": "https://freesound.org/people/Steph_Rabe_Bern/sounds/844385/"
+      "source_url": "https://freesound.org/people/Steph_Rabe_Bern/sounds/844385/",
+      "image": "images/growls/growls-playful-grumble.webp",
+      "image_credit": {
+        "title": "Dog Pet",
+        "author": "World Wildlife",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dog-pet-1SL1WXQQWB"
+      }
     },
     {
       "id": "growls-dachshund-play-growl",
@@ -355,7 +439,14 @@
       },
       "license": "CC0",
       "author": "5deMayo",
-      "source_url": "https://freesound.org/people/5deMayo/sounds/169143/"
+      "source_url": "https://freesound.org/people/5deMayo/sounds/169143/",
+      "image": "images/growls/growls-dachshund-play-growl.webp",
+      "image_credit": {
+        "title": "Photogenic Dachshund",
+        "author": "Studio 7042",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/photogenic-dachshund-AQ4CJTQCWJ"
+      }
     },
     {
       "id": "growls-small-snarl-bark",
@@ -383,7 +474,14 @@
       },
       "license": "CC0",
       "author": "michorvath",
-      "source_url": "https://freesound.org/people/michorvath/sounds/270590/"
+      "source_url": "https://freesound.org/people/michorvath/sounds/270590/",
+      "image": "images/growls/growls-small-snarl-bark.webp",
+      "image_credit": {
+        "title": "Angry_Doggie",
+        "author": "ella.masterson6",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/199601570@N06/53398688405"
+      }
     },
     {
       "id": "growls-very-angry-dog",
@@ -411,7 +509,14 @@
       },
       "license": "CC0",
       "author": "locontrario23",
-      "source_url": "https://freesound.org/people/locontrario23/sounds/395921/"
+      "source_url": "https://freesound.org/people/locontrario23/sounds/395921/",
+      "image": "images/growls/growls-very-angry-dog.webp",
+      "image_credit": {
+        "title": "Three small dogs guarding a roller in Berlin",
+        "author": "wwward0",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/15802578@N00/51708578223"
+      }
     },
     {
       "id": "growls-shepherd-tug-growl",
@@ -439,7 +544,14 @@
       },
       "license": "CC0",
       "author": "lukofinc",
-      "source_url": "https://freesound.org/people/lukofinc/sounds/246227/"
+      "source_url": "https://freesound.org/people/lukofinc/sounds/246227/",
+      "image": "images/growls/growls-shepherd-tug-growl.webp",
+      "image_credit": {
+        "title": "Dog days of winter 150226-F-BO262-057",
+        "author": "Roland Balik",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dog_days_of_winter_150226-F-BO262-057.jpg"
+      }
     }
   ]
 }
