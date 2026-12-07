@@ -1,0 +1,53 @@
+{
+  "id": "funny",
+  "emoji": "😂",
+  "color": "butter",
+  "locked": false,
+  "order": 8,
+  "titles": {
+    "en": "Funny",
+    "en-US": "Funny",
+    "ar-EG": "مضحك",
+    "de-DE": "Lustig",
+    "es-ES": "Divertidos",
+    "fil-PH": "Nakakatawa",
+    "fr-FR": "Drôles",
+    "hi-IN": "मज़ेदार",
+    "id-ID": "Lucu",
+    "pt-BR": "Engraçados",
+    "ru-RU": "Смешные",
+    "ja-JP": "おもしろ",
+    "ko-KR": "웃긴 소리",
+    "it-IT": "Divertenti"
+  },
+  "sounds": [
+    {
+      "id": "funny-sneeze",
+      "file": "sounds/funny/sneeze.mp3",
+      "duration_ms": 2021,
+      "titles": {
+        "en": "Sneeze",
+        "en-US": "Sneeze",
+        "ar-EG": "عطسة",
+        "de-DE": "Niesen",
+        "es-ES": "Estornudo",
+        "fil-PH": "Bahing",
+        "fr-FR": "Éternuement",
+        "hi-IN": "छींक",
+        "id-ID": "Bersin",
+        "pt-BR": "Espirro",
+        "ru-RU": "Чих",
+        "ja-JP": "くしゃみ",
+        "ko-KR": "재채기",
+        "it-IT": "Starnuto"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "blukotek",
+      "source_url": "https://freesound.org/people/blukotek/sounds/424949/"
+    }
+  ]
+}
