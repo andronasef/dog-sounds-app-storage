@@ -20,6 +20,13 @@
     "ko-KR": "신나고 장난스러운",
     "it-IT": "Felice e giocherellone"
   },
+  "image": "images/covers/happy.webp",
+  "image_credit": {
+    "title": "Happy-dog-astro",
+    "author": "Shadowskyz",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Happy-dog-astro.jpg"
+  },
   "sounds": [
     {
       "id": "happy-ball-chase",
@@ -47,7 +54,14 @@
       },
       "license": "CC0",
       "author": "Ñado",
-      "source_url": "https://freesound.org/people/%C3%91ado/sounds/844670/"
+      "source_url": "https://freesound.org/people/%C3%91ado/sounds/844670/",
+      "image": "images/happy/happy-ball-chase.webp",
+      "image_credit": {
+        "title": "Commander with tennis ball, 20 December 2021",
+        "author": "The White House",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Commander_with_tennis_ball,_20_December_2021.jpg"
+      }
     },
     {
       "id": "happy-walk-time",
@@ -75,7 +89,14 @@
       },
       "license": "CC0",
       "author": "SuperStudioBR",
-      "source_url": "https://freesound.org/people/SuperStudioBR/sounds/180977/"
+      "source_url": "https://freesound.org/people/SuperStudioBR/sounds/180977/",
+      "image": "images/happy/happy-walk-time.webp",
+      "image_credit": {
+        "title": "Free dog going walk image",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5901180/photo-image-background-public-domain-person"
+      }
     },
     {
       "id": "happy-excited-panting",
@@ -103,7 +124,14 @@
       },
       "license": "CC0",
       "author": "nataliabm09",
-      "source_url": "https://freesound.org/people/nataliabm09/sounds/532968/"
+      "source_url": "https://freesound.org/people/nataliabm09/sounds/532968/",
+      "image": "images/happy/happy-excited-panting.webp",
+      "image_credit": {
+        "title": "Ready, Able, and Panting",
+        "author": "cogdogblog",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/37996646802@N01/44537558562"
+      }
     },
     {
       "id": "happy-wants-to-play",
@@ -131,7 +159,14 @@
       },
       "license": "CC0",
       "author": "randbsoundbites",
-      "source_url": "https://freesound.org/people/randbsoundbites/sounds/807270/"
+      "source_url": "https://freesound.org/people/randbsoundbites/sounds/807270/",
+      "image": "images/happy/happy-wants-to-play.webp",
+      "image_credit": {
+        "title": "Dog Canine",
+        "author": "World Wildlife",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dog-canine-VGA72SHHYQ"
+      }
     },
     {
       "id": "happy-zoomies",
@@ -159,7 +194,14 @@
       },
       "license": "CC0",
       "author": "qubodup",
-      "source_url": "https://freesound.org/people/qubodup/sounds/825209/"
+      "source_url": "https://freesound.org/people/qubodup/sounds/825209/",
+      "image": "images/happy/happy-zoomies.webp",
+      "image_credit": {
+        "title": "Dog running fast",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6038778/dog-running-fast-free-public-domain-cc0-image"
+      }
     },
     {
       "id": "happy-excited-barks",
@@ -187,7 +229,14 @@
       },
       "license": "CC0",
       "author": "Filmscore",
-      "source_url": "https://freesound.org/people/Filmscore/sounds/823094/"
+      "source_url": "https://freesound.org/people/Filmscore/sounds/823094/",
+      "image": "images/happy/happy-excited-barks.webp",
+      "image_credit": {
+        "title": "Excited_Doggie",
+        "author": "ella.masterson6",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/199601570@N06/53398298726"
+      }
     },
     {
       "id": "happy-tug-of-war",
@@ -215,7 +264,14 @@
       },
       "license": "CC0",
       "author": "mudflea2",
-      "source_url": "https://freesound.org/people/mudflea2/sounds/708189/"
+      "source_url": "https://freesound.org/people/mudflea2/sounds/708189/",
+      "image": "images/happy/happy-tug-of-war.webp",
+      "image_credit": {
+        "title": "Lupine and happy dog - Tongass -SS - 007",
+        "author": "Forest Service Alaska Region, USDA",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/58184989@N07/52502173501"
+      }
     },
     {
       "id": "happy-morning-hello",
@@ -243,7 +299,14 @@
       },
       "license": "CC0",
       "author": "qubodup",
-      "source_url": "https://freesound.org/people/qubodup/sounds/827539/"
+      "source_url": "https://freesound.org/people/qubodup/sounds/827539/",
+      "image": "images/happy/happy-morning-hello.webp",
+      "image_credit": {
+        "title": "Dog Yawning",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5968524/dog-yawning"
+      }
     },
     {
       "id": "happy-overexcited",
@@ -271,7 +334,14 @@
       },
       "license": "CC0",
       "author": "phonoflora",
-      "source_url": "https://freesound.org/people/phonoflora/sounds/863794/"
+      "source_url": "https://freesound.org/people/phonoflora/sounds/863794/",
+      "image": "images/happy/happy-overexcited.webp",
+      "image_credit": {
+        "title": "Free whoodle dog jumping snow",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5913306/image-background-public-domain-blue"
+      }
     },
     {
       "id": "happy-play-fight",
@@ -299,7 +369,14 @@
       },
       "license": "CC0",
       "author": "Scottrex05",
-      "source_url": "https://freesound.org/people/Scottrex05/sounds/593476/"
+      "source_url": "https://freesound.org/people/Scottrex05/sounds/593476/",
+      "image": "images/happy/happy-play-fight.webp",
+      "image_credit": {
+        "title": "Two dogs playing St Kilda",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3293070/free-photo-image-animal-antelope-cc0"
+      }
     },
     {
       "id": "happy-silly-awoo",
@@ -327,7 +404,14 @@
       },
       "license": "CC0",
       "author": "drynetuk",
-      "source_url": "https://freesound.org/people/drynetuk/sounds/500254/"
+      "source_url": "https://freesound.org/people/drynetuk/sounds/500254/",
+      "image": "images/happy/happy-silly-awoo.webp",
+      "image_credit": {
+        "title": "dog wearing disguise mask glasses",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3300595/free-photo-image-hair-toy-accessory"
+      }
     }
   ]
 }

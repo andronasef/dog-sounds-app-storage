@@ -1,0 +1,66 @@
+{
+  "terms": [
+    "happy dog",
+    "smiling dog",
+    "dog running in grass",
+    "excited dog",
+    "playful dog"
+  ],
+  "expect": [],
+  "cover_terms": [
+    "happy dog tongue out",
+    "smiling dog portrait"
+  ],
+  "sounds": {
+    "happy-ball-chase": [
+      "dog with tennis ball",
+      "dog playing ball grass",
+      "spaniel with ball"
+    ],
+    "happy-walk-time": [
+      "dog on walk",
+      "excited dog leash",
+      "west highland terrier"
+    ],
+    "happy-excited-panting": [
+      "dog panting",
+      "happy dog tongue out"
+    ],
+    "happy-wants-to-play": [
+      "playful dog",
+      "dog play bow",
+      "shih tzu happy"
+    ],
+    "happy-zoomies": [
+      "dog running",
+      "dog running in grass"
+    ],
+    "happy-excited-barks": [
+      "excited dog barking",
+      "excited dog"
+    ],
+    "happy-tug-of-war": [
+      "dog tug toy",
+      "dog playing with rope toy"
+    ],
+    "happy-morning-hello": [
+      "dog yawning",
+      "happy dog on bed",
+      "dog stretching"
+    ],
+    "happy-overexcited": [
+      "excited dog jumping",
+      "dog leaping",
+      "happy dog running"
+    ],
+    "happy-play-fight": [
+      "two dogs playing",
+      "dogs playing"
+    ],
+    "happy-silly-awoo": [
+      "funny dog face",
+      "dog howling",
+      "silly dog"
+    ]
+  }
+}
