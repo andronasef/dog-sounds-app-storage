@@ -10,7 +10,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LOCALES = ["en-US", "ar-EG", "de-DE", "es-ES", "fil-PH", "fr-FR", "hi-IN", "id-ID", "pt-BR", "ru-RU"]
+LOCALES = ["en-US", "ar-EG", "de-DE", "es-ES", "fil-PH", "fr-FR", "hi-IN", "id-ID", "it-IT", "ja-JP", "ko-KR", "pt-BR", "ru-RU"]
 MIN_FACTS = 120
 MAX_BYTES = 262144
 ID = re.compile(r"^f\d{3}$")
@@ -155,6 +155,7 @@ def selftest():
     expect("angle", lambda d: d["en-US"]["facts"][0].update(body="a<b"), "must not contain")
     expect("en title", lambda d: d["en-US"]["facts"][0].update(title="x" * 46), "max 45")
     expect("de title", lambda d: d["de-DE"]["facts"][0].update(title="x" * 61), "max 60")
+    expect("ja title", lambda d: d["ja-JP"]["facts"][0].update(title="x" * 61), "max 60")
     expect("dup title", lambda d: d["en-US"]["facts"][1].update(title="Title 1"), "duplicate title")
     expect("missing source", lambda d: d["sources"]["sources"].pop(), "sources.json: ids")
     expect("http source", lambda d: d["sources"]["sources"][0].update(url="http://x.com"), "https://")
