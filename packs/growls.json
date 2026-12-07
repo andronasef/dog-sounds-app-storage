@@ -1,0 +1,445 @@
+{
+  "id": "growls",
+  "emoji": "😠",
+  "color": "peach",
+  "locked": false,
+  "order": 7,
+  "titles": {
+    "en": "Growls",
+    "en-US": "Growls",
+    "ar-EG": "زمجرة",
+    "de-DE": "Knurren",
+    "es-ES": "Gruñidos",
+    "fil-PH": "Ungol",
+    "fr-FR": "Grognements",
+    "hi-IN": "गुर्राहट",
+    "id-ID": "Geraman",
+    "pt-BR": "Rosnados",
+    "ru-RU": "Рычание",
+    "ja-JP": "うなり声",
+    "ko-KR": "으르렁",
+    "it-IT": "Ringhi"
+  },
+  "sounds": [
+    {
+      "id": "growls-low-growl",
+      "file": "sounds/growls/low-growl.mp3",
+      "duration_ms": 918,
+      "titles": {
+        "en": "Low Growl",
+        "en-US": "Low Growl",
+        "ar-EG": "زمجرة واطية",
+        "de-DE": "Tiefes Knurren",
+        "es-ES": "Gruñido grave",
+        "fil-PH": "Mababang Ungol",
+        "fr-FR": "Grognement sourd",
+        "hi-IN": "धीमी गुर्राहट",
+        "id-ID": "Geraman Rendah",
+        "pt-BR": "Rosnado grave",
+        "ru-RU": "Низкое рычание",
+        "ja-JP": "低いうなり声",
+        "ko-KR": "낮은 으르렁",
+        "it-IT": "Ringhio basso"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "randbsoundbites",
+      "source_url": "https://freesound.org/people/randbsoundbites/sounds/829986/"
+    },
+    {
+      "id": "growls-bark-and-growl",
+      "file": "sounds/growls/bark-and-growl.mp3",
+      "duration_ms": 2536,
+      "titles": {
+        "en": "Bark & Growl",
+        "en-US": "Bark & Growl",
+        "ar-EG": "نباح وزمجرة",
+        "de-DE": "Bellen & Knurren",
+        "es-ES": "Ladrido y gruñido",
+        "fil-PH": "Tahol at Ungol",
+        "fr-FR": "Aboiement et grognement",
+        "hi-IN": "भौंक और गुर्राहट",
+        "id-ID": "Gonggong & Geram",
+        "pt-BR": "Latido e rosnado",
+        "ru-RU": "Лай и рык",
+        "ja-JP": "吠えてうなる",
+        "ko-KR": "짖고 으르렁",
+        "it-IT": "Abbaio e ringhio"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "abhisheky948",
+      "source_url": "https://freesound.org/people/abhisheky948/sounds/625501/"
+    },
+    {
+      "id": "growls-mirror-growl",
+      "file": "sounds/growls/mirror-growl.mp3",
+      "duration_ms": 7921,
+      "titles": {
+        "en": "Mirror Growl",
+        "en-US": "Mirror Growl",
+        "ar-EG": "زمجرة للمراية",
+        "de-DE": "Spiegel-Knurren",
+        "es-ES": "Gruñido al espejo",
+        "fil-PH": "Ungol sa Salamin",
+        "fr-FR": "Grognement au miroir",
+        "hi-IN": "आईने पर गुर्राहट",
+        "id-ID": "Geram ke Cermin",
+        "pt-BR": "Rosnado pro espelho",
+        "ru-RU": "Рык на зеркало",
+        "ja-JP": "鏡にうなる",
+        "ko-KR": "거울 보고 으르렁",
+        "it-IT": "Ringhio allo specchio"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Mystikuum",
+      "source_url": "https://freesound.org/people/Mystikuum/sounds/401820/"
+    },
+    {
+      "id": "growls-warning-growl",
+      "file": "sounds/growls/warning-growl.mp3",
+      "duration_ms": 8000,
+      "titles": {
+        "en": "Warning Growl",
+        "en-US": "Warning Growl",
+        "ar-EG": "زمجرة تحذير",
+        "de-DE": "Warnendes Knurren",
+        "es-ES": "Gruñido de aviso",
+        "fil-PH": "Babalang Ungol",
+        "fr-FR": "Grognement d’avertissement",
+        "hi-IN": "चेतावनी वाली गुर्राहट",
+        "id-ID": "Geraman Peringatan",
+        "pt-BR": "Rosnado de alerta",
+        "ru-RU": "Предупреждающий рык",
+        "ja-JP": "警告のうなり",
+        "ko-KR": "경고 으르렁",
+        "it-IT": "Ringhio di avvertimento"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "15GPanskaBokstefflova_Nicola",
+      "source_url": "https://freesound.org/people/15GPanskaBokstefflova_Nicola/sounds/461519/"
+    },
+    {
+      "id": "growls-mystery-growl",
+      "file": "sounds/growls/mystery-growl.mp3",
+      "duration_ms": 8753,
+      "titles": {
+        "en": "Mystery Growl",
+        "en-US": "Mystery Growl",
+        "ar-EG": "زمجرة غامضة",
+        "de-DE": "Rätselhaftes Knurren",
+        "es-ES": "Gruñido misterioso",
+        "fil-PH": "Misteryosong Ungol",
+        "fr-FR": "Grognement mystère",
+        "hi-IN": "रहस्यमयी गुर्राहट",
+        "id-ID": "Geraman Misterius",
+        "pt-BR": "Rosnado misterioso",
+        "ru-RU": "Загадочный рык",
+        "ja-JP": "なぞのうなり声",
+        "ko-KR": "수상한 으르렁",
+        "it-IT": "Ringhio misterioso"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "akiuee",
+      "source_url": "https://freesound.org/people/akiuee/sounds/337167/"
+    },
+    {
+      "id": "growls-tug-growl",
+      "file": "sounds/growls/tug-growl.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Tug-of-War Growl",
+        "en-US": "Tug-of-War Growl",
+        "ar-EG": "زمجرة شد الحبل",
+        "de-DE": "Zerrspiel-Knurren",
+        "es-ES": "Gruñido de tira y afloja",
+        "fil-PH": "Ungol sa Hilahan",
+        "fr-FR": "Grognement de tir à la corde",
+        "hi-IN": "रस्साकशी की गुर्राहट",
+        "id-ID": "Geraman Tarik Tambang",
+        "pt-BR": "Rosnado de cabo de guerra",
+        "ru-RU": "Рык при перетягивании",
+        "ja-JP": "引っぱりっこのうなり",
+        "ko-KR": "줄다리기 으르렁",
+        "it-IT": "Ringhio da tiro alla fune"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "qubodup",
+      "source_url": "https://freesound.org/people/qubodup/sounds/823544/"
+    },
+    {
+      "id": "growls-small-dog-grumble",
+      "file": "sounds/growls/small-dog-grumble.mp3",
+      "duration_ms": 8758,
+      "titles": {
+        "en": "Small Dog Grumble",
+        "en-US": "Small Dog Grumble",
+        "ar-EG": "تذمّر كلب صغير",
+        "de-DE": "Kleiner Hund grummelt",
+        "es-ES": "Refunfuño de perrito",
+        "fil-PH": "Ungol ng Maliit na Aso",
+        "fr-FR": "Petit chien grognon",
+        "hi-IN": "छोटे कुत्ते की बड़बड़",
+        "id-ID": "Gerutu Anjing Kecil",
+        "pt-BR": "Resmungo de cãozinho",
+        "ru-RU": "Ворчание малыша",
+        "ja-JP": "小型犬のぶつぶつ",
+        "ko-KR": "작은 개의 투덜거림",
+        "it-IT": "Brontolio di cagnolino"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "michorvath",
+      "source_url": "https://freesound.org/people/michorvath/sounds/388245/"
+    },
+    {
+      "id": "growls-shih-tzu-growl",
+      "file": "sounds/growls/shih-tzu-growl.mp3",
+      "duration_ms": 1255,
+      "titles": {
+        "en": "Shih Tzu Growl",
+        "en-US": "Shih Tzu Growl",
+        "ar-EG": "زمجرة شيتزو",
+        "de-DE": "Shih-Tzu-Knurren",
+        "es-ES": "Gruñido de shih tzu",
+        "fil-PH": "Ungol ng Shih Tzu",
+        "fr-FR": "Grognement de shih tzu",
+        "hi-IN": "शिह त्ज़ू की गुर्राहट",
+        "id-ID": "Geraman Shih Tzu",
+        "pt-BR": "Rosnado de shih-tzu",
+        "ru-RU": "Рык ши-тцу",
+        "ja-JP": "シーズーのうなり声",
+        "ko-KR": "시츄 으르렁",
+        "it-IT": "Ringhio di shih tzu"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "Glitchedtones",
+      "source_url": "https://freesound.org/people/Glitchedtones/sounds/372537/"
+    },
+    {
+      "id": "growls-snarl",
+      "file": "sounds/growls/snarl.mp3",
+      "duration_ms": 8594,
+      "titles": {
+        "en": "Snarl",
+        "en-US": "Snarl",
+        "ar-EG": "تكشيرة",
+        "de-DE": "Zähnefletschen",
+        "es-ES": "Gruñido feroz",
+        "fil-PH": "Angil",
+        "fr-FR": "Grondement féroce",
+        "hi-IN": "दाँत दिखाकर गुर्राना",
+        "id-ID": "Seringai Galak",
+        "pt-BR": "Rosnado feroz",
+        "ru-RU": "Оскал",
+        "ja-JP": "牙をむくうなり",
+        "ko-KR": "이빨 드러낸 으르렁",
+        "it-IT": "Ringhio feroce"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "DaniloSFX",
+      "source_url": "https://freesound.org/people/DaniloSFX/sounds/672736/"
+    },
+    {
+      "id": "growls-play-growl",
+      "file": "sounds/growls/play-growl.mp3",
+      "duration_ms": 8918,
+      "titles": {
+        "en": "Play Growl",
+        "en-US": "Play Growl",
+        "ar-EG": "زمجرة لعب",
+        "de-DE": "Spiel-Knurren",
+        "es-ES": "Gruñido de juego",
+        "fil-PH": "Ungol sa Laro",
+        "fr-FR": "Grognement de jeu",
+        "hi-IN": "खेल वाली गुर्राहट",
+        "id-ID": "Geraman Bermain",
+        "pt-BR": "Rosnado de brincadeira",
+        "ru-RU": "Игривый рык",
+        "ja-JP": "遊びのうなり声",
+        "ko-KR": "놀이 으르렁",
+        "it-IT": "Ringhio di gioco"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "AntManB",
+      "source_url": "https://freesound.org/people/AntManB/sounds/593707/"
+    },
+    {
+      "id": "growls-playful-grumble",
+      "file": "sounds/growls/playful-grumble.mp3",
+      "duration_ms": 8972,
+      "titles": {
+        "en": "Playful Grumble",
+        "en-US": "Playful Grumble",
+        "ar-EG": "تذمّر لعوب",
+        "de-DE": "Verspieltes Grummeln",
+        "es-ES": "Refunfuño juguetón",
+        "fil-PH": "Malarong Ungol",
+        "fr-FR": "Grognement espiègle",
+        "hi-IN": "शरारती बड़बड़",
+        "id-ID": "Gerutu Iseng",
+        "pt-BR": "Resmungo brincalhão",
+        "ru-RU": "Шутливое ворчание",
+        "ja-JP": "じゃれてぶつぶつ",
+        "ko-KR": "장난스러운 투덜",
+        "it-IT": "Brontolio giocoso"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Steph_Rabe_Bern",
+      "source_url": "https://freesound.org/people/Steph_Rabe_Bern/sounds/844385/"
+    },
+    {
+      "id": "growls-dachshund-play-growl",
+      "file": "sounds/growls/dachshund-play-growl.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Dachshund Play Growl",
+        "en-US": "Dachshund Play Growl",
+        "ar-EG": "زمجرة لعب داشهند",
+        "de-DE": "Dackel-Spielknurren",
+        "es-ES": "Gruñido de teckel jugando",
+        "fil-PH": "Ungol ng Dachshund sa Laro",
+        "fr-FR": "Teckel qui grogne en jouant",
+        "hi-IN": "डैशहुंड की खेल गुर्राहट",
+        "id-ID": "Geraman Main Dachshund",
+        "pt-BR": "Rosnado de dachshund brincando",
+        "ru-RU": "Игривый рык таксы",
+        "ja-JP": "ダックスの遊びうなり",
+        "ko-KR": "닥스훈트 놀이 으르렁",
+        "it-IT": "Ringhio giocoso del bassotto"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "5deMayo",
+      "source_url": "https://freesound.org/people/5deMayo/sounds/169143/"
+    },
+    {
+      "id": "growls-small-snarl-bark",
+      "file": "sounds/growls/small-snarl-bark.mp3",
+      "duration_ms": 1318,
+      "titles": {
+        "en": "Small Snarl & Bark",
+        "en-US": "Small Snarl & Bark",
+        "ar-EG": "زمجرة ونبحة صغيرة",
+        "de-DE": "Kleines Knurren & Bellen",
+        "es-ES": "Gruñidito y ladrido",
+        "fil-PH": "Maliit na Angil at Tahol",
+        "fr-FR": "Petit grondement et aboiement",
+        "hi-IN": "छोटी गुर्राहट और भौंक",
+        "id-ID": "Geram Kecil & Gonggong",
+        "pt-BR": "Rosnadinho e latido",
+        "ru-RU": "Рык и тявк",
+        "ja-JP": "小さなうなりとワン",
+        "ko-KR": "작은 으르렁과 멍",
+        "it-IT": "Ringhietto e abbaio"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "michorvath",
+      "source_url": "https://freesound.org/people/michorvath/sounds/270590/"
+    },
+    {
+      "id": "growls-very-angry-dog",
+      "file": "sounds/growls/very-angry-dog.mp3",
+      "duration_ms": 7372,
+      "titles": {
+        "en": "Very Angry Dog",
+        "en-US": "Very Angry Dog",
+        "ar-EG": "كلب متعصّب جدًا",
+        "de-DE": "Sehr wütender Hund",
+        "es-ES": "Perro muy enfadado",
+        "fil-PH": "Galit na Galit na Aso",
+        "fr-FR": "Chien très fâché",
+        "hi-IN": "बहुत गुस्सैल कुत्ता",
+        "id-ID": "Anjing Sangat Marah",
+        "pt-BR": "Cão muito bravo",
+        "ru-RU": "Очень сердитый пёс",
+        "ja-JP": "超おこってる犬",
+        "ko-KR": "단단히 화난 개",
+        "it-IT": "Cane arrabbiatissimo"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "locontrario23",
+      "source_url": "https://freesound.org/people/locontrario23/sounds/395921/"
+    },
+    {
+      "id": "growls-shepherd-tug-growl",
+      "file": "sounds/growls/shepherd-tug-growl.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Shepherd Tug Growl",
+        "en-US": "Shepherd Tug Growl",
+        "ar-EG": "زمجرة راعي ألماني بيشد",
+        "de-DE": "Schäferhund beim Zerrspiel",
+        "es-ES": "Pastor jugando a tirar",
+        "fil-PH": "Ungol ng Shepherd sa Hilahan",
+        "fr-FR": "Berger au tir à la corde",
+        "hi-IN": "शेफर्ड की रस्साकशी गुर्राहट",
+        "id-ID": "Geraman Gembala Tarik Tambang",
+        "pt-BR": "Pastor no cabo de guerra",
+        "ru-RU": "Овчарка тянет канат",
+        "ja-JP": "シェパードの引っぱりうなり",
+        "ko-KR": "셰퍼드 줄다리기 으르렁",
+        "it-IT": "Pastore al tiro alla fune"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "lukofinc",
+      "source_url": "https://freesound.org/people/lukofinc/sounds/246227/"
+    }
+  ]
+}
