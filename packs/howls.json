@@ -48,6 +48,342 @@
       "license": "CC0",
       "author": "abhisheky948",
       "source_url": "https://freesound.org/people/abhisheky948/sounds/625499/"
+    },
+    {
+      "id": "howls-happy-howl",
+      "file": "sounds/howls/happy-howl.mp3",
+      "duration_ms": 2240,
+      "titles": {
+        "en": "Happy Howl",
+        "en-US": "Happy Howl",
+        "ar-EG": "عواء فرحان",
+        "de-DE": "Fröhliches Heulen",
+        "es-ES": "Aullido feliz",
+        "fil-PH": "Masayang Alulong",
+        "fr-FR": "Hurlement joyeux",
+        "hi-IN": "खुशी वाला हुआँ",
+        "id-ID": "Lolongan Gembira",
+        "pt-BR": "Uivo feliz",
+        "ru-RU": "Радостный вой",
+        "ja-JP": "うれしい遠吠え",
+        "ko-KR": "신나는 하울링",
+        "it-IT": "Ululato felice"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "schots",
+      "source_url": "https://freesound.org/people/schots/sounds/382736/"
+    },
+    {
+      "id": "howls-beagle-howl",
+      "file": "sounds/howls/beagle-howl.mp3",
+      "duration_ms": 13966,
+      "titles": {
+        "en": "Beagle Howl",
+        "en-US": "Beagle Howl",
+        "ar-EG": "عواء بيجل",
+        "de-DE": "Beagle-Heulen",
+        "es-ES": "Aullido de beagle",
+        "fil-PH": "Alulong ng Beagle",
+        "fr-FR": "Hurlement de beagle",
+        "hi-IN": "बीगल का हुआँ",
+        "id-ID": "Lolongan Beagle",
+        "pt-BR": "Uivo de beagle",
+        "ru-RU": "Вой бигля",
+        "ja-JP": "ビーグルの遠吠え",
+        "ko-KR": "비글 하울링",
+        "it-IT": "Ululato del beagle"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "frontiersoundfx",
+      "source_url": "https://freesound.org/people/frontiersoundfx/sounds/456750/"
+    },
+    {
+      "id": "howls-hound-baying",
+      "file": "sounds/howls/hound-baying.mp3",
+      "duration_ms": 10380,
+      "titles": {
+        "en": "Hound Baying",
+        "en-US": "Hound Baying",
+        "ar-EG": "نُباح كلب صيد ممدود",
+        "de-DE": "Bellender Jagdhund",
+        "es-ES": "Sabueso latiendo",
+        "fil-PH": "Pag-alulong ng Hound",
+        "fr-FR": "Chien qui donne de la voix",
+        "hi-IN": "शिकारी कुत्ते की पुकार",
+        "id-ID": "Salakan Anjing Pemburu",
+        "pt-BR": "Latido de sabujo",
+        "ru-RU": "Гон гончей",
+        "ja-JP": "猟犬の吠え立て",
+        "ko-KR": "사냥개의 울음",
+        "it-IT": "Segugio che abbaia"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "craigsmith",
+      "source_url": "https://freesound.org/people/craigsmith/sounds/479618/"
+    },
+    {
+      "id": "howls-howling-together",
+      "file": "sounds/howls/howling-together.mp3",
+      "duration_ms": 12458,
+      "titles": {
+        "en": "Howling Together",
+        "en-US": "Howling Together",
+        "ar-EG": "عواء جماعي",
+        "de-DE": "Gemeinsames Heulen",
+        "es-ES": "Aullando juntos",
+        "fil-PH": "Sabay-sabay na Alulong",
+        "fr-FR": "Hurlements en chœur",
+        "hi-IN": "साथ में हुआँ",
+        "id-ID": "Melolong Bersama",
+        "pt-BR": "Uivando juntos",
+        "ru-RU": "Вой хором",
+        "ja-JP": "みんなで遠吠え",
+        "ko-KR": "다 같이 하울링",
+        "it-IT": "Ululato in coro"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "AmberdeMeillon",
+      "source_url": "https://freesound.org/people/AmberdeMeillon/sounds/443046/"
+    },
+    {
+      "id": "howls-puppy-awoo",
+      "file": "sounds/howls/puppy-awoo.mp3",
+      "duration_ms": 13984,
+      "titles": {
+        "en": "Puppy Awoo",
+        "en-US": "Puppy Awoo",
+        "ar-EG": "أوووو الجرو",
+        "de-DE": "Welpen-Auuu",
+        "es-ES": "Auuu de cachorro",
+        "fil-PH": "Awoo ng Tuta",
+        "fr-FR": "Aouuu de chiot",
+        "hi-IN": "पिल्ले का आऊऊ",
+        "id-ID": "Auuu Anak Anjing",
+        "pt-BR": "Auuu de filhote",
+        "ru-RU": "Щенячье «ау-у»",
+        "ja-JP": "子犬のアオーン",
+        "ko-KR": "강아지 아우우",
+        "it-IT": "Auuu del cucciolo"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "craigsmith",
+      "source_url": "https://freesound.org/people/craigsmith/sounds/479636/"
+    },
+    {
+      "id": "howls-lonesome-howl",
+      "file": "sounds/howls/lonesome-howl.mp3",
+      "duration_ms": 18000,
+      "titles": {
+        "en": "Lonesome Howl",
+        "en-US": "Lonesome Howl",
+        "ar-EG": "عواء وحيد",
+        "de-DE": "Einsames Heulen",
+        "es-ES": "Aullido solitario",
+        "fil-PH": "Malungkot na Alulong",
+        "fr-FR": "Hurlement solitaire",
+        "hi-IN": "अकेला हुआँ",
+        "id-ID": "Lolongan Kesepian",
+        "pt-BR": "Uivo solitário",
+        "ru-RU": "Одинокий вой",
+        "ja-JP": "さびしい遠吠え",
+        "ko-KR": "외로운 하울링",
+        "it-IT": "Ululato solitario"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Pierre Grandjean",
+      "source_url": "https://freesound.org/people/Pierre%20Grandjean/sounds/347148/"
+    },
+    {
+      "id": "howls-talking-howl",
+      "file": "sounds/howls/talking-howl.mp3",
+      "duration_ms": 11965,
+      "titles": {
+        "en": "Talking Howl",
+        "en-US": "Talking Howl",
+        "ar-EG": "كلب بيتكلم",
+        "de-DE": "Sprechendes Heulen",
+        "es-ES": "Aullido parlanchín",
+        "fil-PH": "Nagsasalitang Alulong",
+        "fr-FR": "Chien qui parle",
+        "hi-IN": "बातूनी हुआँ",
+        "id-ID": "Lolongan Cerewet",
+        "pt-BR": "Uivo falante",
+        "ru-RU": "Говорящий вой",
+        "ja-JP": "おしゃべり遠吠え",
+        "ko-KR": "수다쟁이 하울링",
+        "it-IT": "Ululato chiacchierone"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Filmscore",
+      "source_url": "https://freesound.org/people/Filmscore/sounds/340991/"
+    },
+    {
+      "id": "howls-night-singer",
+      "file": "sounds/howls/night-singer.mp3",
+      "duration_ms": 17522,
+      "titles": {
+        "en": "Night Singer",
+        "en-US": "Night Singer",
+        "ar-EG": "مغني الليل",
+        "de-DE": "Nachtsänger",
+        "es-ES": "Cantante nocturno",
+        "fil-PH": "Mang-aawit sa Gabi",
+        "fr-FR": "Chanteur de la nuit",
+        "hi-IN": "रात का गायक",
+        "id-ID": "Penyanyi Malam",
+        "pt-BR": "Cantor da noite",
+        "ru-RU": "Ночной певец",
+        "ja-JP": "夜の歌い手",
+        "ko-KR": "밤의 가수",
+        "it-IT": "Cantante notturno"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "felix.blume",
+      "source_url": "https://freesound.org/people/felix.blume/sounds/463694/"
+    },
+    {
+      "id": "howls-basset-howl",
+      "file": "sounds/howls/basset-howl.mp3",
+      "duration_ms": 10479,
+      "titles": {
+        "en": "Basset Hound Howl",
+        "en-US": "Basset Hound Howl",
+        "ar-EG": "عواء باسط",
+        "de-DE": "Basset-Heulen",
+        "es-ES": "Aullido de basset",
+        "fil-PH": "Alulong ng Basset",
+        "fr-FR": "Hurlement de basset",
+        "hi-IN": "बैसेट हाउंड का हुआँ",
+        "id-ID": "Lolongan Basset",
+        "pt-BR": "Uivo de basset",
+        "ru-RU": "Вой бассета",
+        "ja-JP": "バセットの遠吠え",
+        "ko-KR": "바셋 하운드 하울링",
+        "it-IT": "Ululato del basset"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "mpfeiffer",
+      "source_url": "https://freesound.org/people/mpfeiffer/sounds/115423/"
+    },
+    {
+      "id": "howls-husky-pack",
+      "file": "sounds/howls/husky-pack.mp3",
+      "duration_ms": 15000,
+      "titles": {
+        "en": "Husky Pack",
+        "en-US": "Husky Pack",
+        "ar-EG": "قطيع هاسكي",
+        "de-DE": "Husky-Rudel",
+        "es-ES": "Manada de huskies",
+        "fil-PH": "Grupo ng Husky",
+        "fr-FR": "Meute de huskies",
+        "hi-IN": "हस्की का झुंड",
+        "id-ID": "Kawanan Husky",
+        "pt-BR": "Matilha de huskies",
+        "ru-RU": "Стая хаски",
+        "ja-JP": "ハスキーの群れ",
+        "ko-KR": "허스키 무리",
+        "it-IT": "Branco di husky"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "shock"
+      },
+      "license": "CC-BY-4.0",
+      "author": "YleArkisto",
+      "source_url": "https://freesound.org/people/YleArkisto/sounds/249725/"
+    },
+    {
+      "id": "howls-four-dog-chorus",
+      "file": "sounds/howls/four-dog-chorus.mp3",
+      "duration_ms": 15000,
+      "titles": {
+        "en": "Four-Dog Chorus",
+        "en-US": "Four-Dog Chorus",
+        "ar-EG": "كورال أربع كلاب",
+        "de-DE": "Vier-Hunde-Chor",
+        "es-ES": "Coro de cuatro perros",
+        "fil-PH": "Koro ng Apat na Aso",
+        "fr-FR": "Chœur de quatre chiens",
+        "hi-IN": "चार कुत्तों का कोरस",
+        "id-ID": "Paduan Suara Empat Anjing",
+        "pt-BR": "Coral de quatro cães",
+        "ru-RU": "Хор из четырёх псов",
+        "ja-JP": "4匹の大合唱",
+        "ko-KR": "네 마리 합창",
+        "it-IT": "Coro di quattro cani"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "shock"
+      },
+      "license": "CC-BY-4.0",
+      "author": "GB01",
+      "source_url": "https://freesound.org/people/GB01/sounds/155476/"
+    },
+    {
+      "id": "howls-labrador-howl",
+      "file": "sounds/howls/labrador-howl.mp3",
+      "duration_ms": 13614,
+      "titles": {
+        "en": "Labrador Howl",
+        "en-US": "Labrador Howl",
+        "ar-EG": "عواء لابرادور",
+        "de-DE": "Labrador-Heulen",
+        "es-ES": "Aullido de labrador",
+        "fil-PH": "Alulong ng Labrador",
+        "fr-FR": "Hurlement de labrador",
+        "hi-IN": "लैब्राडोर का हुआँ",
+        "id-ID": "Lolongan Labrador",
+        "pt-BR": "Uivo de labrador",
+        "ru-RU": "Вой лабрадора",
+        "ja-JP": "ラブラドールの遠吠え",
+        "ko-KR": "래브라도 하울링",
+        "it-IT": "Ululato del labrador"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC-BY-4.0",
+      "author": "MeicalJones",
+      "source_url": "https://freesound.org/people/MeicalJones/sounds/788619/"
     }
   ]
 }
