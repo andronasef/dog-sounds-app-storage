@@ -1,0 +1,333 @@
+{
+  "id": "bigdogs",
+  "emoji": "🐺",
+  "color": "lilac",
+  "locked": true,
+  "order": 10,
+  "titles": {
+    "en": "Big Dogs & Wolves",
+    "en-US": "Big Dogs & Wolves",
+    "ar-EG": "كلاب ضخمة وذئاب",
+    "de-DE": "Große Hunde & Wölfe",
+    "es-ES": "Perros grandes y lobos",
+    "fil-PH": "Malalaking Aso at Lobo",
+    "fr-FR": "Grands chiens et loups",
+    "hi-IN": "बड़े कुत्ते और भेड़िये",
+    "id-ID": "Anjing Besar & Serigala",
+    "pt-BR": "Cães grandes e lobos",
+    "ru-RU": "Большие псы и волки",
+    "ja-JP": "大型犬とオオカミ",
+    "ko-KR": "대형견과 늑대",
+    "it-IT": "Cani grandi e lupi"
+  },
+  "sounds": [
+    {
+      "id": "bigdogs-great-dane",
+      "file": "sounds/bigdogs/great-dane.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Great Dane",
+        "en-US": "Great Dane",
+        "ar-EG": "جريت دين",
+        "de-DE": "Deutsche Dogge",
+        "es-ES": "Gran danés",
+        "fil-PH": "Great Dane",
+        "fr-FR": "Dogue allemand",
+        "hi-IN": "ग्रेट डेन",
+        "id-ID": "Great Dane",
+        "pt-BR": "Dogue alemão",
+        "ru-RU": "Немецкий дог",
+        "ja-JP": "グレート・デーン",
+        "ko-KR": "그레이트 데인",
+        "it-IT": "Alano"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "minniemighty",
+      "source_url": "https://freesound.org/people/minniemighty/sounds/729597/"
+    },
+    {
+      "id": "bigdogs-great-dane-bark",
+      "file": "sounds/bigdogs/great-dane-bark.mp3",
+      "duration_ms": 6413,
+      "titles": {
+        "en": "Great Dane Bark",
+        "en-US": "Great Dane Bark",
+        "ar-EG": "نباح جريت دين",
+        "de-DE": "Doggen-Bellen",
+        "es-ES": "Ladrido de gran danés",
+        "fil-PH": "Tahol ng Great Dane",
+        "fr-FR": "Aboiement de dogue",
+        "hi-IN": "ग्रेट डेन की भौंक",
+        "id-ID": "Gonggongan Great Dane",
+        "pt-BR": "Latido de dogue",
+        "ru-RU": "Лай дога",
+        "ja-JP": "グレート・デーンの吠え声",
+        "ko-KR": "그레이트 데인 짖음",
+        "it-IT": "Abbaio di alano"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "angry"
+      },
+      "license": "CC-BY-4.0",
+      "author": "minniemighty",
+      "source_url": "https://freesound.org/people/minniemighty/sounds/729598/"
+    },
+    {
+      "id": "bigdogs-bullmastiff",
+      "file": "sounds/bigdogs/bullmastiff.mp3",
+      "duration_ms": 8855,
+      "titles": {
+        "en": "Bullmastiff",
+        "en-US": "Bullmastiff",
+        "ar-EG": "بول ماستيف",
+        "de-DE": "Bullmastiff",
+        "es-ES": "Bullmastiff",
+        "fil-PH": "Bullmastiff",
+        "fr-FR": "Bullmastiff",
+        "hi-IN": "बुलमास्टिफ़",
+        "id-ID": "Bullmastiff",
+        "pt-BR": "Bullmastiff",
+        "ru-RU": "Бульмастиф",
+        "ja-JP": "ブルマスティフ",
+        "ko-KR": "불마스티프",
+        "it-IT": "Bullmastiff"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "angry"
+      },
+      "license": "CC-BY-3.0",
+      "author": "Tomlija",
+      "source_url": "https://freesound.org/people/Tomlija/sounds/101415/"
+    },
+    {
+      "id": "bigdogs-doberman",
+      "file": "sounds/bigdogs/doberman.mp3",
+      "duration_ms": 7091,
+      "titles": {
+        "en": "Doberman",
+        "en-US": "Doberman",
+        "ar-EG": "دوبرمان",
+        "de-DE": "Dobermann",
+        "es-ES": "Dóberman",
+        "fil-PH": "Doberman",
+        "fr-FR": "Dobermann",
+        "hi-IN": "डोबर्मन",
+        "id-ID": "Doberman",
+        "pt-BR": "Dobermann",
+        "ru-RU": "Доберман",
+        "ja-JP": "ドーベルマン",
+        "ko-KR": "도베르만",
+        "it-IT": "Dobermann"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "stomachache",
+      "source_url": "https://freesound.org/people/stomachache/sounds/53257/"
+    },
+    {
+      "id": "bigdogs-deep-woof",
+      "file": "sounds/bigdogs/deep-woof.mp3",
+      "duration_ms": 426,
+      "titles": {
+        "en": "Deep Woof",
+        "en-US": "Deep Woof",
+        "ar-EG": "هوهوة عميقة",
+        "de-DE": "Tiefes Wuff",
+        "es-ES": "Guau grave",
+        "fil-PH": "Malalim na Aw",
+        "fr-FR": "Ouaf grave",
+        "hi-IN": "भारी भौं",
+        "id-ID": "Guk Berat",
+        "pt-BR": "Au-au grave",
+        "ru-RU": "Басистый гав",
+        "ja-JP": "低いワン",
+        "ko-KR": "굵은 멍",
+        "it-IT": "Bau profondo"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "JoMungus",
+      "source_url": "https://freesound.org/people/JoMungus/sounds/719810/"
+    },
+    {
+      "id": "bigdogs-lone-wolf",
+      "file": "sounds/bigdogs/lone-wolf.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Lone Wolf",
+        "en-US": "Lone Wolf",
+        "ar-EG": "ذئب وحيد",
+        "de-DE": "Einsamer Wolf",
+        "es-ES": "Lobo solitario",
+        "fil-PH": "Nag-iisang Lobo",
+        "fr-FR": "Loup solitaire",
+        "hi-IN": "अकेला भेड़िया",
+        "id-ID": "Serigala Penyendiri",
+        "pt-BR": "Lobo solitário",
+        "ru-RU": "Одинокий волк",
+        "ja-JP": "一匹狼",
+        "ko-KR": "외로운 늑대",
+        "it-IT": "Lupo solitario"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "betchkal",
+      "source_url": "https://freesound.org/people/betchkal/sounds/500646/"
+    },
+    {
+      "id": "bigdogs-coyotes",
+      "file": "sounds/bigdogs/coyotes.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Coyotes at Night",
+        "en-US": "Coyotes at Night",
+        "ar-EG": "قيوط بالليل",
+        "de-DE": "Kojoten bei Nacht",
+        "es-ES": "Coyotes de noche",
+        "fil-PH": "Koyote sa Gabi",
+        "fr-FR": "Coyotes la nuit",
+        "hi-IN": "रात में कोयोट",
+        "id-ID": "Koyote Malam Hari",
+        "pt-BR": "Coiotes à noite",
+        "ru-RU": "Койоты ночью",
+        "ja-JP": "夜のコヨーテ",
+        "ko-KR": "밤의 코요테",
+        "it-IT": "Coyote di notte"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "SamsterBirdies",
+      "source_url": "https://freesound.org/people/SamsterBirdies/sounds/640059/"
+    },
+    {
+      "id": "bigdogs-lone-coyote",
+      "file": "sounds/bigdogs/lone-coyote.mp3",
+      "duration_ms": 3704,
+      "titles": {
+        "en": "Lone Coyote",
+        "en-US": "Lone Coyote",
+        "ar-EG": "قيوط وحيد",
+        "de-DE": "Einsamer Kojote",
+        "es-ES": "Coyote solitario",
+        "fil-PH": "Nag-iisang Koyote",
+        "fr-FR": "Coyote solitaire",
+        "hi-IN": "अकेला कोयोट",
+        "id-ID": "Koyote Penyendiri",
+        "pt-BR": "Coiote solitário",
+        "ru-RU": "Одинокий койот",
+        "ja-JP": "はぐれコヨーテ",
+        "ko-KR": "외로운 코요테",
+        "it-IT": "Coyote solitario"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Danjocross",
+      "source_url": "https://freesound.org/people/Danjocross/sounds/164268/"
+    },
+    {
+      "id": "bigdogs-mountain-dogs",
+      "file": "sounds/bigdogs/mountain-dogs.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Mountain Mastiffs",
+        "en-US": "Mountain Mastiffs",
+        "ar-EG": "ماستيف الجبل",
+        "de-DE": "Berg-Mastiffs",
+        "es-ES": "Mastines de montaña",
+        "fil-PH": "Mastiff sa Bundok",
+        "fr-FR": "Molosses des montagnes",
+        "hi-IN": "पहाड़ी मास्टिफ़",
+        "id-ID": "Mastiff Gunung",
+        "pt-BR": "Mastins da montanha",
+        "ru-RU": "Горные мастифы",
+        "ja-JP": "山のマスティフ",
+        "ko-KR": "산악 마스티프",
+        "it-IT": "Mastini di montagna"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "angry"
+      },
+      "license": "CC-BY-4.0",
+      "author": "kevp888",
+      "source_url": "https://freesound.org/people/kevp888/sounds/753388/"
+    },
+    {
+      "id": "bigdogs-wolf-pack",
+      "file": "sounds/bigdogs/wolf-pack.mp3",
+      "duration_ms": 8982,
+      "titles": {
+        "en": "Wolf Pack",
+        "en-US": "Wolf Pack",
+        "ar-EG": "قطيع ذئاب",
+        "de-DE": "Wolfsrudel",
+        "es-ES": "Manada de lobos",
+        "fil-PH": "Kawan ng Lobo",
+        "fr-FR": "Meute de loups",
+        "hi-IN": "भेड़ियों का झुंड",
+        "id-ID": "Kawanan Serigala",
+        "pt-BR": "Alcateia",
+        "ru-RU": "Волчья стая",
+        "ja-JP": "オオカミの群れ",
+        "ko-KR": "늑대 무리",
+        "it-IT": "Branco di lupi"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Paresh",
+      "source_url": "https://freesound.org/people/Paresh/sounds/158780/"
+    },
+    {
+      "id": "bigdogs-wolves-chorus",
+      "file": "sounds/bigdogs/wolves-chorus.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Wolves Howling",
+        "en-US": "Wolves Howling",
+        "ar-EG": "عواء الذئاب",
+        "de-DE": "Heulende Wölfe",
+        "es-ES": "Lobos aullando",
+        "fil-PH": "Umaalulong na Lobo",
+        "fr-FR": "Loups qui hurlent",
+        "hi-IN": "हुआँ करते भेड़िये",
+        "id-ID": "Serigala Melolong",
+        "pt-BR": "Lobos uivando",
+        "ru-RU": "Вой волков",
+        "ja-JP": "オオカミの遠吠え",
+        "ko-KR": "울부짖는 늑대들",
+        "it-IT": "Lupi che ululano"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "ondrosik",
+      "source_url": "https://freesound.org/people/ondrosik/sounds/143568/"
+    }
+  ]
+}
