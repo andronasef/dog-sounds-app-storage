@@ -48,6 +48,314 @@
       "license": "CC0",
       "author": "blukotek",
       "source_url": "https://freesound.org/people/blukotek/sounds/424949/"
+    },
+    {
+      "id": "funny-tiny-sneeze",
+      "file": "sounds/funny/tiny-sneeze.mp3",
+      "duration_ms": 376,
+      "titles": {
+        "en": "Tiny Sneeze",
+        "en-US": "Tiny Sneeze",
+        "ar-EG": "عطسة صغيرة",
+        "de-DE": "Mini-Nieser",
+        "es-ES": "Estornudito",
+        "fil-PH": "Maliit na Bahing",
+        "fr-FR": "Petit éternuement",
+        "hi-IN": "नन्ही छींक",
+        "id-ID": "Bersin Kecil",
+        "pt-BR": "Espirrinho",
+        "ru-RU": "Маленький чих",
+        "ja-JP": "小さなくしゃみ",
+        "ko-KR": "작은 재채기",
+        "it-IT": "Starnutino"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Dienamyte",
+      "source_url": "https://freesound.org/people/Dienamyte/sounds/548465/"
+    },
+    {
+      "id": "funny-yawn",
+      "file": "sounds/funny/yawn.mp3",
+      "duration_ms": 2039,
+      "titles": {
+        "en": "Big Yawn",
+        "en-US": "Big Yawn",
+        "ar-EG": "تثاؤب كبير",
+        "de-DE": "Großes Gähnen",
+        "es-ES": "Gran bostezo",
+        "fil-PH": "Malaking Hikab",
+        "fr-FR": "Grand bâillement",
+        "hi-IN": "बड़ी जम्हाई",
+        "id-ID": "Menguap Lebar",
+        "pt-BR": "Bocejão",
+        "ru-RU": "Большой зевок",
+        "ja-JP": "大あくび",
+        "ko-KR": "하품 크게",
+        "it-IT": "Grande sbadiglio"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "qubodup",
+      "source_url": "https://freesound.org/people/qubodup/sounds/826022/"
+    },
+    {
+      "id": "funny-pug-grunts",
+      "file": "sounds/funny/pug-grunts.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Pug Grunts",
+        "en-US": "Pug Grunts",
+        "ar-EG": "همهمة بج",
+        "de-DE": "Mops-Grunzen",
+        "es-ES": "Gruñiditos de pug",
+        "fil-PH": "Ungol ng Pug",
+        "fr-FR": "Grognements de carlin",
+        "hi-IN": "पग की घुरघुराहट",
+        "id-ID": "Dengusan Pug",
+        "pt-BR": "Grunhidos de pug",
+        "ru-RU": "Хрюканье мопса",
+        "ja-JP": "パグのブーブー",
+        "ko-KR": "퍼그 꿀꿀",
+        "it-IT": "Grugniti di carlino"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "EpicWizard",
+      "source_url": "https://freesound.org/people/EpicWizard/sounds/377001/"
+    },
+    {
+      "id": "funny-talking-husky",
+      "file": "sounds/funny/talking-husky.mp3",
+      "duration_ms": 6872,
+      "titles": {
+        "en": "Talking Husky",
+        "en-US": "Talking Husky",
+        "ar-EG": "هاسكي بيتكلم",
+        "de-DE": "Sprechender Husky",
+        "es-ES": "Husky parlanchín",
+        "fil-PH": "Husky na Nagsasalita",
+        "fr-FR": "Husky bavard",
+        "hi-IN": "बातूनी हस्की",
+        "id-ID": "Husky Bicara",
+        "pt-BR": "Husky falante",
+        "ru-RU": "Говорящий хаски",
+        "ja-JP": "おしゃべりハスキー",
+        "ko-KR": "수다쟁이 허스키",
+        "it-IT": "Husky chiacchierone"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "antisocialhermitcrab",
+      "source_url": "https://freesound.org/people/antisocialhermitcrab/sounds/570959/"
+    },
+    {
+      "id": "funny-morning-groan",
+      "file": "sounds/funny/morning-groan.mp3",
+      "duration_ms": 611,
+      "titles": {
+        "en": "Morning Groan",
+        "en-US": "Morning Groan",
+        "ar-EG": "تنهيدة الصبح",
+        "de-DE": "Morgen-Stöhnen",
+        "es-ES": "Quejido mañanero",
+        "fil-PH": "Ungol sa Umaga",
+        "fr-FR": "Grognement du matin",
+        "hi-IN": "सुबह की कराह",
+        "id-ID": "Erangan Pagi",
+        "pt-BR": "Resmungo matinal",
+        "ru-RU": "Утреннее ворчание",
+        "ja-JP": "朝のうなり声",
+        "ko-KR": "아침 끙끙",
+        "it-IT": "Lamento mattutino"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "qubodup",
+      "source_url": "https://freesound.org/people/qubodup/sounds/827669/"
+    },
+    {
+      "id": "funny-grumble",
+      "file": "sounds/funny/grumble.mp3",
+      "duration_ms": 1377,
+      "titles": {
+        "en": "Grumpy Grumble",
+        "en-US": "Grumpy Grumble",
+        "ar-EG": "تذمر زعلان",
+        "de-DE": "Grummeln",
+        "es-ES": "Refunfuño",
+        "fil-PH": "Pagmamaktol",
+        "fr-FR": "Ronchonnement",
+        "hi-IN": "चिढ़ी बड़बड़",
+        "id-ID": "Gerutu Kesal",
+        "pt-BR": "Resmungo bravo",
+        "ru-RU": "Недовольное бурчание",
+        "ja-JP": "ぶつぶつ不満",
+        "ko-KR": "투덜투덜",
+        "it-IT": "Brontolio"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "qubodup",
+      "source_url": "https://freesound.org/people/qubodup/sounds/876918/"
+    },
+    {
+      "id": "funny-bulldog-snort",
+      "file": "sounds/funny/bulldog-snort.mp3",
+      "duration_ms": 8000,
+      "titles": {
+        "en": "Bulldog Snort",
+        "en-US": "Bulldog Snort",
+        "ar-EG": "شخرة بولدوج",
+        "de-DE": "Bulldoggen-Schnauben",
+        "es-ES": "Resoplido de bulldog",
+        "fil-PH": "Singhot ng Bulldog",
+        "fr-FR": "Reniflement de bouledogue",
+        "hi-IN": "बुलडॉग की सूँ-सूँ",
+        "id-ID": "Dengkus Bulldog",
+        "pt-BR": "Fungada de buldogue",
+        "ru-RU": "Фырканье бульдога",
+        "ja-JP": "ブルドッグの鼻鳴らし",
+        "ko-KR": "불도그 킁킁",
+        "it-IT": "Sbuffo di bulldog"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "GB01",
+      "source_url": "https://freesound.org/people/GB01/sounds/156442/"
+    },
+    {
+      "id": "funny-squeaky-yawn",
+      "file": "sounds/funny/squeaky-yawn.mp3",
+      "duration_ms": 1104,
+      "titles": {
+        "en": "Squeaky Yawn",
+        "en-US": "Squeaky Yawn",
+        "ar-EG": "تثاؤب رفيع",
+        "de-DE": "Quietsch-Gähnen",
+        "es-ES": "Bostezo chillón",
+        "fil-PH": "Matinis na Hikab",
+        "fr-FR": "Bâillement aigu",
+        "hi-IN": "चीं-चीं जम्हाई",
+        "id-ID": "Menguap Mencicit",
+        "pt-BR": "Bocejo fininho",
+        "ru-RU": "Писклявый зевок",
+        "ja-JP": "キュンとあくび",
+        "ko-KR": "삑 하품",
+        "it-IT": "Sbadiglio stridulo"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "sleepy"
+      },
+      "license": "CC0",
+      "author": "qubodup",
+      "source_url": "https://freesound.org/people/qubodup/sounds/827660/"
+    },
+    {
+      "id": "funny-huff",
+      "file": "sounds/funny/huff.mp3",
+      "duration_ms": 5102,
+      "titles": {
+        "en": "Huff and Snort",
+        "en-US": "Huff and Snort",
+        "ar-EG": "نفخة وشخرة",
+        "de-DE": "Schnauben",
+        "es-ES": "Bufido y resoplido",
+        "fil-PH": "Singhal at Ungol",
+        "fr-FR": "Souffle et renifle",
+        "hi-IN": "फुफकार और खर्राटा",
+        "id-ID": "Dengus dan Dengkus",
+        "pt-BR": "Bufada e fungada",
+        "ru-RU": "Пыхтение",
+        "ja-JP": "フンフン鼻息",
+        "ko-KR": "킁킁 콧김",
+        "it-IT": "Sbuffo e grugnito"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "mhtaylor67",
+      "source_url": "https://freesound.org/people/mhtaylor67/sounds/126037/"
+    },
+    {
+      "id": "funny-bulldog-grunts",
+      "file": "sounds/funny/bulldog-grunts.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Bulldog Grunts",
+        "en-US": "Bulldog Grunts",
+        "ar-EG": "همهمة بولدوج",
+        "de-DE": "Bulldoggen-Grunzen",
+        "es-ES": "Gruñiditos de bulldog",
+        "fil-PH": "Ungol ng Bulldog",
+        "fr-FR": "Grognements de bouledogue",
+        "hi-IN": "बुलडॉग की घुरघुराहट",
+        "id-ID": "Dengusan Bulldog",
+        "pt-BR": "Grunhidos de buldogue",
+        "ru-RU": "Хрюканье бульдога",
+        "ja-JP": "ブルドッグのブーブー",
+        "ko-KR": "불도그 꿀꿀",
+        "it-IT": "Grugniti di bulldog"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "noisymichael",
+      "source_url": "https://freesound.org/people/noisymichael/sounds/869787/"
+    },
+    {
+      "id": "funny-singing-puppy",
+      "file": "sounds/funny/singing-puppy.mp3",
+      "duration_ms": 6999,
+      "titles": {
+        "en": "Singing Puppy",
+        "en-US": "Singing Puppy",
+        "ar-EG": "جرو بيغني",
+        "de-DE": "Singender Welpe",
+        "es-ES": "Cachorrito cantor",
+        "fil-PH": "Kumakantang Tuta",
+        "fr-FR": "Chiot chanteur",
+        "hi-IN": "गाता पिल्ला",
+        "id-ID": "Anak Anjing Bernyanyi",
+        "pt-BR": "Filhote cantor",
+        "ru-RU": "Поющий щенок",
+        "ja-JP": "歌う子犬",
+        "ko-KR": "노래하는 강아지",
+        "it-IT": "Cucciolo canterino"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "AustinXYZ",
+      "source_url": "https://freesound.org/people/AustinXYZ/sounds/350592/"
     }
   ]
 }
