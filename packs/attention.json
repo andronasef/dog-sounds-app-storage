@@ -89,7 +89,14 @@
       },
       "license": "CC0",
       "author": "ivegotmono",
-      "source_url": "https://freesound.org/people/ivegotmono/sounds/123350/"
+      "source_url": "https://freesound.org/people/ivegotmono/sounds/123350/",
+      "image": "images/attention/attention-doorbell-twist.webp",
+      "image_credit": {
+        "title": "A golden retriever sits patiently by a wooden door",
+        "author": "Kseniia Zapiatkina",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-golden-retriever-sits-patiently-by-a-wooden-door-boKvkSf09ow"
+      }
     },
     {
       "id": "attention-knock",
@@ -117,7 +124,14 @@
       },
       "license": "CC0",
       "author": "Valerie-Vivegnis",
-      "source_url": "https://freesound.org/people/Valerie-Vivegnis/sounds/865364/"
+      "source_url": "https://freesound.org/people/Valerie-Vivegnis/sounds/865364/",
+      "image": "images/attention/attention-knock.webp",
+      "image_credit": {
+        "title": "A golden cocker spaniel sits in a doorway",
+        "author": "Marvin Alexander Avila",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-golden-cocker-spaniel-sits-in-a-doorway-M4RP_qdFf2w"
+      }
     },
     {
       "id": "attention-knock-quick",
@@ -145,7 +159,14 @@
       },
       "license": "CC0",
       "author": "AUDACITIER",
-      "source_url": "https://freesound.org/people/AUDACITIER/sounds/621234/"
+      "source_url": "https://freesound.org/people/AUDACITIER/sounds/621234/",
+      "image": "images/attention/attention-knock-quick.webp",
+      "image_credit": {
+        "title": "brown dog beside door",
+        "author": "Sébastien Goldberg",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/brown-dog-beside-door-jWbpQ9V7Wlo"
+      }
     },
     {
       "id": "attention-treat-bag",
@@ -173,7 +194,14 @@
       },
       "license": "CC0",
       "author": "Voicebox",
-      "source_url": "https://freesound.org/people/Voicebox/sounds/391128/"
+      "source_url": "https://freesound.org/people/Voicebox/sounds/391128/",
+      "image": "images/attention/attention-treat-bag.webp",
+      "image_credit": {
+        "title": "A french bulldog licks its nose",
+        "author": "Sebastian Villalba",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-french-bulldog-licks-its-nose-AG8N86E18HY"
+      }
     },
     {
       "id": "attention-treat-bag-wrapper",
@@ -201,7 +229,14 @@
       },
       "license": "CC0",
       "author": "BluetoothBoy",
-      "source_url": "https://freesound.org/people/BluetoothBoy/sounds/269338/"
+      "source_url": "https://freesound.org/people/BluetoothBoy/sounds/269338/",
+      "image": "images/attention/attention-treat-bag-wrapper.webp",
+      "image_credit": {
+        "title": "short-coated brown and white dog looking up",
+        "author": "Max Kleinen",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/short-coated-brown-and-white-dog-looking-up-5MWD_Iwx-aI"
+      }
     },
     {
       "id": "attention-kibble-bowl",
@@ -229,7 +264,14 @@
       },
       "license": "CC0",
       "author": "21100375",
-      "source_url": "https://freesound.org/people/21100375/sounds/593142/"
+      "source_url": "https://freesound.org/people/21100375/sounds/593142/",
+      "image": "images/attention/attention-kibble-bowl.webp",
+      "image_credit": {
+        "title": "Blue Slow Feeder Dog Bowl with Raised Studs and Ridges",
+        "author": "ELTORO.VET",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Slow_Feeder_Dog_Bowl_with_Raised_Studs_and_Ridges.jpg"
+      }
     },
     {
       "id": "attention-kibble-bowl-pour",
@@ -257,7 +299,14 @@
       },
       "license": "CC0",
       "author": "AmberdeMeillon",
-      "source_url": "https://freesound.org/people/AmberdeMeillon/sounds/443041/"
+      "source_url": "https://freesound.org/people/AmberdeMeillon/sounds/443041/",
+      "image": "images/attention/attention-kibble-bowl-pour.webp",
+      "image_credit": {
+        "title": "A garden in Washington state, black dog Pinky sniffs at the base of a water hydrant, metal hose, dog bowl, retaining wal",
+        "author": "Wonderlane",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/71401718@N00/55221202849"
+      }
     },
     {
       "id": "attention-ball-squeak",
@@ -285,7 +334,14 @@
       },
       "license": "CC0",
       "author": "spunkybackpack",
-      "source_url": "https://freesound.org/people/spunkybackpack/sounds/464743/"
+      "source_url": "https://freesound.org/people/spunkybackpack/sounds/464743/",
+      "image": "images/attention/attention-ball-squeak.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5934703/photo-image-team-ball"
+      }
     },
     {
       "id": "attention-whistle",
@@ -313,7 +369,14 @@
       },
       "license": "CC0",
       "author": "randbsoundbites",
-      "source_url": "https://freesound.org/people/randbsoundbites/sounds/844285/"
+      "source_url": "https://freesound.org/people/randbsoundbites/sounds/844285/",
+      "image": "images/attention/attention-whistle.webp",
+      "image_credit": {
+        "title": "20240716-USDA-RD-NY-CTS-0014-DEPSEC RUNNING BROOK FARMS",
+        "author": "USDAgov",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/41284017@N08/53867784384"
+      }
     },
     {
       "id": "attention-whistle-referee",
@@ -341,7 +404,14 @@
       },
       "license": "CC0",
       "author": "Rosa-Orenes256",
-      "source_url": "https://freesound.org/people/Rosa-Orenes256/sounds/538422/"
+      "source_url": "https://freesound.org/people/Rosa-Orenes256/sounds/538422/",
+      "image": "images/attention/attention-whistle-referee.webp",
+      "image_credit": {
+        "title": "Black white dog looking camera",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6038674/photo-image-public-domain-dog-door"
+      }
     }
   ]
 }

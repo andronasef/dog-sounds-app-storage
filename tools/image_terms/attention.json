@@ -1,9 +1,59 @@
 {
-  "terms": ["dog looking at door", "dog head tilt", "doorbell"],
+  "terms": [
+    "dog looking at door",
+    "dog head tilt",
+    "doorbell"
+  ],
   "expect": [],
   "require_dog": false,
-  "cover_terms": ["dog head tilt", "curious dog ears up"],
+  "cover_terms": [
+    "dog head tilt",
+    "curious dog ears up"
+  ],
   "sounds": {
-    "attention-doorbell": ["doorbell button", "dog waiting at front door"]
+    "attention-doorbell": [
+      "doorbell button",
+      "dog waiting at front door"
+    ],
+    "attention-doorbell-twist": [
+      "dog waiting at front door",
+      "dog looking at door"
+    ],
+    "attention-knock": [
+      "dog sitting by door",
+      "dog at front door"
+    ],
+    "attention-knock-quick": [
+      "dog waiting at door",
+      "dog at the door"
+    ],
+    "attention-treat-bag": [
+      "dog begging",
+      "dog looking up"
+    ],
+    "attention-treat-bag-wrapper": [
+      "dog begging for treat",
+      "dog treat"
+    ],
+    "attention-kibble-bowl": [
+      "dog eating from bowl",
+      "dog food bowl"
+    ],
+    "attention-kibble-bowl-pour": [
+      "metal dog bowl",
+      "dog waiting for food"
+    ],
+    "attention-ball-squeak": [
+      "dog ball toy",
+      "dog with ball in mouth"
+    ],
+    "attention-whistle": [
+      "dog ears up alert",
+      "dog running to owner"
+    ],
+    "attention-whistle-referee": [
+      "metal whistle",
+      "dog ears up alert"
+    ]
   }
 }
