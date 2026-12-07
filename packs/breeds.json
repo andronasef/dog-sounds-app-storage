@@ -20,6 +20,13 @@
     "ko-KR": "견종",
     "it-IT": "Razze"
   },
+  "image": "images/covers/breeds.webp",
+  "image_credit": {
+    "title": "Husky Animal",
+    "author": "World Wildlife",
+    "license": "CC0",
+    "source_url": "https://stocksnap.io/photo/husky-animal-NAV27RXJQM"
+  },
   "sounds": [
     {
       "id": "breeds-chihuahua",
@@ -47,7 +54,14 @@
       },
       "license": "CC0",
       "author": "TheKingOfGeeks360",
-      "source_url": "https://freesound.org/people/TheKingOfGeeks360/sounds/842355/"
+      "source_url": "https://freesound.org/people/TheKingOfGeeks360/sounds/842355/",
+      "image": "images/breeds/breeds-chihuahua.webp",
+      "image_credit": {
+        "title": "Chihuahua. Free public domain CC0",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6039600/chihuahua-free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "breeds-pug",
@@ -75,7 +89,14 @@
       },
       "license": "CC0",
       "author": "RICHERlandTV",
-      "source_url": "https://freesound.org/people/RICHERlandTV/sounds/273688/"
+      "source_url": "https://freesound.org/people/RICHERlandTV/sounds/273688/",
+      "image": "images/breeds/breeds-pug.webp",
+      "image_credit": {
+        "title": "Dog Pug",
+        "author": "Shopify",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dog-pug-2N0WSXKY4L"
+      }
     },
     {
       "id": "breeds-labrador",
@@ -103,7 +124,14 @@
       },
       "license": "CC0",
       "author": "iccleste",
-      "source_url": "https://freesound.org/people/iccleste/sounds/260773/"
+      "source_url": "https://freesound.org/people/iccleste/sounds/260773/",
+      "image": "images/breeds/breeds-labrador.webp",
+      "image_credit": {
+        "title": "Free chocolate labrador retriever close",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5906096/photo-image-public-domain-dog-chocolate"
+      }
     },
     {
       "id": "breeds-basset-hound",
@@ -131,7 +159,14 @@
       },
       "license": "CC0",
       "author": "mshahen",
-      "source_url": "https://freesound.org/people/mshahen/sounds/640082/"
+      "source_url": "https://freesound.org/people/mshahen/sounds/640082/",
+      "image": "images/breeds/breeds-basset-hound.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6070786/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "breeds-poodle",
@@ -159,7 +194,14 @@
       },
       "license": "CC0",
       "author": "fabiopx",
-      "source_url": "https://freesound.org/people/fabiopx/sounds/170015/"
+      "source_url": "https://freesound.org/people/fabiopx/sounds/170015/",
+      "image": "images/breeds/breeds-poodle.webp",
+      "image_credit": {
+        "title": "Apricot toy poodle standing on the carpet.",
+        "author": "Ryo Uozumi",
+        "license": "CC0",
+        "source_url": "https://wordpress.org/photos/photo/495635cb50/"
+      }
     },
     {
       "id": "breeds-pomeranian",
@@ -187,7 +229,14 @@
       },
       "license": "CC0",
       "author": "TheKingOfGeeks360",
-      "source_url": "https://freesound.org/people/TheKingOfGeeks360/sounds/788960/"
+      "source_url": "https://freesound.org/people/TheKingOfGeeks360/sounds/788960/",
+      "image": "images/breeds/breeds-pomeranian.webp",
+      "image_credit": {
+        "title": "Pomeranian",
+        "author": "dahuny999",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/202648618@N04/54654044969"
+      }
     },
     {
       "id": "breeds-shiba-inu",
@@ -215,7 +264,14 @@
       },
       "license": "CC0",
       "author": "NachtmahrTV",
-      "source_url": "https://freesound.org/people/NachtmahrTV/sounds/553189/"
+      "source_url": "https://freesound.org/people/NachtmahrTV/sounds/553189/",
+      "image": "images/breeds/breeds-shiba-inu.webp",
+      "image_credit": {
+        "title": "Free shiba inu dog standing",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5923562/photo-image-background-public-domain-dog"
+      }
     },
     {
       "id": "breeds-golden-retriever",
@@ -243,7 +299,14 @@
       },
       "license": "CC0",
       "author": "RafaStone",
-      "source_url": "https://freesound.org/people/RafaStone/sounds/264332/"
+      "source_url": "https://freesound.org/people/RafaStone/sounds/264332/",
+      "image": "images/breeds/breeds-golden-retriever.webp",
+      "image_credit": {
+        "title": "golden-retriever-price-pune",
+        "author": "prashantlearnmail",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/194878493@N04/51847274666"
+      }
     },
     {
       "id": "breeds-husky",
@@ -271,7 +334,14 @@
       },
       "license": "CC0",
       "author": "SoundsLikeYukon",
-      "source_url": "https://freesound.org/people/SoundsLikeYukon/sounds/795949/"
+      "source_url": "https://freesound.org/people/SoundsLikeYukon/sounds/795949/",
+      "image": "images/breeds/breeds-husky.webp",
+      "image_credit": {
+        "title": "Free close siberian husky dog's",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5901741/photo-image-background-face-public-domain"
+      }
     },
     {
       "id": "breeds-beagle",
@@ -299,7 +369,14 @@
       },
       "license": "CC0",
       "author": "16G_Panska_Dolezal_Stepan",
-      "source_url": "https://freesound.org/people/16G_Panska_Dolezal_Stepan/sounds/498700/"
+      "source_url": "https://freesound.org/people/16G_Panska_Dolezal_Stepan/sounds/498700/",
+      "image": "images/breeds/breeds-beagle.webp",
+      "image_credit": {
+        "title": "Dog Beagle",
+        "author": "Joe deSousa",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dog-beagle-QCVILVK0U4"
+      }
     },
     {
       "id": "breeds-german-shepherd",
@@ -327,7 +404,14 @@
       },
       "license": "CC0",
       "author": "reg7783",
-      "source_url": "https://freesound.org/people/reg7783/sounds/431354/"
+      "source_url": "https://freesound.org/people/reg7783/sounds/431354/",
+      "image": "images/breeds/breeds-german-shepherd.webp",
+      "image_credit": {
+        "title": "German shepherd dog",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3370270/free-photo-image-dog-german-shepherd-animal"
+      }
     },
     {
       "id": "breeds-dachshund",
@@ -355,7 +439,14 @@
       },
       "license": "CC0",
       "author": "Ligidium",
-      "source_url": "https://freesound.org/people/Ligidium/sounds/192236/"
+      "source_url": "https://freesound.org/people/Ligidium/sounds/192236/",
+      "image": "images/breeds/breeds-dachshund.webp",
+      "image_credit": {
+        "title": "Dachshund Dog",
+        "author": "Studio 7042",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dachshund-dog-4ZRQA6WGWF"
+      }
     },
     {
       "id": "breeds-jack-russell",
@@ -383,7 +474,14 @@
       },
       "license": "CC-BY-4.0",
       "author": "mpue76",
-      "source_url": "https://freesound.org/people/mpue76/sounds/649135/"
+      "source_url": "https://freesound.org/people/mpue76/sounds/649135/",
+      "image": "images/breeds/breeds-jack-russell.webp",
+      "image_credit": {
+        "title": "Jack Russell Terrier looking field",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3286573/free-photo-image-dog-puppy-canine"
+      }
     },
     {
       "id": "breeds-shih-tzu",
@@ -411,7 +509,14 @@
       },
       "license": "CC0",
       "author": "Glitchedtones",
-      "source_url": "https://freesound.org/people/Glitchedtones/sounds/372570/"
+      "source_url": "https://freesound.org/people/Glitchedtones/sounds/372570/",
+      "image": "images/breeds/breeds-shih-tzu.webp",
+      "image_credit": {
+        "title": "Azuleta, perrita Shih Tzu.",
+        "author": "Txemai Argazki",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/59170444@N05/52040245563"
+      }
     }
   ]
 }

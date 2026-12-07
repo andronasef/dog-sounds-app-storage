@@ -1,0 +1,21 @@
+{
+  "terms": ["purebred dog portrait", "dog breed portrait"],
+  "expect": [],
+  "cover_terms": ["corgi portrait", "dog breed portrait", "beagle portrait"],
+  "sounds": {
+    "breeds-husky": ["siberian husky", "husky dog"],
+    "breeds-beagle": ["beagle", "beagle dog"],
+    "breeds-chihuahua": ["chihuahua", "chihuahua dog"],
+    "breeds-german-shepherd": ["german shepherd dog", "german shepherd"],
+    "breeds-pug": ["pug", "pug dog"],
+    "breeds-dachshund": ["dachshund", "dachshund dog"],
+    "breeds-labrador": ["labrador retriever", "black labrador", "yellow labrador"],
+    "breeds-basset-hound": ["basset hound"],
+    "breeds-poodle": ["poodle", "poodle dog"],
+    "breeds-pomeranian": ["pomeranian", "pomeranian dog"],
+    "breeds-shiba-inu": ["shiba inu", "shiba inu dog"],
+    "breeds-jack-russell": ["jack russell terrier", "jack russell"],
+    "breeds-golden-retriever": ["golden retriever", "golden retriever dog"],
+    "breeds-shih-tzu": ["shih tzu", "shih tzu dog"]
+  }
+}
