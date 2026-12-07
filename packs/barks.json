@@ -1,0 +1,67 @@
+{
+  "id": "barks",
+  "emoji": "🐕",
+  "color": "butter",
+  "locked": false,
+  "order": 1,
+  "titles": {
+    "en": "Barks",
+    "en-US": "Barks",
+    "ar-EG": "نباح",
+    "de-DE": "Bellen",
+    "es-ES": "Ladridos",
+    "fil-PH": "Tahol",
+    "fr-FR": "Aboiements",
+    "hi-IN": "भौंकना",
+    "id-ID": "Gonggongan",
+    "pt-BR": "Latidos",
+    "ru-RU": "Лай",
+    "ja-JP": "吠え声",
+    "ko-KR": "짖는 소리",
+    "it-IT": "Abbai"
+  },
+  "image": "images/covers/barks.webp",
+  "image_credit": {
+    "title": "First medical school facility dog, ‘Cmdr. Shetland’, to retire and em-bark on a new career 220816-D-ZZ999-001",
+    "author": "NavyMedicine",
+    "license": "PDM",
+    "source_url": "https://www.flickr.com/photos/61270229@N05/52295316660"
+  },
+  "sounds": [
+    {
+      "id": "barks-classic",
+      "file": "sounds/barks/classic.mp3",
+      "duration_ms": 3928,
+      "titles": {
+        "en": "Classic Bark",
+        "en-US": "Classic Bark",
+        "ar-EG": "نباح كلاسيكي",
+        "de-DE": "Klassisches Bellen",
+        "es-ES": "Ladrido clásico",
+        "fil-PH": "Klasikong Tahol",
+        "fr-FR": "Aboiement classique",
+        "hi-IN": "क्लासिक भौंक",
+        "id-ID": "Gonggongan Klasik",
+        "pt-BR": "Latido clásico",
+        "ru-RU": "Классический лай",
+        "ja-JP": "定番の吠え声",
+        "ko-KR": "기본 짖는 소리",
+        "it-IT": "Abbaio classico"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "aunrea",
+      "source_url": "https://freesound.org/people/aunrea/sounds/495658/",
+      "image": "images/barks/barks-classic.webp",
+      "image_credit": {
+        "title": "Barking dog standing wood stump",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3296612/free-photo-image-dog-golden-retriever-animal"
+      }
+    }
+  ]
+}

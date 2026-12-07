@@ -1,0 +1,8 @@
+{
+  "terms": ["barking dog", "dog barking outdoors", "alert dog portrait", "dog portrait"],
+  "expect": [],
+  "cover_terms": ["barking dog close up"],
+  "sounds": {
+    "barks-classic": ["barking dog"]
+  }
+}

@@ -7,6 +7,7 @@ Downloads go to a fresh mkdtemp dir outside the repo and are only handled by ffp
 import argparse
 import html
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -18,20 +19,32 @@ from urllib.parse import quote_plus, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools"
-LOCALES = ["en", "en-US", "ar-EG", "de-DE", "es-ES", "fil-PH", "fr-FR", "hi-IN", "id-ID", "pt-BR", "ru-RU"]
+LOCALES = ["en", "en-US", "ar-EG", "de-DE", "es-ES", "fil-PH", "fr-FR", "hi-IN", "id-ID", "pt-BR", "ru-RU", "ja-JP", "ko-KR", "it-IT"]
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 LICENSES = {"CC0", "CC-BY-3.0", "CC-BY-4.0"}
 DIRECT_HOSTS = {"bigsoundbank.com", "opengameart.org", "archive.org", "commons.wikimedia.org"}
 
-CAT_WORDS = set("cat cats kitten kittens kitty meow miaow mew purr purring hiss feline tomcat trill chirp yowl caterwaul".split())
-BIGCAT_WORDS = set("lion tiger leopard cougar puma jaguar panther lynx caracal cheetah bobcat serval".split())
-TOY_WORDS = set("leaves leaf rustle wing wings flutter flap cricket crickets splash fish spring boing sproing slinky "
-                "cardboard box tape cap drop drip dripping faucet tap paper bag fridge refrigerator can food spoon bowl".split())
-VOCAB = {"bigcats": BIGCAT_WORDS, "toys": TOY_WORDS}
-DENY = set("human imitation impression impersonation ai synth synthesized generated tts robot".split())
-LONG_PACKS = {"purr", "mama"}
-DEFAULT_MOOD = {"meow": "calm", "kitten": "happy", "purr": "sleepy", "happy": "happy", "angry": "angry", "funny": "shock",
-                "fight": "angry", "trills": "happy", "toys": "happy", "bigcats": "angry", "mama": "calm", "seasonal": "shock"}
+DOG_SOUND_WORDS = set("bark barks barking barked woof woofs yap yapping yip yips arf".split())
+# howl, growl, whine, snore and pant are not here: wolves, people and other animals make them too
+DOG_WORDS = set("dog dogs doggy doggie doggo puppy puppies pup pups canine canines hound hounds mutt pooch "
+                "husky huskies beagle beagles chihuahua shepherd pug pugs dachshund labrador retriever poodle corgi "
+                "terrier bulldog mastiff rottweiler collie spaniel malamute greyhound basset pomeranian schnauzer "
+                "dalmatian doberman shiba akita samoyed pitbull bloodhound sheepdog weimaraner".split()) | DOG_SOUND_WORDS
+WOLF_WORDS = set("wolf wolves coyote coyotes".split())
+TOY_WORDS = set("squeak squeaky squeaker squeaking toy toys ball tennis rope tug chew chewing rubber plush frisbee bone".split())
+ATTENTION_WORDS = set("doorbell doorbells bell chime ding dong knock knocks knocking door treat treats bag rustle rustling "
+                      "crinkle crinkling wrapper kibble bowl food squeak squeaky squeaker ball whistle whistles whistling".split())
+VOCAB = {"bigdogs": DOG_WORDS | WOLF_WORDS, "toys": TOY_WORDS, "attention": ATTENTION_WORDS}
+PEOPLE_WORDS = set("man woman people person".split())
+SPEECH_WORDS = set("speech talking voice singing music song".split())
+DENY = set("human imitation impression impersonation ai synth synthesized generated tts robot "
+           "cat cats kitten kittens kitty meow miaow purr purring feline "
+           "imitating imitate imitates mimic mimicking fake "
+           "fox seal sealion deer parrot".split()) | PEOPLE_WORDS
+LONG_PACKS = {"everyday", "howls"}
+DEFAULT_MOOD = {"barks": "happy", "puppies": "happy", "howls": "shock", "growls": "angry", "whines": "calm",
+                "happy": "happy", "toys": "happy", "bigdogs": "angry", "funny": "shock", "breeds": "calm",
+                "everyday": "sleepy", "seasonal": "shock", "attention": "shock"}
 MOODS = {"calm", "happy", "sleepy", "angry", "shock"}
 
 
@@ -130,6 +143,13 @@ def max_volume(path):
     return float(m.group(1))
 
 
+def write_json(path, data):
+    """Write via a tmp file + os.replace so a parallel reader never sees half a file."""
+    tmp = path.with_name(f"{path.name}.{os.getpid()}.tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    os.replace(tmp, path)
+
+
 def load_pack(pack):
     f = ROOT / "packs" / f"{pack}.json"
     if not f.is_file():
@@ -158,11 +178,17 @@ def pre_gates(pack, slug, source_url, lic):
     return f, data
 
 
+def deny_words(pack):
+    if pack == "attention":  # a person may ring or knock, but the clip is the clean trigger: no talk, no dog
+        return (DENY - PEOPLE_WORDS) | SPEECH_WORDS | DOG_SOUND_WORDS | WOLF_WORDS
+    return DENY if pack == "bigdogs" else DENY | WOLF_WORDS  # wolves only in Big Dogs & Wolves
+
+
 def vocab_gate(pack, text_words):
-    vocab = VOCAB.get(pack, CAT_WORDS)
+    vocab = VOCAB.get(pack, DOG_WORDS)
     if not (text_words & vocab):
         raise Reject(f"no {pack} vocabulary word in title/tags")
-    bad = text_words & DENY
+    bad = text_words & deny_words(pack)
     if bad:
         raise Reject(f"deny word(s): {', '.join(sorted(bad))}")
 
@@ -196,14 +222,15 @@ def finish(pack, slug, f, data, out, ms, en, fur, mood, lic, author, url):
     dest = ROOT / "sounds" / pack / f"{slug}.mp3"
     dest.parent.mkdir(parents=True, exist_ok=True)
     shutil.move(str(out), str(dest))
+    data = json.loads(f.read_text(encoding="utf-8"))  # re-read: a photo run may have saved this pack meanwhile
     n = len(data["sounds"])
     data["sounds"].append({
         "id": f"{pack}-{slug}", "file": f"sounds/{pack}/{slug}.mp3", "duration_ms": ms,
-        "titles": {k: en for k in LOCALES},  # placeholder: edit the 9 other locales in the pack JSON
+        "titles": {k: en for k in LOCALES},  # placeholder: edit the 12 other locales in the pack JSON
         "face": {"fur": fur if fur is not None else n % 6, "mood": mood or DEFAULT_MOOD[pack]},
         "license": lic, "author": author, "source_url": url,
     })
-    f.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_json(f, data)
     print(f"OK {pack}-{slug} {ms}ms {lic} {author}")
 
 

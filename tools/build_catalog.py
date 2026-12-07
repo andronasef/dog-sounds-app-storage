@@ -10,7 +10,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LOCALES = ["en", "en-US", "ar-EG", "de-DE", "es-ES", "fil-PH", "fr-FR", "hi-IN", "id-ID", "pt-BR", "ru-RU"]
+LOCALES = ["en", "en-US", "ar-EG", "de-DE", "es-ES", "fil-PH", "fr-FR", "hi-IN", "id-ID", "pt-BR", "ru-RU", "ja-JP", "ko-KR", "it-IT"]
 COLORS = {"butter", "blush", "lilac", "mint", "peach"}
 MOODS = {"calm", "happy", "sleepy", "angry", "shock"}
 LICENSES = {"CC0", "CC-BY-3.0", "CC-BY-4.0"}

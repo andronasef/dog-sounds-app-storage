@@ -30,7 +30,11 @@ MAX_BYTES = 40960
 SIDE = 320
 MIN_SHORT_SIDE = 400
 DHASH_NEAR = 8
-BIG_CATS = {"lion", "tiger", "big_cat", "leopard", "cheetah", "cougar", "jaguar", "panther"}
+DOG_LABELS = set("dog canine australian_shepherd beagle bulldog chihuahua collie corgi dachshund dalmatian german_shepherd "
+                 "greyhound hound husky irish_wolfhound jack_russell_terrier malamute mastiff poodle pug retriever rottweiler "
+                 "schnauzer setter sheepdog spaniel terrier".split())  # never prairie_dog or hotdog
+CAT_LABELS = {"cat", "adult_cat", "kitten", "feline", "bobcat"}
+WILD_CANIDS = {"coyote_wolf", "fox"}
 PEOPLE = {"people", "adult", "child", "baby", "person", "crowd"}
 COMMONS_OK = {"CC0": "CC0", "Public domain": "PDM", "CC BY 2.0": "CC-BY-2.0", "CC BY 2.5": "CC-BY-2.5",
               "CC BY 3.0": "CC-BY-3.0", "CC BY 4.0": "CC-BY-4.0"}
@@ -125,28 +129,43 @@ def http(url, headers=None, limit=MAX_DOWNLOAD, wait=False):
     return data
 
 
+def write_json(path, data, pretty=False):
+    """Write via a tmp file + os.replace so a parallel reader never sees half a file."""
+    tmp = path.with_name(f"{path.name}.{os.getpid()}.tmp")
+    text = json.dumps(data, ensure_ascii=False, indent=2) + "\n" if pretty else json.dumps(data)
+    tmp.write_text(text, encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def read_json(path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+
 def api_json(url, headers=None):
     """GET json with a per-url on-disk cache so packs that share terms do not repeat calls."""
     CACHE.mkdir(exist_ok=True)
     f = CACHE / (hashlib.sha1(url.encode()).hexdigest() + ".json")
-    if f.is_file():
-        return json.loads(f.read_text())
+    data = read_json(f, None)
+    if data is not None:
+        return data
     data = json.loads(http(url, headers, limit=5_000_000, wait=True))
-    f.write_text(json.dumps(data))
+    write_json(f, data)
     return data
 
 
 def remember(cands):
     f = CACHE / "candidates.json"
     CACHE.mkdir(exist_ok=True)
-    known = json.loads(f.read_text()) if f.is_file() else {}
+    known = read_json(f, {})
     known.update({c["key"]: c for c in cands})
-    f.write_text(json.dumps(known))
+    write_json(f, known)  # ponytail: last writer wins between parallel runs; a lost key just means "search again"
 
 
 def recall(key):
-    f = CACHE / "candidates.json"
-    return (json.loads(f.read_text()) if f.is_file() else {}).get(key)
+    return read_json(CACHE / "candidates.json", {}).get(key)
 
 
 # ---------- providers: each returns a list of candidate dicts ----------
@@ -314,8 +333,12 @@ def vision(path):
     return parse_vision(r.stdout)
 
 
-def vision_verdict(v, expect):
-    """Return None when the photo passes, otherwise the reason it fails."""
+def vision_verdict(v, expect, require_dog=True):
+    """Return None when the photo passes, otherwise the reason it fails.
+
+    expect = extra Vision ids allowed on top of DOG_LABELS (["coyote_wolf"] for bigdogs).
+    require_dog=False (attention pack only) skips just the "no dog" rule.
+    """
     if min(v["width"], v["height"]) < MIN_SHORT_SIDE:
         return f"too small {v['width']}x{v['height']}"
     if v["faces"] > 0:
@@ -325,13 +348,15 @@ def vision_verdict(v, expect):
         return "people label"
     if lab.get("illustrations", 0) >= 0.5 or lab.get("art", 0) >= 0.4:
         return "illustration or artwork"
-    if any(lab.get(b, 0) >= 0.3 for b in BIG_CATS - set(expect)):
-        return "big cat in a house-cat pack"
     if any(len(t.strip()) >= 3 for t in v["text"]):
         return "text: " + "|".join(v["text"])[:40]
-    cat_animal = any(a["label"] == "Cat" and a["conf"] >= 0.5 for a in v["animals"])
-    if not cat_animal and not any(lab.get(e, 0) >= 0.3 for e in expect):
-        return "no expected subject"
+    if any(lab.get(c, 0) >= 0.3 for c in CAT_LABELS) or any(a["label"] == "Cat" and a["conf"] >= 0.5 for a in v["animals"]):
+        return "cat in the photo"
+    if any(lab.get(w, 0) >= 0.5 and lab.get(w, 0) > lab.get("dog", 0) for w in WILD_CANIDS - set(expect)):
+        return "wild canid, not a dog"
+    dog_animal = any(a["label"] == "Dog" and a["conf"] >= 0.5 for a in v["animals"])
+    if require_dog and not dog_animal and not any(lab.get(e, 0) >= 0.3 for e in DOG_LABELS | set(expect)):
+        return "no dog"
     return None
 
 
@@ -355,7 +380,7 @@ def load_pack(pack):
 
 
 def save_pack(pack, data):
-    pack_file(pack).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_json(pack_file(pack), data, pretty=True)
 
 
 def target_obj(data, target):
@@ -404,9 +429,12 @@ def used_urls():
     return {o["image_credit"]["source_url"] for _, _, _, o in all_photos()}
 
 
-def rejected():
-    f = TOOLS / "rejected_images.txt"
-    return {l.strip() for l in f.read_text().splitlines() if l.strip()} if f.is_file() else set()
+def rejected(tools=None):
+    """Union of every per-pack tools/rejected/<pack>.txt."""
+    out = set()
+    for f in sorted(((tools or TOOLS) / "rejected").glob("*.txt")):
+        out |= {l.strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip()}
+    return out
 
 
 def existing_hashes(skip=None):
@@ -419,14 +447,14 @@ def existing_hashes(skip=None):
 
 # ---------- the pipeline for one candidate ----------
 
-def process(pack, target, c, expect, hashes):
+def process(pack, target, c, expect, hashes, require_dog=True):
     try:
-        return _process(pack, target, c, expect, hashes)
+        return _process(pack, target, c, expect, hashes, require_dog)
     except subprocess.CalledProcessError as e:
         raise Skip(f"{Path(str(e.cmd[0])).name} failed") from e
 
 
-def _process(pack, target, c, expect, hashes):
+def _process(pack, target, c, expect, hashes, require_dog=True):
     """Run one candidate through every check and write the photo + json. Raises Skip with the reason."""
     if not c["landing"].startswith("https://"):
         raise Skip("no https landing page")
@@ -450,10 +478,10 @@ def _process(pack, target, c, expect, hashes):
         if r.returncode != 0 or not norm.is_file():
             raise Skip("ffmpeg decode failed")
         v = vision(norm)
-        why = vision_verdict(v, expect)
+        why = vision_verdict(v, expect, require_dog)
         if why:
             raise Skip(why)
-        box = max((a["box"] for a in v["animals"] if a["label"] == "Cat" and a["conf"] >= 0.5), key=lambda b: b[2] * b[3], default=None)
+        box = max((a["box"] for a in v["animals"] if a["label"] == "Dog" and a["conf"] >= 0.5), key=lambda b: b[2] * b[3], default=None)
         x, y, side = square_crop(v["width"], v["height"], box)
         sq = tmp / "sq.png"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(norm), "-vf", f"crop={side}:{side}:{x}:{y},scale={SIDE}:{SIDE}:flags=lanczos",
@@ -490,10 +518,13 @@ def prep(c):
 
 
 def terms_for(pack, target):
-    t = json.loads((TOOLS / "image_terms.json").read_text(encoding="utf-8"))[pack]
-    if target == "cover":
-        return t["cover_terms"] + t["terms"], t["expect"]
-    return t["sounds"].get(target, []) + t["terms"], t["expect"]
+    """(terms, expect, require_dog) from tools/image_terms/<pack>.json."""
+    f = TOOLS / "image_terms" / f"{pack}.json"
+    if not f.is_file():
+        sys.exit(f"no tools/image_terms/{pack}.json")
+    t = json.loads(f.read_text(encoding="utf-8"))
+    first = t["cover_terms"] if target == "cover" else t["sounds"].get(target, [])
+    return first + t["terms"], t["expect"], t.get("require_dog", True)
 
 
 def cmd_auto(pack, only, max_tries=60):
@@ -503,7 +534,7 @@ def cmd_auto(pack, only, max_tries=60):
     hashes = existing_hashes()
     needs = []
     for t in targets:
-        terms, expect = terms_for(pack, t)
+        terms, expect, require_dog = terms_for(pack, t)
         done, tries = False, 0
         for tier in (1, 2, 3):
             for term in terms:
@@ -513,7 +544,7 @@ def cmd_auto(pack, only, max_tries=60):
                             break
                         tries += 1
                         try:
-                            cr = process(pack, t, prep(c), expect, hashes)
+                            cr = process(pack, t, prep(c), expect, hashes, require_dog)
                             print(f"OK   {t:28} {c['key']:34} {cr['license']:9} {cr['author'][:24]} [{term}]")
                             done = True
                         except Skip as e:
@@ -539,9 +570,9 @@ def cmd_pick(pack, target, key):
         sys.exit(f"{key} is not in the candidate cache: run search first")
     d = load_pack(pack)
     target_obj(d, target)
-    _, expect = terms_for(pack, target)
+    _, expect, require_dog = terms_for(pack, target)
     try:
-        cr = process(pack, target, prep(c), expect, existing_hashes(image_path(pack, target)))
+        cr = process(pack, target, prep(c), expect, existing_hashes(image_path(pack, target)), require_dog)
     except Skip as e:
         sys.exit(f"REJECT {e}")
     print(f"OK {target} {cr['license']} {cr['author']}")
@@ -552,7 +583,8 @@ def cmd_drop(pack, target):
     obj = target_obj(d, target)
     if obj.get("image"):
         url = obj["image_credit"]["source_url"]
-        with (TOOLS / "rejected_images.txt").open("a", encoding="utf-8") as f:
+        (TOOLS / "rejected").mkdir(exist_ok=True)
+        with (TOOLS / "rejected" / f"{pack}.txt").open("a", encoding="utf-8") as f:
             f.write(url + "\n")
     for k in ("image", "image_credit", "image_reuse_of"):
         obj.pop(k, None)
