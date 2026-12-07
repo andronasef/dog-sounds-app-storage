@@ -1,0 +1,697 @@
+{
+  "id": "toys",
+  "emoji": "🧸",
+  "color": "mint",
+  "locked": true,
+  "order": 2,
+  "titles": {
+    "en": "Squeaky Toys",
+    "en-US": "Squeaky Toys",
+    "ar-EG": "ألعاب بتزيّق",
+    "de-DE": "Quietschspielzeug",
+    "es-ES": "Juguetes chillones",
+    "fil-PH": "Laruang Pumipiyok",
+    "fr-FR": "Jouets qui couinent",
+    "hi-IN": "चूँ-चूँ खिलौने",
+    "id-ID": "Mainan Mencicit",
+    "pt-BR": "Brinquedos de apertar",
+    "ru-RU": "Пищалки",
+    "ja-JP": "ピコピコおもちゃ",
+    "ko-KR": "삑삑이 장난감",
+    "it-IT": "Giochi sonori"
+  },
+  "sounds": [
+    {
+      "id": "toys-squeak-honk",
+      "file": "sounds/toys/squeak-honk.mp3",
+      "duration_ms": 1557,
+      "titles": {
+        "en": "Honky Squeak",
+        "en-US": "Honky Squeak",
+        "ar-EG": "زمّارة تزيّق",
+        "de-DE": "Hupender Quietscher",
+        "es-ES": "Chillido de bocina",
+        "fil-PH": "Pipit na Busina",
+        "fr-FR": "Couinement klaxon",
+        "hi-IN": "भोंपू जैसी चूँ",
+        "id-ID": "Cicitan Klakson",
+        "pt-BR": "Apito de buzina",
+        "ru-RU": "Писк-гудок",
+        "ja-JP": "プープー音",
+        "ko-KR": "빵빵 삑삑이",
+        "it-IT": "Squittio a trombetta"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Breviceps",
+      "source_url": "https://freesound.org/people/Breviceps/sounds/483921/"
+    },
+    {
+      "id": "toys-dog-plays-squeaky",
+      "file": "sounds/toys/dog-plays-squeaky.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "Dog Plays Squeaky Toy",
+        "en-US": "Dog Plays Squeaky Toy",
+        "ar-EG": "الكلب بيلعب بالزمّارة",
+        "de-DE": "Hund spielt mit Quietschie",
+        "es-ES": "Perro jugando con su juguete",
+        "fil-PH": "Asong Naglalaro ng Laruan",
+        "fr-FR": "Chien qui joue au jouet",
+        "hi-IN": "खिलौने से खेलता कुत्ता",
+        "id-ID": "Anjing Main Mainan Bunyi",
+        "pt-BR": "Cão brincando com o brinquedo",
+        "ru-RU": "Собака играет с пищалкой",
+        "ja-JP": "おもちゃで遊ぶ犬",
+        "ko-KR": "삑삑이 갖고 노는 강아지",
+        "it-IT": "Cane che gioca col pupazzo"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "qubodup",
+      "source_url": "https://freesound.org/people/qubodup/sounds/828229/"
+    },
+    {
+      "id": "toys-rubber-chicken",
+      "file": "sounds/toys/rubber-chicken.mp3",
+      "duration_ms": 446,
+      "titles": {
+        "en": "Rubber Chicken Squeak",
+        "en-US": "Rubber Chicken Squeak",
+        "ar-EG": "زيّقة الفرخة الكاوتش",
+        "de-DE": "Gummihuhn-Quietscher",
+        "es-ES": "Pollo de goma",
+        "fil-PH": "Pipit ng Goma na Manok",
+        "fr-FR": "Poulet en caoutchouc",
+        "hi-IN": "रबर मुर्गे की चूँ",
+        "id-ID": "Cicitan Ayam Karet",
+        "pt-BR": "Galinha de borracha",
+        "ru-RU": "Резиновая курица",
+        "ja-JP": "ゴムチキンの音",
+        "ko-KR": "고무 닭 삑",
+        "it-IT": "Pollo di gomma"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Breviceps",
+      "source_url": "https://freesound.org/people/Breviceps/sounds/468443/"
+    },
+    {
+      "id": "toys-single-squeak",
+      "file": "sounds/toys/single-squeak.mp3",
+      "duration_ms": 446,
+      "titles": {
+        "en": "Single Squeak",
+        "en-US": "Single Squeak",
+        "ar-EG": "زيّقة واحدة",
+        "de-DE": "Einzelner Quietscher",
+        "es-ES": "Un solo chillido",
+        "fil-PH": "Isang Pipit",
+        "fr-FR": "Un seul couinement",
+        "hi-IN": "एक चूँ",
+        "id-ID": "Satu Cicitan",
+        "pt-BR": "Um apertão",
+        "ru-RU": "Один писк",
+        "ja-JP": "ピコッと一回",
+        "ko-KR": "삑 한 번",
+        "it-IT": "Squittio singolo"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "aunrea",
+      "source_url": "https://freesound.org/people/aunrea/sounds/485959/"
+    },
+    {
+      "id": "toys-squeak-spree",
+      "file": "sounds/toys/squeak-spree.mp3",
+      "duration_ms": 7503,
+      "titles": {
+        "en": "Squeak Spree",
+        "en-US": "Squeak Spree",
+        "ar-EG": "زيّق ورا زيّق",
+        "de-DE": "Quietsch-Marathon",
+        "es-ES": "Chillidos sin parar",
+        "fil-PH": "Sunod-sunod na Pipit",
+        "fr-FR": "Couinements en rafale",
+        "hi-IN": "लगातार चूँ-चूँ",
+        "id-ID": "Cicitan Beruntun",
+        "pt-BR": "Apertões sem parar",
+        "ru-RU": "Писк без остановки",
+        "ja-JP": "ピコピコ連打",
+        "ko-KR": "삑삑 연타",
+        "it-IT": "Squittii a raffica"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "jocelynlopez",
+      "source_url": "https://freesound.org/people/jocelynlopez/sounds/635116/"
+    },
+    {
+      "id": "toys-loud-squeaker",
+      "file": "sounds/toys/loud-squeaker.mp3",
+      "duration_ms": 978,
+      "titles": {
+        "en": "Loud Squeaker",
+        "en-US": "Loud Squeaker",
+        "ar-EG": "زمّارة عالية",
+        "de-DE": "Lauter Quietscher",
+        "es-ES": "Chillido fuerte",
+        "fil-PH": "Malakas na Pipit",
+        "fr-FR": "Couineur bruyant",
+        "hi-IN": "ज़ोरदार चूँ",
+        "id-ID": "Cicitan Keras",
+        "pt-BR": "Apito alto",
+        "ru-RU": "Громкая пищалка",
+        "ja-JP": "大きなピコ音",
+        "ko-KR": "큰 삑삑이",
+        "it-IT": "Squittio forte"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Alejandrodiaz17",
+      "source_url": "https://freesound.org/people/Alejandrodiaz17/sounds/609531/"
+    },
+    {
+      "id": "toys-chewing-rubber-toy",
+      "file": "sounds/toys/chewing-rubber-toy.mp3",
+      "duration_ms": 6500,
+      "titles": {
+        "en": "Chewing a Rubber Toy",
+        "en-US": "Chewing a Rubber Toy",
+        "ar-EG": "بيقضم لعبة كاوتش",
+        "de-DE": "Kaut auf Gummispielzeug",
+        "es-ES": "Mordiendo juguete de goma",
+        "fil-PH": "Ngumunguya ng Goma",
+        "fr-FR": "Mâchouille un jouet",
+        "hi-IN": "रबर खिलौना चबाना",
+        "id-ID": "Mengunyah Mainan Karet",
+        "pt-BR": "Mordendo brinquedo de borracha",
+        "ru-RU": "Грызёт резиновую игрушку",
+        "ja-JP": "ゴムのおもちゃをかむ",
+        "ko-KR": "고무 장난감 씹기",
+        "it-IT": "Mastica il gioco di gomma"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "mudflea2",
+      "source_url": "https://freesound.org/people/mudflea2/sounds/705721/"
+    },
+    {
+      "id": "toys-double-squeak",
+      "file": "sounds/toys/double-squeak.mp3",
+      "duration_ms": 4449,
+      "titles": {
+        "en": "Double Squeak",
+        "en-US": "Double Squeak",
+        "ar-EG": "زيّقتين",
+        "de-DE": "Doppel-Quietscher",
+        "es-ES": "Doble chillido",
+        "fil-PH": "Dobleng Pipit",
+        "fr-FR": "Double couinement",
+        "hi-IN": "दोहरी चूँ",
+        "id-ID": "Cicitan Ganda",
+        "pt-BR": "Apertão duplo",
+        "ru-RU": "Двойной писк",
+        "ja-JP": "ピコピコ二回",
+        "ko-KR": "삑삑 두 번",
+        "it-IT": "Doppio squittio"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Nickh69",
+      "source_url": "https://freesound.org/people/Nickh69/sounds/507866/"
+    },
+    {
+      "id": "toys-dog-chomps-squeaker",
+      "file": "sounds/toys/dog-chomps-squeaker.mp3",
+      "duration_ms": 6873,
+      "titles": {
+        "en": "Dog Chomps a Squeaker",
+        "en-US": "Dog Chomps a Squeaker",
+        "ar-EG": "الكلب بيعض الزمّارة",
+        "de-DE": "Hund zerkaut Quietschie",
+        "es-ES": "Perro masca el chillón",
+        "fil-PH": "Kinakagat ng Aso ang Laruan",
+        "fr-FR": "Chien qui croque le couineur",
+        "hi-IN": "चूँ खिलौना चबाता कुत्ता",
+        "id-ID": "Anjing Gigit Mainan",
+        "pt-BR": "Cão mastigando o apito",
+        "ru-RU": "Собака грызёт пищалку",
+        "ja-JP": "おもちゃをかむ犬",
+        "ko-KR": "삑삑이 씹는 강아지",
+        "it-IT": "Cane che morde il gioco"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "vdimitro6497",
+      "source_url": "https://freesound.org/people/vdimitro6497/sounds/620362/"
+    },
+    {
+      "id": "toys-rope-tug",
+      "file": "sounds/toys/rope-tug.mp3",
+      "duration_ms": 9030,
+      "titles": {
+        "en": "Rope Tug",
+        "en-US": "Rope Tug",
+        "ar-EG": "شد الحبل",
+        "de-DE": "Seilziehen",
+        "es-ES": "Tirar de la cuerda",
+        "fil-PH": "Hilahan ng Lubid",
+        "fr-FR": "Tir à la corde",
+        "hi-IN": "रस्सी खींचना",
+        "id-ID": "Tarik Tali",
+        "pt-BR": "Cabo de guerra com corda",
+        "ru-RU": "Перетягивание каната",
+        "ja-JP": "ロープの引っぱりっこ",
+        "ko-KR": "밧줄 당기기",
+        "it-IT": "Tira la corda"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Geekilee",
+      "source_url": "https://freesound.org/people/Geekilee/sounds/690708/"
+    },
+    {
+      "id": "toys-big-squeaky-toy",
+      "file": "sounds/toys/big-squeaky-toy.mp3",
+      "duration_ms": 3676,
+      "titles": {
+        "en": "Big Squeaky Toy",
+        "en-US": "Big Squeaky Toy",
+        "ar-EG": "زمّارة كبيرة",
+        "de-DE": "Großes Quietschtier",
+        "es-ES": "Juguete chillón grande",
+        "fil-PH": "Malaking Laruang Pipit",
+        "fr-FR": "Gros jouet qui couine",
+        "hi-IN": "बड़ा चूँ खिलौना",
+        "id-ID": "Mainan Cicit Besar",
+        "pt-BR": "Brinquedo grande de apertar",
+        "ru-RU": "Большая пищалка",
+        "ja-JP": "大きなピコピコおもちゃ",
+        "ko-KR": "큰 삑삑이 장난감",
+        "it-IT": "Pupazzo sonoro grande"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "speedygonzo",
+      "source_url": "https://freesound.org/people/speedygonzo/sounds/235722/"
+    },
+    {
+      "id": "toys-rubber-ducky",
+      "file": "sounds/toys/rubber-ducky.mp3",
+      "duration_ms": 5696,
+      "titles": {
+        "en": "Rubber Ducky Toy",
+        "en-US": "Rubber Ducky Toy",
+        "ar-EG": "البطة الكاوتش",
+        "de-DE": "Quietscheentchen",
+        "es-ES": "Patito de goma",
+        "fil-PH": "Gomang Bibe",
+        "fr-FR": "Canard en caoutchouc",
+        "hi-IN": "रबर की बत्तख",
+        "id-ID": "Bebek Karet",
+        "pt-BR": "Patinho de borracha",
+        "ru-RU": "Резиновая уточка",
+        "ja-JP": "アヒルのおもちゃ",
+        "ko-KR": "고무 오리",
+        "it-IT": "Paperella di gomma"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Squidems",
+      "source_url": "https://freesound.org/people/Squidems/sounds/709964/"
+    },
+    {
+      "id": "toys-tennis-ball-bounce",
+      "file": "sounds/toys/tennis-ball-bounce.mp3",
+      "duration_ms": 6784,
+      "titles": {
+        "en": "Tennis Ball Bounce",
+        "en-US": "Tennis Ball Bounce",
+        "ar-EG": "نطّ كورة التنس",
+        "de-DE": "Tennisball hüpft",
+        "es-ES": "Bote de pelota de tenis",
+        "fil-PH": "Talbog ng Tennis Ball",
+        "fr-FR": "Rebond de balle de tennis",
+        "hi-IN": "टेनिस बॉल का टप्पा",
+        "id-ID": "Pantulan Bola Tenis",
+        "pt-BR": "Bolinha de tênis quicando",
+        "ru-RU": "Прыгающий теннисный мяч",
+        "ja-JP": "テニスボールが弾む",
+        "ko-KR": "테니스공 통통",
+        "it-IT": "Rimbalzo della pallina"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "drivr3joe",
+      "source_url": "https://freesound.org/people/drivr3joe/sounds/533410/"
+    },
+    {
+      "id": "toys-squeaky-bone",
+      "file": "sounds/toys/squeaky-bone.mp3",
+      "duration_ms": 9084,
+      "titles": {
+        "en": "Squeaky Bone",
+        "en-US": "Squeaky Bone",
+        "ar-EG": "العضمة اللي بتزيّق",
+        "de-DE": "Quietschknochen",
+        "es-ES": "Hueso chillón",
+        "fil-PH": "Butong Pumipiyok",
+        "fr-FR": "Os qui couine",
+        "hi-IN": "चूँ करने वाली हड्डी",
+        "id-ID": "Tulang Mencicit",
+        "pt-BR": "Ossinho de apertar",
+        "ru-RU": "Косточка-пищалка",
+        "ja-JP": "ピコピコ骨",
+        "ko-KR": "삑삑 뼈다귀",
+        "it-IT": "Osso sonoro"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "High3eam",
+      "source_url": "https://freesound.org/people/High3eam/sounds/319769/"
+    },
+    {
+      "id": "toys-wheezy-squeak",
+      "file": "sounds/toys/wheezy-squeak.mp3",
+      "duration_ms": 1243,
+      "titles": {
+        "en": "Wheezy Squeak",
+        "en-US": "Wheezy Squeak",
+        "ar-EG": "زيّقة مبحوحة",
+        "de-DE": "Pfeifender Quietscher",
+        "es-ES": "Chillido ronco",
+        "fil-PH": "Paos na Pipit",
+        "fr-FR": "Couinement sifflant",
+        "hi-IN": "घरघराती चूँ",
+        "id-ID": "Cicitan Serak",
+        "pt-BR": "Apito rouco",
+        "ru-RU": "Сиплый писк",
+        "ja-JP": "かすれたピコ音",
+        "ko-KR": "쉰 삑삑 소리",
+        "it-IT": "Squittio fischiante"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "SoundBiterSFX",
+      "source_url": "https://freesound.org/people/SoundBiterSFX/sounds/730946/"
+    },
+    {
+      "id": "toys-tug-of-war",
+      "file": "sounds/toys/tug-of-war.mp3",
+      "duration_ms": 9500,
+      "titles": {
+        "en": "Tug-of-War Toy",
+        "en-US": "Tug-of-War Toy",
+        "ar-EG": "شد وجذب على اللعبة",
+        "de-DE": "Zerrspiel",
+        "es-ES": "Tira y afloja",
+        "fil-PH": "Agawan sa Laruan",
+        "fr-FR": "Jeu de tir à la corde",
+        "hi-IN": "खिलौने की खींचतान",
+        "id-ID": "Tarik-tarikan Mainan",
+        "pt-BR": "Disputa pelo brinquedo",
+        "ru-RU": "Тянем игрушку",
+        "ja-JP": "おもちゃの取り合い",
+        "ko-KR": "장난감 줄다리기",
+        "it-IT": "Tiro alla fune"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "TravieDoodle",
+      "source_url": "https://freesound.org/people/TravieDoodle/sounds/569177/"
+    },
+    {
+      "id": "toys-jingle-ball",
+      "file": "sounds/toys/jingle-ball.mp3",
+      "duration_ms": 2200,
+      "titles": {
+        "en": "Jingle Ball",
+        "en-US": "Jingle Ball",
+        "ar-EG": "كورة بجرس",
+        "de-DE": "Glöckchenball",
+        "es-ES": "Pelota con cascabel",
+        "fil-PH": "Bolang may Kampanilya",
+        "fr-FR": "Balle à grelot",
+        "hi-IN": "घंटी वाली गेंद",
+        "id-ID": "Bola Bergemerincing",
+        "pt-BR": "Bolinha de guizo",
+        "ru-RU": "Мячик с колокольчиком",
+        "ja-JP": "鈴入りボール",
+        "ko-KR": "방울 공",
+        "it-IT": "Pallina col sonaglio"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "vanessabarcelos",
+      "source_url": "https://freesound.org/people/vanessabarcelos/sounds/407228/"
+    },
+    {
+      "id": "toys-squeaker-pumped",
+      "file": "sounds/toys/squeaker-pumped.mp3",
+      "duration_ms": 3839,
+      "titles": {
+        "en": "Squeaker Pumped Fast",
+        "en-US": "Squeaker Pumped Fast",
+        "ar-EG": "زمّارة بسرعة",
+        "de-DE": "Schnell gequetscht",
+        "es-ES": "Chillón a toda prisa",
+        "fil-PH": "Mabilis na Pipit",
+        "fr-FR": "Couineur pressé vite",
+        "hi-IN": "तेज़-तेज़ चूँ",
+        "id-ID": "Cicit Dipencet Cepat",
+        "pt-BR": "Apertando rapidinho",
+        "ru-RU": "Быстрые пищалки",
+        "ja-JP": "高速ピコピコ",
+        "ko-KR": "빠른 삑삑",
+        "it-IT": "Squittii veloci"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "sentryx86",
+      "source_url": "https://freesound.org/people/sentryx86/sounds/52203/"
+    },
+    {
+      "id": "toys-pet-toy-squeal",
+      "file": "sounds/toys/pet-toy-squeal.mp3",
+      "duration_ms": 4664,
+      "titles": {
+        "en": "Pet Toy Squeal",
+        "en-US": "Pet Toy Squeal",
+        "ar-EG": "صريخ اللعبة",
+        "de-DE": "Spielzeug-Quieken",
+        "es-ES": "Chillido agudo",
+        "fil-PH": "Tili ng Laruan",
+        "fr-FR": "Cri du jouet",
+        "hi-IN": "खिलौने की तीखी चूँ",
+        "id-ID": "Pekikan Mainan",
+        "pt-BR": "Guincho do brinquedo",
+        "ru-RU": "Визг игрушки",
+        "ja-JP": "おもちゃの高い音",
+        "ko-KR": "장난감 끽 소리",
+        "it-IT": "Strillo del giochino"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Caitlin_100",
+      "source_url": "https://freesound.org/people/Caitlin_100/sounds/365517/"
+    },
+    {
+      "id": "toys-loud-squeaks",
+      "file": "sounds/toys/loud-squeaks.mp3",
+      "duration_ms": 6571,
+      "titles": {
+        "en": "Loud Squeaks",
+        "en-US": "Loud Squeaks",
+        "ar-EG": "زيّقات عالية",
+        "de-DE": "Laute Quietscher",
+        "es-ES": "Chillidos fuertes",
+        "fil-PH": "Malalakas na Pipit",
+        "fr-FR": "Couinements forts",
+        "hi-IN": "ज़ोरदार चूँ-चूँ",
+        "id-ID": "Cicitan Nyaring",
+        "pt-BR": "Apitos altos",
+        "ru-RU": "Громкие писки",
+        "ja-JP": "大きなピコピコ",
+        "ko-KR": "큰 삑삑 소리들",
+        "it-IT": "Squittii forti"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Scottrex05",
+      "source_url": "https://freesound.org/people/Scottrex05/sounds/593493/"
+    },
+    {
+      "id": "toys-sniffing-ball",
+      "file": "sounds/toys/sniffing-ball.mp3",
+      "duration_ms": 1000,
+      "titles": {
+        "en": "Dog Sniffs the Ball",
+        "en-US": "Dog Sniffs the Ball",
+        "ar-EG": "الكلب بيشم الكورة",
+        "de-DE": "Hund schnüffelt am Ball",
+        "es-ES": "Perro olfatea la pelota",
+        "fil-PH": "Inaamoy ng Aso ang Bola",
+        "fr-FR": "Chien renifle la balle",
+        "hi-IN": "गेंद सूँघता कुत्ता",
+        "id-ID": "Anjing Mengendus Bola",
+        "pt-BR": "Cão cheirando a bola",
+        "ru-RU": "Собака нюхает мяч",
+        "ja-JP": "ボールをかぐ犬",
+        "ko-KR": "공 냄새 맡는 강아지",
+        "it-IT": "Il cane annusa la palla"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "NathanaelBray",
+      "source_url": "https://freesound.org/people/NathanaelBray/sounds/650981/"
+    },
+    {
+      "id": "toys-rubber-chicken-honk",
+      "file": "sounds/toys/rubber-chicken-honk.mp3",
+      "duration_ms": 5101,
+      "titles": {
+        "en": "Rubber Chicken Honk",
+        "en-US": "Rubber Chicken Honk",
+        "ar-EG": "زمّارة الفرخة الكاوتش",
+        "de-DE": "Gummihuhn-Hupe",
+        "es-ES": "Graznido de pollo de goma",
+        "fil-PH": "Busina ng Gomang Manok",
+        "fr-FR": "Pouet du poulet",
+        "hi-IN": "रबर मुर्गे का भोंपू",
+        "id-ID": "Klakson Ayam Karet",
+        "pt-BR": "Buzina da galinha",
+        "ru-RU": "Гудок резиновой курицы",
+        "ja-JP": "ゴムチキンのプー",
+        "ko-KR": "고무 닭 빵빵",
+        "it-IT": "Pollo di gomma che strombetta"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "nathanmanaker",
+      "source_url": "https://freesound.org/people/nathanmanaker/sounds/486956/"
+    },
+    {
+      "id": "toys-squeaky-toy",
+      "file": "sounds/toys/squeaky-toy.mp3",
+      "duration_ms": 4555,
+      "titles": {
+        "en": "Squeaky Dog Toy",
+        "en-US": "Squeaky Dog Toy",
+        "ar-EG": "لعبة كلب بتزيّق",
+        "de-DE": "Quietschspielzeug",
+        "es-ES": "Juguete chillón",
+        "fil-PH": "Laruang Pipit ng Aso",
+        "fr-FR": "Jouet qui couine",
+        "hi-IN": "कुत्ते का चूँ खिलौना",
+        "id-ID": "Mainan Anjing Bercicit",
+        "pt-BR": "Brinquedo que apita",
+        "ru-RU": "Собачья пищалка",
+        "ja-JP": "犬のピコピコおもちゃ",
+        "ko-KR": "강아지 삑삑이",
+        "it-IT": "Giochino sonoro"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "randbsoundbites",
+      "source_url": "https://freesound.org/people/randbsoundbites/sounds/844284/"
+    },
+    {
+      "id": "toys-toot-squeak",
+      "file": "sounds/toys/toot-squeak.mp3",
+      "duration_ms": 721,
+      "titles": {
+        "en": "Toot Squeak",
+        "en-US": "Toot Squeak",
+        "ar-EG": "توت توت",
+        "de-DE": "Tröt-Quietscher",
+        "es-ES": "Chillido trompeta",
+        "fil-PH": "Tut na Pipit",
+        "fr-FR": "Couinement pouet",
+        "hi-IN": "तू-तू चूँ",
+        "id-ID": "Cicitan Tut",
+        "pt-BR": "Apito fon-fon",
+        "ru-RU": "Писк-дудка",
+        "ja-JP": "プッと鳴る音",
+        "ko-KR": "뿡 삑삑",
+        "it-IT": "Squittio trombetta"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Breviceps",
+      "source_url": "https://freesound.org/people/Breviceps/sounds/483922/"
+    }
+  ]
+}
