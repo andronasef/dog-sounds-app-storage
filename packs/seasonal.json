@@ -2,7 +2,7 @@
   "id": "seasonal",
   "emoji": "🎆",
   "color": "blush",
-  "locked": true,
+  "locked": false,
   "order": 13,
   "titles": {
     "en": "Seasonal",

@@ -2,7 +2,7 @@
   "id": "everyday",
   "emoji": "🐾",
   "color": "butter",
-  "locked": true,
+  "locked": false,
   "order": 12,
   "titles": {
     "en": "Everyday Dog",

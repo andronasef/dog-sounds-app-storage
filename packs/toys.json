@@ -2,7 +2,7 @@
   "id": "toys",
   "emoji": "🧸",
   "color": "mint",
-  "locked": true,
+  "locked": false,
   "order": 2,
   "titles": {
     "en": "Squeaky Toys",

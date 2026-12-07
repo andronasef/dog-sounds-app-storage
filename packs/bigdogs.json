@@ -2,7 +2,7 @@
   "id": "bigdogs",
   "emoji": "🐺",
   "color": "lilac",
-  "locked": true,
+  "locked": false,
   "order": 10,
   "titles": {
     "en": "Big Dogs & Wolves",
