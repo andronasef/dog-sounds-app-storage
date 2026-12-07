@@ -20,6 +20,13 @@
     "ko-KR": "강아지의 하루",
     "it-IT": "Cane di tutti i giorni"
   },
+  "image": "images/covers/everyday.webp",
+  "image_credit": {
+    "title": "Dog Pet",
+    "author": "Pawel Kadysz",
+    "license": "CC0",
+    "source_url": "https://stocksnap.io/photo/dog-pet-S2QPBLPTL5"
+  },
   "sounds": [
     {
       "id": "everyday-panting-old-dog",
@@ -47,7 +54,14 @@
       },
       "license": "CC0",
       "author": "PanFlutist",
-      "source_url": "https://freesound.org/people/PanFlutist/sounds/724909/"
+      "source_url": "https://freesound.org/people/PanFlutist/sounds/724909/",
+      "image": "images/everyday/everyday-panting-old-dog.webp",
+      "image_credit": {
+        "title": "American Staffordshire terrier portrait",
+        "author": "Joselodos",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:American_Staffordshire_terrier_portrait.jpg"
+      }
     },
     {
       "id": "everyday-snoring-afternoon",
@@ -75,7 +89,14 @@
       },
       "license": "CC0",
       "author": "alexdecastro",
-      "source_url": "https://freesound.org/people/alexdecastro/sounds/709430/"
+      "source_url": "https://freesound.org/people/alexdecastro/sounds/709430/",
+      "image": "images/everyday/everyday-snoring-afternoon.webp",
+      "image_credit": {
+        "title": "A brown and white dog sleeping in a sunlit armchair",
+        "author": "Celyn Bowen",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-brown-and-white-dog-sleeping-in-a-sunlit-armchair-JJ2W8Ih2ujw"
+      }
     },
     {
       "id": "everyday-snoring-small-dog",
@@ -103,7 +124,14 @@
       },
       "license": "CC0",
       "author": "Filmscore",
-      "source_url": "https://freesound.org/people/Filmscore/sounds/516872/"
+      "source_url": "https://freesound.org/people/Filmscore/sounds/516872/",
+      "image": "images/everyday/everyday-snoring-small-dog.webp",
+      "image_credit": {
+        "title": "A beagle puppy sleeps peacefully on a couch",
+        "author": "Max Bvp",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-beagle-puppy-sleeps-peacefully-on-a-couch-Og_kzKcnpAY"
+      }
     },
     {
       "id": "everyday-drinking-water-bowl",
@@ -131,7 +159,14 @@
       },
       "license": "CC0",
       "author": "artemditkovsky",
-      "source_url": "https://freesound.org/people/artemditkovsky/sounds/860331/"
+      "source_url": "https://freesound.org/people/artemditkovsky/sounds/860331/",
+      "image": "images/everyday/everyday-drinking-water-bowl.webp",
+      "image_credit": {
+        "title": "A brown dog drinks water with its tongue out",
+        "author": "Matteo Bellia",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-brown-dog-drinks-water-with-its-tongue-out-ZGL_pIVFc6I"
+      }
     },
     {
       "id": "everyday-drinking-sloppy",
@@ -159,7 +194,14 @@
       },
       "license": "CC0",
       "author": "RCSound99",
-      "source_url": "https://freesound.org/people/RCSound99/sounds/654042/"
+      "source_url": "https://freesound.org/people/RCSound99/sounds/654042/",
+      "image": "images/everyday/everyday-drinking-sloppy.webp",
+      "image_credit": {
+        "title": "Chihuahua drinking water",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6039902/photo-image-public-domain-dog-cute"
+      }
     },
     {
       "id": "everyday-eating-milk-bone",
@@ -187,7 +229,14 @@
       },
       "license": "CC0",
       "author": "aunrea",
-      "source_url": "https://freesound.org/people/aunrea/sounds/495657/"
+      "source_url": "https://freesound.org/people/aunrea/sounds/495657/",
+      "image": "images/everyday/everyday-eating-milk-bone.webp",
+      "image_credit": {
+        "title": "a black and brown dog with food in its mouth",
+        "author": "Michael G",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-black-and-brown-dog-with-food-in-its-mouth-m-B8MaS1A_w"
+      }
     },
     {
       "id": "everyday-eating-kibble",
@@ -215,7 +264,14 @@
       },
       "license": "CC0",
       "author": "aisselles",
-      "source_url": "https://freesound.org/people/aisselles/sounds/645560/"
+      "source_url": "https://freesound.org/people/aisselles/sounds/645560/",
+      "image": "images/everyday/everyday-eating-kibble.webp",
+      "image_credit": {
+        "title": "a brown and white dog eating out of a metal bowl",
+        "author": "Gayatri Malhotra",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-brown-and-white-dog-eating-out-of-a-metal-bowl-4EqIO_yxqoU"
+      }
     },
     {
       "id": "everyday-shaking-off",
@@ -243,7 +299,14 @@
       },
       "license": "CC0",
       "author": "jocelynlopez",
-      "source_url": "https://freesound.org/people/jocelynlopez/sounds/635115/"
+      "source_url": "https://freesound.org/people/jocelynlopez/sounds/635115/",
+      "image": "images/everyday/everyday-shaking-off.webp",
+      "image_credit": {
+        "title": "Wet dog vigorously shaking water off on a sunny beach",
+        "author": "Anton Borzenkov",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/wet-dog-vigorously-shaking-water-off-on-a-sunny-beach-N4lDRIsyDFI"
+      }
     },
     {
       "id": "everyday-shaking-collar",
@@ -271,7 +334,14 @@
       },
       "license": "CC0",
       "author": "jedg",
-      "source_url": "https://freesound.org/people/jedg/sounds/505822/"
+      "source_url": "https://freesound.org/people/jedg/sounds/505822/",
+      "image": "images/everyday/everyday-shaking-collar.webp",
+      "image_credit": {
+        "title": "Photo by Openverse",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6058235/free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "everyday-shaking-ears",
@@ -299,7 +369,14 @@
       },
       "license": "CC0",
       "author": "AmberdeMeillon",
-      "source_url": "https://freesound.org/people/AmberdeMeillon/sounds/443042/"
+      "source_url": "https://freesound.org/people/AmberdeMeillon/sounds/443042/",
+      "image": "images/everyday/everyday-shaking-ears.webp",
+      "image_credit": {
+        "title": "A corgi shaking its head with water droplets flying",
+        "author": "Alvan Nee",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-corgi-shaking-its-head-with-water-droplets-flying-JoFhyrgZnfg"
+      }
     },
     {
       "id": "everyday-scratching-door",
@@ -327,7 +404,14 @@
       },
       "license": "CC0",
       "author": "Anthousai",
-      "source_url": "https://freesound.org/people/Anthousai/sounds/398728/"
+      "source_url": "https://freesound.org/people/Anthousai/sounds/398728/",
+      "image": "images/everyday/everyday-scratching-door.webp",
+      "image_credit": {
+        "title": "A dog sitting on the floor next to a door",
+        "author": "Bethany Ellis",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-dog-sitting-on-the-floor-next-to-a-door-ObWrGpyYc80"
+      }
     },
     {
       "id": "everyday-scratching-floor",
@@ -355,7 +439,14 @@
       },
       "license": "CC0",
       "author": "slv1",
-      "source_url": "https://freesound.org/people/slv1/sounds/461563/"
+      "source_url": "https://freesound.org/people/slv1/sounds/461563/",
+      "image": "images/everyday/everyday-scratching-floor.webp",
+      "image_credit": {
+        "title": "Golden retriever scratching its side on wooden platform",
+        "author": "Priscilla Du Preez 🇨🇦",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/golden-retriever-scratching-its-side-on-wooden-platform-LTgEBaGMctY"
+      }
     },
     {
       "id": "everyday-panting-hot-day",
@@ -383,7 +474,14 @@
       },
       "license": "CC0",
       "author": "SavReese",
-      "source_url": "https://freesound.org/people/SavReese/sounds/595484/"
+      "source_url": "https://freesound.org/people/SavReese/sounds/595484/",
+      "image": "images/everyday/everyday-panting-hot-day.webp",
+      "image_credit": {
+        "title": "Training humans to master their rescue dogs Department of Homeland Security trains at Camp Atterbury DVIDS265020",
+        "author": "Sgt. John Crosby",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Training_humans_to_master_their_rescue_dogs_Department_of_Homeland_Security_trains_at_Camp_Atterbury_DVIDS265020.jpg"
+      }
     },
     {
       "id": "everyday-snoring-frenchie",
@@ -411,7 +509,14 @@
       },
       "license": "CC0",
       "author": "daddy_z",
-      "source_url": "https://freesound.org/people/daddy_z/sounds/700316/"
+      "source_url": "https://freesound.org/people/daddy_z/sounds/700316/",
+      "image": "images/everyday/everyday-snoring-frenchie.webp",
+      "image_credit": {
+        "title": "French bulldog sleeping (22774998105)",
+        "author": "freestocks.org from Olsztyn, Poland",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:French_bulldog_sleeping_(22774998105).jpg"
+      }
     },
     {
       "id": "everyday-scratching-and-shaking",
@@ -439,7 +544,14 @@
       },
       "license": "CC0",
       "author": "peridactyloptrix",
-      "source_url": "https://freesound.org/people/peridactyloptrix/sounds/237123/"
+      "source_url": "https://freesound.org/people/peridactyloptrix/sounds/237123/",
+      "image": "images/everyday/everyday-scratching-and-shaking.webp",
+      "image_credit": {
+        "title": "A small white dog with black patches licking its paw",
+        "author": "Erwin Bosman",
+        "license": "Unsplash",
+        "source_url": "https://unsplash.com/photos/a-small-white-dog-with-black-patches-licking-its-paw-xyboMY2pdfA"
+      }
     }
   ]
 }

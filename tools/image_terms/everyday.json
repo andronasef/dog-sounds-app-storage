@@ -1,0 +1,84 @@
+{
+  "terms": [
+    "dog at home",
+    "sleeping dog",
+    "dog drinking water",
+    "dog resting"
+  ],
+  "expect": [],
+  "cover_terms": [
+    "dog resting at home",
+    "sleeping puppy close up"
+  ],
+  "sounds": {
+    "everyday-panting-old-dog": [
+      "old dog panting",
+      "senior dog tongue out",
+      "dog panting tongue out"
+    ],
+    "everyday-panting-hot-day": [
+      "dog panting tongue out",
+      "dog panting in sun",
+      "hot dog panting"
+    ],
+    "everyday-snoring-afternoon": [
+      "dog sleeping on back",
+      "dog sleeping on sofa",
+      "sleeping dog"
+    ],
+    "everyday-snoring-small-dog": [
+      "small dog sleeping",
+      "chihuahua sleeping",
+      "sleeping small dog"
+    ],
+    "everyday-snoring-frenchie": [
+      "french bulldog sleeping",
+      "bulldog sleeping"
+    ],
+    "everyday-drinking-water-bowl": [
+      "dog drinking water from bowl",
+      "dog drinking water"
+    ],
+    "everyday-drinking-sloppy": [
+      "dog drinking water",
+      "dog lapping water",
+      "dog drinking from bowl"
+    ],
+    "everyday-eating-milk-bone": [
+      "dog eating treat",
+      "dog eating biscuit",
+      "dog chewing treat"
+    ],
+    "everyday-eating-kibble": [
+      "dog eating from bowl",
+      "dog eating kibble",
+      "dog food bowl"
+    ],
+    "everyday-shaking-off": [
+      "wet dog shaking",
+      "dog shaking off water"
+    ],
+    "everyday-shaking-collar": [
+      "dog shaking",
+      "dog shaking head"
+    ],
+    "everyday-shaking-ears": [
+      "dog shaking head",
+      "dog ears flapping",
+      "dog floppy ears"
+    ],
+    "everyday-scratching-door": [
+      "dog scratching door",
+      "dog waiting at door"
+    ],
+    "everyday-scratching-floor": [
+      "dog digging",
+      "dog pawing floor",
+      "dog paw"
+    ],
+    "everyday-scratching-and-shaking": [
+      "dog scratching ear",
+      "dog scratching itself"
+    ]
+  }
+}
