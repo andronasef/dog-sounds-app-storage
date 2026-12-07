@@ -1,0 +1,417 @@
+{
+  "id": "whines",
+  "emoji": "🥺",
+  "color": "blush",
+  "locked": true,
+  "order": 9,
+  "titles": {
+    "en": "Whines & Whimpers",
+    "en-US": "Whines & Whimpers",
+    "ar-EG": "أنين وبكاء",
+    "de-DE": "Winseln & Fiepen",
+    "es-ES": "Gemidos y lloriqueos",
+    "fil-PH": "Ungot at Iyak",
+    "fr-FR": "Gémissements",
+    "hi-IN": "कूँ-कूँ और रोना",
+    "id-ID": "Rengekan & Rintihan",
+    "pt-BR": "Choros e ganidos",
+    "ru-RU": "Скулёж",
+    "ja-JP": "クンクン鳴き",
+    "ko-KR": "낑낑 소리",
+    "it-IT": "Guaiti e lamenti"
+  },
+  "sounds": [
+    {
+      "id": "whines-begging-whine",
+      "file": "sounds/whines/begging-whine.mp3",
+      "duration_ms": 5549,
+      "titles": {
+        "en": "Begging Whine",
+        "en-US": "Begging Whine",
+        "ar-EG": "أنين شحاتة",
+        "de-DE": "Bettelndes Winseln",
+        "es-ES": "Gemido de súplica",
+        "fil-PH": "Ungot ng Pakiusap",
+        "fr-FR": "Gémissement de mendiant",
+        "hi-IN": "माँगने वाली कूँ-कूँ",
+        "id-ID": "Rengekan Minta-minta",
+        "pt-BR": "Choro de pidão",
+        "ru-RU": "Выпрашивающий скулёж",
+        "ja-JP": "おねだりクンクン",
+        "ko-KR": "조르는 낑낑",
+        "it-IT": "Guaito supplichevole"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "RavenWolfProds",
+      "source_url": "https://freesound.org/people/RavenWolfProds/sounds/476899/"
+    },
+    {
+      "id": "whines-soft-whine",
+      "file": "sounds/whines/soft-whine.mp3",
+      "duration_ms": 8668,
+      "titles": {
+        "en": "Soft Whine",
+        "en-US": "Soft Whine",
+        "ar-EG": "أنين هادي",
+        "de-DE": "Leises Winseln",
+        "es-ES": "Gemido suave",
+        "fil-PH": "Mahinang Ungot",
+        "fr-FR": "Petit gémissement",
+        "hi-IN": "हल्की कूँ-कूँ",
+        "id-ID": "Rengekan Lembut",
+        "pt-BR": "Chorinho baixo",
+        "ru-RU": "Тихий скулёж",
+        "ja-JP": "小さなクンクン",
+        "ko-KR": "작은 낑낑",
+        "it-IT": "Guaito leggero"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "15GPanskaBokstefflova_Nicola",
+      "source_url": "https://freesound.org/people/15GPanskaBokstefflova_Nicola/sounds/461527/"
+    },
+    {
+      "id": "whines-attention-whine",
+      "file": "sounds/whines/attention-whine.mp3",
+      "duration_ms": 7647,
+      "titles": {
+        "en": "Attention Whine",
+        "en-US": "Attention Whine",
+        "ar-EG": "أنين عشان الاهتمام",
+        "de-DE": "Winseln um Aufmerksamkeit",
+        "es-ES": "Gemido para llamar la atención",
+        "fil-PH": "Ungot para Pansinin",
+        "fr-FR": "Gémissement pour l’attention",
+        "hi-IN": "ध्यान माँगती कूँ-कूँ",
+        "id-ID": "Rengekan Cari Perhatian",
+        "pt-BR": "Choro por atenção",
+        "ru-RU": "Скулёж «обрати внимание»",
+        "ja-JP": "かまってクンクン",
+        "ko-KR": "관심 달라는 낑낑",
+        "it-IT": "Guaito per attenzione"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "kyles",
+      "source_url": "https://freesound.org/people/kyles/sounds/455745/"
+    },
+    {
+      "id": "whines-waiting-outside",
+      "file": "sounds/whines/waiting-outside.mp3",
+      "duration_ms": 3861,
+      "titles": {
+        "en": "Waiting Outside",
+        "en-US": "Waiting Outside",
+        "ar-EG": "مستني برّه",
+        "de-DE": "Wartet draußen",
+        "es-ES": "Esperando fuera",
+        "fil-PH": "Naghihintay sa Labas",
+        "fr-FR": "Attente dehors",
+        "hi-IN": "बाहर इंतज़ार",
+        "id-ID": "Menunggu di Luar",
+        "pt-BR": "Esperando lá fora",
+        "ru-RU": "Ждёт снаружи",
+        "ja-JP": "お店の前で待つ",
+        "ko-KR": "밖에서 기다리기",
+        "it-IT": "In attesa fuori"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "qubodup",
+      "source_url": "https://freesound.org/people/qubodup/sounds/752093/"
+    },
+    {
+      "id": "whines-scared-whine",
+      "file": "sounds/whines/scared-whine.mp3",
+      "duration_ms": 8239,
+      "titles": {
+        "en": "Scared Whine",
+        "en-US": "Scared Whine",
+        "ar-EG": "أنين خوف",
+        "de-DE": "Ängstliches Winseln",
+        "es-ES": "Gemido asustado",
+        "fil-PH": "Takot na Ungot",
+        "fr-FR": "Gémissement apeuré",
+        "hi-IN": "डरी हुई कूँ-कूँ",
+        "id-ID": "Rengekan Takut",
+        "pt-BR": "Choro assustado",
+        "ru-RU": "Испуганный скулёж",
+        "ja-JP": "こわがりクンクン",
+        "ko-KR": "겁먹은 낑낑",
+        "it-IT": "Guaito spaventato"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "oscaraudiogeek",
+      "source_url": "https://freesound.org/people/oscaraudiogeek/sounds/360407/"
+    },
+    {
+      "id": "whines-pleading-bark",
+      "file": "sounds/whines/pleading-bark.mp3",
+      "duration_ms": 8369,
+      "titles": {
+        "en": "Whine & Pleading Bark",
+        "en-US": "Whine & Pleading Bark",
+        "ar-EG": "أنين ونبحة رجاء",
+        "de-DE": "Winseln & bittendes Bellen",
+        "es-ES": "Gemido y ladrido de ruego",
+        "fil-PH": "Ungot at Pakiusap na Tahol",
+        "fr-FR": "Gémissement et aboiement suppliant",
+        "hi-IN": "कूँ-कूँ और विनती भरी भौंक",
+        "id-ID": "Rengek & Gonggong Memohon",
+        "pt-BR": "Choro e latido pidão",
+        "ru-RU": "Скулёж и просящий лай",
+        "ja-JP": "クンクンとお願いワン",
+        "ko-KR": "낑낑과 애원하는 멍",
+        "it-IT": "Guaito e abbaio implorante"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "GeorgeWL",
+      "source_url": "https://freesound.org/people/GeorgeWL/sounds/859937/"
+    },
+    {
+      "id": "whines-quick-whine",
+      "file": "sounds/whines/quick-whine.mp3",
+      "duration_ms": 2609,
+      "titles": {
+        "en": "Quick Whine",
+        "en-US": "Quick Whine",
+        "ar-EG": "أنين سريع",
+        "de-DE": "Kurzes Winseln",
+        "es-ES": "Gemido rápido",
+        "fil-PH": "Mabilis na Ungot",
+        "fr-FR": "Gémissement bref",
+        "hi-IN": "झटपट कूँ",
+        "id-ID": "Rengekan Singkat",
+        "pt-BR": "Chorinho rápido",
+        "ru-RU": "Короткий скулёж",
+        "ja-JP": "短いクンクン",
+        "ko-KR": "짧은 낑낑",
+        "it-IT": "Guaito veloce"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "esperri",
+      "source_url": "https://freesound.org/people/esperri/sounds/118970/"
+    },
+    {
+      "id": "whines-sad-whine",
+      "file": "sounds/whines/sad-whine.mp3",
+      "duration_ms": 8966,
+      "titles": {
+        "en": "Sad Whine",
+        "en-US": "Sad Whine",
+        "ar-EG": "أنين حزين",
+        "de-DE": "Trauriges Winseln",
+        "es-ES": "Gemido triste",
+        "fil-PH": "Malungkot na Ungot",
+        "fr-FR": "Gémissement triste",
+        "hi-IN": "उदास कूँ-कूँ",
+        "id-ID": "Rengekan Sedih",
+        "pt-BR": "Choro triste",
+        "ru-RU": "Грустный скулёж",
+        "ja-JP": "悲しいクンクン",
+        "ko-KR": "슬픈 낑낑",
+        "it-IT": "Guaito triste"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Filmscore",
+      "source_url": "https://freesound.org/people/Filmscore/sounds/825485/"
+    },
+    {
+      "id": "whines-high-whine",
+      "file": "sounds/whines/high-whine.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "High-Pitched Whine",
+        "en-US": "High-Pitched Whine",
+        "ar-EG": "أنين رفيع",
+        "de-DE": "Hohes Fiepen",
+        "es-ES": "Gemido agudo",
+        "fil-PH": "Matinis na Ungot",
+        "fr-FR": "Gémissement aigu",
+        "hi-IN": "तीखी कूँ-कूँ",
+        "id-ID": "Rengekan Melengking",
+        "pt-BR": "Choro agudo",
+        "ru-RU": "Высокий скулёж",
+        "ja-JP": "高い声のクンクン",
+        "ko-KR": "높은 낑낑",
+        "it-IT": "Guaito acuto"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "olehenriksen",
+      "source_url": "https://freesound.org/people/olehenriksen/sounds/771244/"
+    },
+    {
+      "id": "whines-waiting-at-door",
+      "file": "sounds/whines/waiting-at-door.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Waiting at the Door",
+        "en-US": "Waiting at the Door",
+        "ar-EG": "مستني عند الباب",
+        "de-DE": "Wartet an der Tür",
+        "es-ES": "Esperando en la puerta",
+        "fil-PH": "Naghihintay sa Pinto",
+        "fr-FR": "Attente à la porte",
+        "hi-IN": "दरवाज़े पर इंतज़ार",
+        "id-ID": "Menunggu di Pintu",
+        "pt-BR": "Esperando na porta",
+        "ru-RU": "Ждёт у двери",
+        "ja-JP": "ドアの前で待つ",
+        "ko-KR": "문 앞에서 기다리기",
+        "it-IT": "In attesa alla porta"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Soundscape_Leuphana",
+      "source_url": "https://freesound.org/people/Soundscape_Leuphana/sounds/210440/"
+    },
+    {
+      "id": "whines-hug-please",
+      "file": "sounds/whines/hug-please.mp3",
+      "duration_ms": 8468,
+      "titles": {
+        "en": "Crying for a Hug",
+        "en-US": "Crying for a Hug",
+        "ar-EG": "عايز حضن",
+        "de-DE": "Weint um eine Umarmung",
+        "es-ES": "Llorando por un abrazo",
+        "fil-PH": "Umiiyak para sa Yakap",
+        "fr-FR": "Pleure pour un câlin",
+        "hi-IN": "गले लगने को रोना",
+        "id-ID": "Menangis Minta Peluk",
+        "pt-BR": "Chorando por um abraço",
+        "ru-RU": "Просит обнимашек",
+        "ja-JP": "だっこしてクンクン",
+        "ko-KR": "안아 달라고 낑낑",
+        "it-IT": "Piange per un abbraccio"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Grigore",
+      "source_url": "https://freesound.org/people/Grigore/sounds/127111/"
+    },
+    {
+      "id": "whines-pizza-please",
+      "file": "sounds/whines/pizza-please.mp3",
+      "duration_ms": 8663,
+      "titles": {
+        "en": "Pizza, Please?",
+        "en-US": "Pizza, Please?",
+        "ar-EG": "بيتزا لو سمحت؟",
+        "de-DE": "Pizza, bitte?",
+        "es-ES": "¿Pizza, por favor?",
+        "fil-PH": "Pizza, Pakiusap?",
+        "fr-FR": "Une part de pizza ?",
+        "hi-IN": "पिज़्ज़ा मिलेगा?",
+        "id-ID": "Pizza, Dong?",
+        "pt-BR": "Pizza, por favor?",
+        "ru-RU": "Дай пиццы?",
+        "ja-JP": "ピザちょうだい？",
+        "ko-KR": "피자 주세요?",
+        "it-IT": "Pizza, per favore?"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "T_saurus",
+      "source_url": "https://freesound.org/people/T_saurus/sounds/742053/"
+    },
+    {
+      "id": "whines-small-dog-cry",
+      "file": "sounds/whines/small-dog-cry.mp3",
+      "duration_ms": 442,
+      "titles": {
+        "en": "Small Dog Cry",
+        "en-US": "Small Dog Cry",
+        "ar-EG": "عيطة كلب صغير",
+        "de-DE": "Kleiner Hund jault",
+        "es-ES": "Llanto de perrito",
+        "fil-PH": "Iyak ng Maliit na Aso",
+        "fr-FR": "Pleur de petit chien",
+        "hi-IN": "छोटे कुत्ते का रोना",
+        "id-ID": "Tangisan Anjing Kecil",
+        "pt-BR": "Chorinho de cãozinho",
+        "ru-RU": "Плач малыша",
+        "ja-JP": "小型犬のキャン泣き",
+        "ko-KR": "작은 개의 울음",
+        "it-IT": "Pianto di cagnolino"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "haulaway",
+      "source_url": "https://freesound.org/people/haulaway/sounds/735365/"
+    },
+    {
+      "id": "whines-sad-whimper",
+      "file": "sounds/whines/sad-whimper.mp3",
+      "duration_ms": 2564,
+      "titles": {
+        "en": "Sad Whimper",
+        "en-US": "Sad Whimper",
+        "ar-EG": "نهنهة حزينة",
+        "de-DE": "Trauriges Fiepen",
+        "es-ES": "Lloriqueo triste",
+        "fil-PH": "Malungkot na Hikbi",
+        "fr-FR": "Couinement triste",
+        "hi-IN": "उदास सिसकी",
+        "id-ID": "Rintihan Sedih",
+        "pt-BR": "Ganido triste",
+        "ru-RU": "Грустное поскуливание",
+        "ja-JP": "しょんぼりクーン",
+        "ko-KR": "슬픈 끙끙",
+        "it-IT": "Mugolio triste"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "OBXJohn",
+      "source_url": "https://freesound.org/people/OBXJohn/sounds/416943/"
+    }
+  ]
+}
