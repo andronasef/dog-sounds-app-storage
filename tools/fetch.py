@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sourcing tool: list / search / inspect / add / add-direct (stdlib only).
+"""Dog sound sourcing tool: list / search / inspect / add / add-direct / selftest (stdlib only).
 
 Run as: python3 -I tools/fetch.py <subcommand> ...
 Downloads go to a fresh mkdtemp dir outside the repo and are only handled by ffprobe/ffmpeg.
@@ -265,12 +265,52 @@ def run_add(a):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def selftest():
+    res = []
+
+    def ok(cond, msg):
+        print(("ok   " if cond else "FAIL ") + msg)
+        res.append(cond)
+
+    def gate(pack, text):
+        try:
+            vocab_gate(pack, words(text))
+            return True
+        except Reject:
+            return False
+
+    for pack, text in (("barks", "dog barking"), ("barks", "classic bark"), ("bigdogs", "wolf howl"), ("toys", "squeaky toy"),
+                       ("breeds", "husky howling"), ("everyday", "dog drinking water"), ("attention", "doorbell ding dong"),
+                       ("attention", "man knocking on door"), ("attention", "treat bag rustle")):
+        ok(gate(pack, text), f"vocab passes {pack}: {text}")
+    for pack, text in (("barks", "cat meow"), ("barks", "dog and cat"), ("barks", "husky wolf howl"), ("howls", "howling"),
+                       ("barks", "parrot dog bark imitation"), ("barks", "fox barking"), ("everyday", "man snoring"),
+                       ("barks", "doorbell"), ("attention", "dog barking at doorbell"), ("attention", "woman talking at door")):
+        ok(not gate(pack, text), f"vocab rejects {pack}: {text}")
+    packs = set("barks puppies howls growls whines happy toys bigdogs funny breeds everyday seasonal attention".split())
+    ok(set(DEFAULT_MOOD) == packs and set(DEFAULT_MOOD.values()) <= MOODS, "DEFAULT_MOOD covers the 13 dog packs")
+    ok(LONG_PACKS == {"everyday", "howls"}, "long packs are everyday and howls")
+    ok(len(LOCALES) == 14 and LOCALES[-3:] == ["ja-JP", "ko-KR", "it-IT"], "14 title locales")
+    tmp = Path(tempfile.mkdtemp(prefix="selftest-"))
+    try:
+        d = {"id": "x", "titles": {"ja-JP": "吠え声"}, "sounds": []}
+        write_json(tmp / "x.json", d)
+        ok(json.loads((tmp / "x.json").read_text(encoding="utf-8")) == d and not list(tmp.glob("*.tmp")),
+           "write_json round-trips and leaves no .tmp")
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    if all(res):
+        print("selftest ok")
+    sys.exit(0 if all(res) else 1)
+
+
 def main():
     p = argparse.ArgumentParser()
     sub = p.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("list"); s.add_argument("url")
     s = sub.add_parser("search"); s.add_argument("q"); s.add_argument("--license", choices=["cc0", "by"], default="cc0"); s.add_argument("--page", type=int, default=1)
     s = sub.add_parser("inspect"); s.add_argument("url")
+    sub.add_parser("selftest")
     for name in ("add", "add-direct"):
         s = sub.add_parser(name)
         s.add_argument("pack"); s.add_argument("slug")
@@ -288,6 +328,8 @@ def main():
             cmd_search(a.q, a.license, a.page)
         elif a.cmd == "inspect":
             cmd_inspect(a.url)
+        elif a.cmd == "selftest":
+            selftest()
         else:
             run_add(a)
     except RuntimeError as e:

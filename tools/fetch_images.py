@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Photo tool: search / auto / pick / drop / reuse / sheet / --selftest (stdlib only).
+"""Dog photo tool: search / auto / pick / drop / reuse / sheet / --selftest (stdlib only).
 
 Run as: /opt/homebrew/bin/python3 -I tools/fetch_images.py <subcommand> ...
 Downloads go into a fresh mkdtemp dir outside the repo and are only handled by ffmpeg, cwebp and Apple Vision.
@@ -670,11 +670,30 @@ def selftest():
         {"id": "e", "plus": False, "premium": False, "sponsorship": None, "urls": {"raw": "https://plus.unsplash.com/premium_photo-5"}},
     ]
     res.append(ok([i["id"] for i in items if unsplash_ok(i)] == ["a"], "unsplash drops plus premium sponsored plus-host"))
-    good_v = {"width": 800, "height": 800, "faces": 0, "text": [], "labels": [{"id": "cat", "conf": 0.9}], "animals": []}
-    bad = [dict(good_v, faces=1), dict(good_v, width=300), dict(good_v, text=["SALE"]), dict(good_v, labels=[{"id": "cat", "conf": 0.9}, {"id": "people", "conf": 0.4}]),
-           dict(good_v, labels=[{"id": "dog", "conf": 0.9}]),
-           dict(good_v, labels=[{"id": "cat", "conf": 0.9}, {"id": "tiger", "conf": 0.5}])]
-    res.append(ok(vision_verdict(good_v, ["cat"]) is None and all(vision_verdict(b, ["cat"]) for b in bad), "vision verdict accepts cat, rejects face/small/text/people/other"))
+    L = lambda **kw: [{"id": k, "conf": c} for k, c in kw.items()]
+    good_v = {"width": 800, "height": 800, "faces": 0, "text": [], "labels": L(dog=0.9), "animals": []}
+    dog_animal = dict(good_v, labels=[], animals=[{"label": "Dog", "conf": 0.8, "box": [0.1, 0.1, 0.5, 0.5]}])
+    wolf = dict(good_v, labels=L(coyote_wolf=0.8))
+    res.append(ok(vision_verdict(good_v, []) is None and vision_verdict(dog_animal, []) is None, "vision accepts a dog label and an animal Dog"))
+    res.append(ok(vision_verdict(wolf, ["coyote_wolf"]) is None and vision_verdict(wolf, []), "coyote_wolf passes only when expected"))
+    bad = {"face": dict(good_v, faces=1), "300 px": dict(good_v, width=300), "text": dict(good_v, text=["SALE"]),
+           "people": dict(good_v, labels=L(dog=0.9, people=0.4)), "dog + cat": dict(good_v, labels=L(dog=0.9, cat=0.5)),
+           "animal Cat": dict(good_v, animals=[{"label": "Cat", "conf": 0.9, "box": [0, 0, 1, 1]}]),
+           "wolf over dog": dict(good_v, labels=L(coyote_wolf=0.8, dog=0.4)), "prairie_dog": dict(good_v, labels=L(prairie_dog=0.9)),
+           "no dog": dict(good_v, labels=L(sofa=0.9))}
+    res.append(ok(all(vision_verdict(b, []) for b in bad.values()), "vision rejects " + ", ".join(bad)))
+    obj = dict(good_v, labels=L(doorbell=0.9))
+    res.append(ok(vision_verdict(obj, [], require_dog=False) is None and vision_verdict(obj, [])
+                  and vision_verdict(dict(good_v, labels=L(cat=0.9)), [], require_dog=False),
+                  "require_dog=False allows an object photo but still rejects a cat"))
+    rt = Path(tempfile.mkdtemp(prefix="selftest-"))
+    try:
+        (rt / "rejected").mkdir()
+        (rt / "rejected" / "a.txt").write_text("https://x/1\n")
+        (rt / "rejected" / "b.txt").write_text("https://x/2\n\n")
+        res.append(ok(rejected(rt) == {"https://x/1", "https://x/2"}, "rejected() unions the per-pack files"))
+    finally:
+        shutil.rmtree(rt, ignore_errors=True)
     h = _HttpsRedirect()
     r0 = urllib.request.Request("https://api.example/x", headers={"Authorization": "k"})
     same = h.redirect_request(r0, None, 302, "Found", {}, "https://api.example/y")
@@ -703,7 +722,7 @@ def selftest():
         set_image(d, "x-a", "images/x/x-a.webp", {"title": "t", "author": "a", "license": "Pexels", "source_url": "https://www.pexels.com/photo/1/"})
         set_image(d, "cover", "images/covers/x.webp", {"title": "t", "author": "a", "license": "Pexels", "source_url": "https://www.pexels.com/photo/2/"})
         (tmp / "x.json").write_text(json.dumps(d, indent=2))
-        leaked = any(dummy in p.read_text(errors="ignore") for p in list(tmp.iterdir()) + [Path(__file__), TOOLS / "image_terms.json"])
+        leaked = any(dummy in p.read_text(errors="ignore") for p in list(tmp.iterdir()) + [Path(__file__)] + list((TOOLS / "image_terms").glob("*.json")))
         res.append(ok(not leaked and list(d)[-1] == "sounds", "pexels key never written; cover keeps sounds last"))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
@@ -711,6 +730,8 @@ def selftest():
             os.environ.pop("PEXELS_API_KEY", None)
         else:
             os.environ["PEXELS_API_KEY"] = old
+    if all(res):
+        print("selftest ok")
     sys.exit(0 if all(res) else 1)
 
 
