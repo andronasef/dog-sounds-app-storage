@@ -62,6 +62,286 @@
         "license": "CC0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Doorbell_button_(53244196905).jpg"
       }
+    },
+    {
+      "id": "attention-doorbell-twist",
+      "file": "sounds/attention/doorbell-twist.mp3",
+      "duration_ms": 2808,
+      "titles": {
+        "en": "Old Twist Doorbell",
+        "en-US": "Old Twist Doorbell",
+        "ar-EG": "جرس باب قديم",
+        "de-DE": "Alte Drehklingel",
+        "es-ES": "Timbre antiguo",
+        "fil-PH": "Lumang Doorbell",
+        "fr-FR": "Vieille sonnette",
+        "hi-IN": "पुरानी घंटी",
+        "id-ID": "Bel Pintu Kuno",
+        "pt-BR": "Campainha antiga",
+        "ru-RU": "Старый звонок",
+        "ja-JP": "昔ながらのベル",
+        "ko-KR": "옛날 초인종",
+        "it-IT": "Vecchio campanello"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "ivegotmono",
+      "source_url": "https://freesound.org/people/ivegotmono/sounds/123350/"
+    },
+    {
+      "id": "attention-knock",
+      "file": "sounds/attention/knock.mp3",
+      "duration_ms": 1721,
+      "titles": {
+        "en": "Door Knock",
+        "en-US": "Door Knock",
+        "ar-EG": "طرق على الباب",
+        "de-DE": "Anklopfen",
+        "es-ES": "Toc toc",
+        "fil-PH": "Katok sa Pinto",
+        "fr-FR": "On frappe",
+        "hi-IN": "दरवाज़े पर दस्तक",
+        "id-ID": "Ketukan Pintu",
+        "pt-BR": "Batida na porta",
+        "ru-RU": "Стук в дверь",
+        "ja-JP": "ノック",
+        "ko-KR": "노크",
+        "it-IT": "Bussare alla porta"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "Valerie-Vivegnis",
+      "source_url": "https://freesound.org/people/Valerie-Vivegnis/sounds/865364/"
+    },
+    {
+      "id": "attention-knock-quick",
+      "file": "sounds/attention/knock-quick.mp3",
+      "duration_ms": 1059,
+      "titles": {
+        "en": "Quick Knocks",
+        "en-US": "Quick Knocks",
+        "ar-EG": "طرقات سريعة",
+        "de-DE": "Schnelles Klopfen",
+        "es-ES": "Golpes rápidos",
+        "fil-PH": "Mabilis na Katok",
+        "fr-FR": "Petits coups",
+        "hi-IN": "जल्दी-जल्दी दस्तक",
+        "id-ID": "Ketukan Cepat",
+        "pt-BR": "Batidas rápidas",
+        "ru-RU": "Быстрый стук",
+        "ja-JP": "素早いノック",
+        "ko-KR": "빠른 노크",
+        "it-IT": "Colpi veloci"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "AUDACITIER",
+      "source_url": "https://freesound.org/people/AUDACITIER/sounds/621234/"
+    },
+    {
+      "id": "attention-treat-bag",
+      "file": "sounds/attention/treat-bag.mp3",
+      "duration_ms": 4241,
+      "titles": {
+        "en": "Treat Bag Crinkle",
+        "en-US": "Treat Bag Crinkle",
+        "ar-EG": "كيس المكافآت",
+        "de-DE": "Leckerli-Tüte",
+        "es-ES": "Bolsa de premios",
+        "fil-PH": "Kaluskos ng Treats",
+        "fr-FR": "Sachet de friandises",
+        "hi-IN": "ट्रीट का पैकेट",
+        "id-ID": "Kantong Camilan",
+        "pt-BR": "Saquinho de petisco",
+        "ru-RU": "Пакет с вкусняшками",
+        "ja-JP": "おやつの袋",
+        "ko-KR": "간식 봉지",
+        "it-IT": "Busta dei premietti"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Voicebox",
+      "source_url": "https://freesound.org/people/Voicebox/sounds/391128/"
+    },
+    {
+      "id": "attention-treat-bag-wrapper",
+      "file": "sounds/attention/treat-bag-wrapper.mp3",
+      "duration_ms": 3763,
+      "titles": {
+        "en": "Crinkly Wrapper",
+        "en-US": "Crinkly Wrapper",
+        "ar-EG": "خشخشة الغلاف",
+        "de-DE": "Knisterndes Papier",
+        "es-ES": "Envoltorio crujiente",
+        "fil-PH": "Kaluskos ng Balot",
+        "fr-FR": "Emballage qui crépite",
+        "hi-IN": "सरसराता रैपर",
+        "id-ID": "Bungkus Gemeresik",
+        "pt-BR": "Embalagem crocante",
+        "ru-RU": "Шуршащая обёртка",
+        "ja-JP": "カサカサ包み紙",
+        "ko-KR": "바스락 포장지",
+        "it-IT": "Carta che fruscia"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "BluetoothBoy",
+      "source_url": "https://freesound.org/people/BluetoothBoy/sounds/269338/"
+    },
+    {
+      "id": "attention-kibble-bowl",
+      "file": "sounds/attention/kibble-bowl.mp3",
+      "duration_ms": 2285,
+      "titles": {
+        "en": "Kibble in the Bowl",
+        "en-US": "Kibble in the Bowl",
+        "ar-EG": "طعام في الوعاء",
+        "de-DE": "Futter in den Napf",
+        "es-ES": "Pienso al cuenco",
+        "fil-PH": "Pagkain sa Mangkok",
+        "fr-FR": "Croquettes dans la gamelle",
+        "hi-IN": "कटोरे में खाना",
+        "id-ID": "Makanan ke Mangkuk",
+        "pt-BR": "Ração na tigela",
+        "ru-RU": "Корм в миску",
+        "ja-JP": "ごはんの時間",
+        "ko-KR": "사료 붓는 소리",
+        "it-IT": "Crocchette nella ciotola"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "21100375",
+      "source_url": "https://freesound.org/people/21100375/sounds/593142/"
+    },
+    {
+      "id": "attention-kibble-bowl-pour",
+      "file": "sounds/attention/kibble-bowl-pour.mp3",
+      "duration_ms": 1044,
+      "titles": {
+        "en": "Food in a Metal Bowl",
+        "en-US": "Food in a Metal Bowl",
+        "ar-EG": "وعاء معدني",
+        "de-DE": "Metallnapf",
+        "es-ES": "Cuenco de metal",
+        "fil-PH": "Metal na Mangkok",
+        "fr-FR": "Gamelle en métal",
+        "hi-IN": "धातु का कटोरा",
+        "id-ID": "Mangkuk Logam",
+        "pt-BR": "Tigela de metal",
+        "ru-RU": "Металлическая миска",
+        "ja-JP": "金属のお皿",
+        "ko-KR": "쇠 밥그릇",
+        "it-IT": "Ciotola di metallo"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "AmberdeMeillon",
+      "source_url": "https://freesound.org/people/AmberdeMeillon/sounds/443041/"
+    },
+    {
+      "id": "attention-ball-squeak",
+      "file": "sounds/attention/ball-squeak.mp3",
+      "duration_ms": 3980,
+      "titles": {
+        "en": "Squeaky Ball",
+        "en-US": "Squeaky Ball",
+        "ar-EG": "كرة تصفر",
+        "de-DE": "Quietschball",
+        "es-ES": "Pelota que chilla",
+        "fil-PH": "Pumipiyok na Bola",
+        "fr-FR": "Balle qui couine",
+        "hi-IN": "चूं-चूं गेंद",
+        "id-ID": "Bola Mencicit",
+        "pt-BR": "Bolinha de apito",
+        "ru-RU": "Пищащий мячик",
+        "ja-JP": "ピーピーボール",
+        "ko-KR": "삑삑이 공",
+        "it-IT": "Pallina che squittisce"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "spunkybackpack",
+      "source_url": "https://freesound.org/people/spunkybackpack/sounds/464743/"
+    },
+    {
+      "id": "attention-whistle",
+      "file": "sounds/attention/whistle.mp3",
+      "duration_ms": 825,
+      "titles": {
+        "en": "Dog Whistle Call",
+        "en-US": "Dog Whistle Call",
+        "ar-EG": "صفارة النداء",
+        "de-DE": "Hundepfiff",
+        "es-ES": "Silbido de llamada",
+        "fil-PH": "Sipol Pantawag",
+        "fr-FR": "Sifflement d'appel",
+        "hi-IN": "बुलाने की सीटी",
+        "id-ID": "Siulan Panggil",
+        "pt-BR": "Assobio de chamada",
+        "ru-RU": "Свист-подзыв",
+        "ja-JP": "呼び笛",
+        "ko-KR": "부르는 휘파람",
+        "it-IT": "Fischio di richiamo"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "randbsoundbites",
+      "source_url": "https://freesound.org/people/randbsoundbites/sounds/844285/"
+    },
+    {
+      "id": "attention-whistle-referee",
+      "file": "sounds/attention/whistle-referee.mp3",
+      "duration_ms": 531,
+      "titles": {
+        "en": "Whistle Blip",
+        "en-US": "Whistle Blip",
+        "ar-EG": "صفرة قصيرة",
+        "de-DE": "Kurzer Pfiff",
+        "es-ES": "Pitido corto",
+        "fil-PH": "Maikling Pito",
+        "fr-FR": "Coup de sifflet",
+        "hi-IN": "छोटी सीटी",
+        "id-ID": "Peluit Singkat",
+        "pt-BR": "Apito curto",
+        "ru-RU": "Короткий свисток",
+        "ja-JP": "ピッと笛",
+        "ko-KR": "짧은 호루라기",
+        "it-IT": "Fischietto"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Rosa-Orenes256",
+      "source_url": "https://freesound.org/people/Rosa-Orenes256/sounds/538422/"
     }
   ]
 }
