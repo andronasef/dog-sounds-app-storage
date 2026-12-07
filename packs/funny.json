@@ -20,6 +20,13 @@
     "ko-KR": "웃긴 소리",
     "it-IT": "Divertenti"
   },
+  "image": "images/covers/funny.webp",
+  "image_credit": {
+    "title": "Close face black white dog",
+    "author": "Openverse",
+    "license": "CC0",
+    "source_url": "https://www.rawpixel.com/image/6038735/photo-image-face-public-domain-dog"
+  },
   "sounds": [
     {
       "id": "funny-sneeze",
@@ -47,7 +54,14 @@
       },
       "license": "CC0",
       "author": "blukotek",
-      "source_url": "https://freesound.org/people/blukotek/sounds/424949/"
+      "source_url": "https://freesound.org/people/blukotek/sounds/424949/",
+      "image": "images/funny/funny-sneeze.webp",
+      "image_credit": {
+        "title": "Close-Up Bulldog",
+        "author": "it's me neosiam",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/close-up-bulldog-TS2HXZVS42"
+      }
     },
     {
       "id": "funny-tiny-sneeze",
@@ -75,7 +89,14 @@
       },
       "license": "CC0",
       "author": "Dienamyte",
-      "source_url": "https://freesound.org/people/Dienamyte/sounds/548465/"
+      "source_url": "https://freesound.org/people/Dienamyte/sounds/548465/",
+      "image": "images/funny/funny-tiny-sneeze.webp",
+      "image_credit": {
+        "title": "Dog Puppy",
+        "author": "Matt Bango",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dog-puppy-X8VPPWVKKY"
+      }
     },
     {
       "id": "funny-yawn",
@@ -103,7 +124,14 @@
       },
       "license": "CC0",
       "author": "qubodup",
-      "source_url": "https://freesound.org/people/qubodup/sounds/826022/"
+      "source_url": "https://freesound.org/people/qubodup/sounds/826022/",
+      "image": "images/funny/funny-yawn.webp",
+      "image_credit": {
+        "title": "Dog Pet",
+        "author": "Michal Kulesza",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dog-pet-4T0BQID9GS"
+      }
     },
     {
       "id": "funny-pug-grunts",
@@ -131,7 +159,14 @@
       },
       "license": "CC0",
       "author": "EpicWizard",
-      "source_url": "https://freesound.org/people/EpicWizard/sounds/377001/"
+      "source_url": "https://freesound.org/people/EpicWizard/sounds/377001/",
+      "image": "images/funny/funny-pug-grunts.webp",
+      "image_credit": {
+        "title": "Pug Dog",
+        "author": "Matthew Henry",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/pug-dog-JHPVE3XLUE"
+      }
     },
     {
       "id": "funny-talking-husky",
@@ -159,7 +194,14 @@
       },
       "license": "CC0",
       "author": "antisocialhermitcrab",
-      "source_url": "https://freesound.org/people/antisocialhermitcrab/sounds/570959/"
+      "source_url": "https://freesound.org/people/antisocialhermitcrab/sounds/570959/",
+      "image": "images/funny/funny-talking-husky.webp",
+      "image_credit": {
+        "title": "Husky Animal",
+        "author": "World Wildlife",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/husky-animal-PRFOZJFRUW"
+      }
     },
     {
       "id": "funny-morning-groan",
@@ -187,7 +229,14 @@
       },
       "license": "CC0",
       "author": "qubodup",
-      "source_url": "https://freesound.org/people/qubodup/sounds/827669/"
+      "source_url": "https://freesound.org/people/qubodup/sounds/827669/",
+      "image": "images/funny/funny-morning-groan.webp",
+      "image_credit": {
+        "title": "Sleepy dog",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5937998/sleepy-dog"
+      }
     },
     {
       "id": "funny-grumble",
@@ -215,7 +264,14 @@
       },
       "license": "CC0",
       "author": "qubodup",
-      "source_url": "https://freesound.org/people/qubodup/sounds/876918/"
+      "source_url": "https://freesound.org/people/qubodup/sounds/876918/",
+      "image": "images/funny/funny-grumble.webp",
+      "image_credit": {
+        "title": "Bulldog chest strap",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6039991/photo-image-public-domain-dog-free"
+      }
     },
     {
       "id": "funny-bulldog-snort",
@@ -243,7 +299,14 @@
       },
       "license": "CC0",
       "author": "GB01",
-      "source_url": "https://freesound.org/people/GB01/sounds/156442/"
+      "source_url": "https://freesound.org/people/GB01/sounds/156442/",
+      "image": "images/funny/funny-bulldog-snort.webp",
+      "image_credit": {
+        "title": "Attentive Gaze | French Bulldog",
+        "author": "jo.filler1998",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/204104221@N03/55506334870"
+      }
     },
     {
       "id": "funny-squeaky-yawn",
@@ -271,7 +334,14 @@
       },
       "license": "CC0",
       "author": "qubodup",
-      "source_url": "https://freesound.org/people/qubodup/sounds/827660/"
+      "source_url": "https://freesound.org/people/qubodup/sounds/827660/",
+      "image": "images/funny/funny-squeaky-yawn.webp",
+      "image_credit": {
+        "title": "yellow dog yawning",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3296806/free-photo-image-dog-puppy-animal"
+      }
     },
     {
       "id": "funny-huff",
@@ -299,7 +369,14 @@
       },
       "license": "CC0",
       "author": "mhtaylor67",
-      "source_url": "https://freesound.org/people/mhtaylor67/sounds/126037/"
+      "source_url": "https://freesound.org/people/mhtaylor67/sounds/126037/",
+      "image": "images/funny/funny-huff.webp",
+      "image_credit": {
+        "title": "Close dog nose",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/6038676/close-dog-nose-free-public-domain-cc0-photo"
+      }
     },
     {
       "id": "funny-bulldog-grunts",
@@ -327,7 +404,14 @@
       },
       "license": "CC0",
       "author": "noisymichael",
-      "source_url": "https://freesound.org/people/noisymichael/sounds/869787/"
+      "source_url": "https://freesound.org/people/noisymichael/sounds/869787/",
+      "image": "images/funny/funny-bulldog-grunts.webp",
+      "image_credit": {
+        "title": "Free English bulldog image",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5912284/photo-image-background-public-domain-cute"
+      }
     },
     {
       "id": "funny-singing-puppy",
@@ -355,7 +439,14 @@
       },
       "license": "CC0",
       "author": "AustinXYZ",
-      "source_url": "https://freesound.org/people/AustinXYZ/sounds/350592/"
+      "source_url": "https://freesound.org/people/AustinXYZ/sounds/350592/",
+      "image": "images/funny/funny-singing-puppy.webp",
+      "image_credit": {
+        "title": "Free black chihuahua dog smiling",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/5912458/photo-image-background-public-domain-black"
+      }
     }
   ]
 }

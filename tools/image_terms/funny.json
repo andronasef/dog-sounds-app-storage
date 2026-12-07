@@ -1,0 +1,19 @@
+{
+  "terms": ["funny dog", "dog head tilt", "dog tongue out", "silly dog face", "dog portrait"],
+  "expect": [],
+  "cover_terms": ["funny dog face close up", "dog tongue out", "silly dog"],
+  "sounds": {
+    "funny-sneeze": ["dog sneezing", "dog nose close up"],
+    "funny-tiny-sneeze": ["small dog nose", "puppy nose close up", "dog sneezing"],
+    "funny-yawn": ["yawning dog", "dog yawn"],
+    "funny-squeaky-yawn": ["puppy yawning", "yawning puppy"],
+    "funny-huff": ["dog nose close up", "dog sniffing"],
+    "funny-bulldog-grunts": ["english bulldog", "bulldog portrait"],
+    "funny-pug-grunts": ["pug", "pug dog portrait"],
+    "funny-talking-husky": ["husky howling", "siberian husky", "husky dog"],
+    "funny-singing-puppy": ["chihuahua puppy", "howling puppy", "chihuahua"],
+    "funny-morning-groan": ["sleepy dog", "dog stretching", "dog waking up"],
+    "funny-grumble": ["grumpy dog", "dog side eye", "annoyed dog"],
+    "funny-bulldog-snort": ["french bulldog", "bulldog face", "bulldog nose"]
+  }
+}
