@@ -1,0 +1,21 @@
+{
+  "terms": ["sad dog", "dog puppy eyes", "dog lying down sad", "dog waiting at door", "begging dog"],
+  "expect": [],
+  "cover_terms": ["sad dog eyes", "sad dog"],
+  "sounds": {
+    "whines-begging-whine": ["begging dog", "dog begging for food"],
+    "whines-soft-whine": ["sad dog", "dog resting head"],
+    "whines-attention-whine": ["dog puppy eyes", "dog looking at camera close up"],
+    "whines-waiting-outside": ["dog waiting outside", "dog sitting on sidewalk"],
+    "whines-scared-whine": ["scared dog", "shy dog"],
+    "whines-pleading-bark": ["dog looking up begging", "pleading dog"],
+    "whines-quick-whine": ["dog tilting head", "curious dog"],
+    "whines-sad-whine": ["sad small dog", "chihuahua mix"],
+    "whines-high-whine": ["dog crying", "sad dog face"],
+    "whines-waiting-at-door": ["dog waiting at door", "dog by door"],
+    "whines-hug-please": ["dog sad eyes close up", "dog lying on couch"],
+    "whines-pizza-please": ["jack russell terrier", "dog begging food"],
+    "whines-small-dog-cry": ["small dog in crate", "dog in crate"],
+    "whines-sad-whimper": ["dog lying down sad", "lonely dog"]
+  }
+}

@@ -20,6 +20,13 @@
     "ko-KR": "낑낑 소리",
     "it-IT": "Guaiti e lamenti"
   },
+  "image": "images/covers/whines.webp",
+  "image_credit": {
+    "title": "Sad dog face side view",
+    "author": "Openverse",
+    "license": "CC0",
+    "source_url": "https://www.rawpixel.com/image/3303237/free-photo-image-pug-dog-animal"
+  },
   "sounds": [
     {
       "id": "whines-begging-whine",
@@ -47,7 +54,14 @@
       },
       "license": "CC0",
       "author": "RavenWolfProds",
-      "source_url": "https://freesound.org/people/RavenWolfProds/sounds/476899/"
+      "source_url": "https://freesound.org/people/RavenWolfProds/sounds/476899/",
+      "image": "images/whines/whines-begging-whine.webp",
+      "image_credit": {
+        "title": "Please! I Deserve Some of That Cheese!",
+        "author": "cogdogblog",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/37996646802@N01/52595612760"
+      }
     },
     {
       "id": "whines-soft-whine",
@@ -75,7 +89,14 @@
       },
       "license": "CC0",
       "author": "15GPanskaBokstefflova_Nicola",
-      "source_url": "https://freesound.org/people/15GPanskaBokstefflova_Nicola/sounds/461527/"
+      "source_url": "https://freesound.org/people/15GPanskaBokstefflova_Nicola/sounds/461527/",
+      "image": "images/whines/whines-soft-whine.webp",
+      "image_credit": {
+        "title": "Dog Pet",
+        "author": "Matthew Henry",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dog-pet-11HXY2URGD"
+      }
     },
     {
       "id": "whines-attention-whine",
@@ -103,7 +124,14 @@
       },
       "license": "CC0",
       "author": "kyles",
-      "source_url": "https://freesound.org/people/kyles/sounds/455745/"
+      "source_url": "https://freesound.org/people/kyles/sounds/455745/",
+      "image": "images/whines/whines-attention-whine.webp",
+      "image_credit": {
+        "title": "Dog Australianshepherd",
+        "author": "JillHeyer",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dog-australianshepherd-FTJIGDUJ9B"
+      }
     },
     {
       "id": "whines-waiting-outside",
@@ -131,7 +159,14 @@
       },
       "license": "CC0",
       "author": "qubodup",
-      "source_url": "https://freesound.org/people/qubodup/sounds/752093/"
+      "source_url": "https://freesound.org/people/qubodup/sounds/752093/",
+      "image": "images/whines/whines-waiting-outside.webp",
+      "image_credit": {
+        "title": "Dog Pet",
+        "author": "Freestocks.org",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dog-pet-312LN4D7YM"
+      }
     },
     {
       "id": "whines-scared-whine",
@@ -159,7 +194,14 @@
       },
       "license": "CC0",
       "author": "oscaraudiogeek",
-      "source_url": "https://freesound.org/people/oscaraudiogeek/sounds/360407/"
+      "source_url": "https://freesound.org/people/oscaraudiogeek/sounds/360407/",
+      "image": "images/whines/whines-scared-whine.webp",
+      "image_credit": {
+        "title": "Scared_Doggie",
+        "author": "ella.masterson6",
+        "license": "PDM",
+        "source_url": "https://www.flickr.com/photos/199601570@N06/53398680895"
+      }
     },
     {
       "id": "whines-pleading-bark",
@@ -187,7 +229,14 @@
       },
       "license": "CC0",
       "author": "GeorgeWL",
-      "source_url": "https://freesound.org/people/GeorgeWL/sounds/859937/"
+      "source_url": "https://freesound.org/people/GeorgeWL/sounds/859937/",
+      "image": "images/whines/whines-pleading-bark.webp",
+      "image_credit": {
+        "title": "Dog Sad",
+        "author": "Ken Cooper",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dog-sad-2SQMYBPQGK"
+      }
     },
     {
       "id": "whines-quick-whine",
@@ -215,7 +264,14 @@
       },
       "license": "CC0",
       "author": "esperri",
-      "source_url": "https://freesound.org/people/esperri/sounds/118970/"
+      "source_url": "https://freesound.org/people/esperri/sounds/118970/",
+      "image": "images/whines/whines-quick-whine.webp",
+      "image_credit": {
+        "title": "WyattPuppySept2010",
+        "author": "Danml283",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:WyattPuppySept2010.jpg"
+      }
     },
     {
       "id": "whines-sad-whine",
@@ -243,7 +299,14 @@
       },
       "license": "CC0",
       "author": "Filmscore",
-      "source_url": "https://freesound.org/people/Filmscore/sounds/825485/"
+      "source_url": "https://freesound.org/people/Filmscore/sounds/825485/",
+      "image": "images/whines/whines-sad-whine.webp",
+      "image_credit": {
+        "title": "AI_generated_Pomeranian-Spitz_181",
+        "author": "Juhele_CZ",
+        "license": "CC0",
+        "source_url": "https://www.flickr.com/photos/96541566@N06/55244006563"
+      }
     },
     {
       "id": "whines-high-whine",
@@ -271,7 +334,14 @@
       },
       "license": "CC0",
       "author": "olehenriksen",
-      "source_url": "https://freesound.org/people/olehenriksen/sounds/771244/"
+      "source_url": "https://freesound.org/people/olehenriksen/sounds/771244/",
+      "image": "images/whines/whines-high-whine.webp",
+      "image_credit": {
+        "title": "Big dog crying",
+        "author": "Bhaskaranaidu",
+        "license": "PDM",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Big_dog_crying.JPG"
+      }
     },
     {
       "id": "whines-waiting-at-door",
@@ -299,7 +369,14 @@
       },
       "license": "CC0",
       "author": "Soundscape_Leuphana",
-      "source_url": "https://freesound.org/people/Soundscape_Leuphana/sounds/210440/"
+      "source_url": "https://freesound.org/people/Soundscape_Leuphana/sounds/210440/",
+      "image": "images/whines/whines-waiting-at-door.webp",
+      "image_credit": {
+        "title": "Dog guarding the door of his house",
+        "author": "Wilfredo Rodríguez (Wilfredor)",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dog_guarding_the_door_of_his_house.jpg"
+      }
     },
     {
       "id": "whines-hug-please",
@@ -327,7 +404,14 @@
       },
       "license": "CC0",
       "author": "Grigore",
-      "source_url": "https://freesound.org/people/Grigore/sounds/127111/"
+      "source_url": "https://freesound.org/people/Grigore/sounds/127111/",
+      "image": "images/whines/whines-hug-please.webp",
+      "image_credit": {
+        "title": "Black dog lying white sofa",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/3298342/free-photo-image-animal-animals-images-pictures-black-dog"
+      }
     },
     {
       "id": "whines-pizza-please",
@@ -355,7 +439,14 @@
       },
       "license": "CC0",
       "author": "T_saurus",
-      "source_url": "https://freesound.org/people/T_saurus/sounds/742053/"
+      "source_url": "https://freesound.org/people/T_saurus/sounds/742053/",
+      "image": "images/whines/whines-pizza-please.webp",
+      "image_credit": {
+        "title": "Two Jack Russell terriers chasing",
+        "author": "Openverse",
+        "license": "CC0",
+        "source_url": "https://www.rawpixel.com/image/13968735/image-dog-plant-kangaroo"
+      }
     },
     {
       "id": "whines-small-dog-cry",
@@ -383,7 +474,14 @@
       },
       "license": "CC0",
       "author": "haulaway",
-      "source_url": "https://freesound.org/people/haulaway/sounds/735365/"
+      "source_url": "https://freesound.org/people/haulaway/sounds/735365/",
+      "image": "images/whines/whines-small-dog-cry.webp",
+      "image_credit": {
+        "title": "Dog In Crate",
+        "author": "IsraeliEditor54",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dog_In_Crate.jpg"
+      }
     },
     {
       "id": "whines-sad-whimper",
@@ -411,7 +509,14 @@
       },
       "license": "CC0",
       "author": "OBXJohn",
-      "source_url": "https://freesound.org/people/OBXJohn/sounds/416943/"
+      "source_url": "https://freesound.org/people/OBXJohn/sounds/416943/",
+      "image": "images/whines/whines-sad-whimper.webp",
+      "image_credit": {
+        "title": "Dog Pet",
+        "author": "Dominik QN",
+        "license": "CC0",
+        "source_url": "https://stocksnap.io/photo/dog-pet-29D0358C71"
+      }
     }
   ]
 }
