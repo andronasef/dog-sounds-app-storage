@@ -1,0 +1,9 @@
+{
+  "terms": ["dog looking at door", "dog head tilt", "doorbell"],
+  "expect": [],
+  "require_dog": false,
+  "cover_terms": ["dog head tilt", "curious dog ears up"],
+  "sounds": {
+    "attention-doorbell": ["doorbell button", "dog waiting at front door"]
+  }
+}

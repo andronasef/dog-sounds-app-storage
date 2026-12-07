@@ -1,0 +1,67 @@
+{
+  "id": "attention",
+  "emoji": "🔔",
+  "color": "peach",
+  "locked": false,
+  "order": 3,
+  "titles": {
+    "en": "Attention Getters",
+    "en-US": "Attention Getters",
+    "ar-EG": "لفت الانتباه",
+    "de-DE": "Aufmerksamkeit",
+    "es-ES": "Llamar su atención",
+    "fil-PH": "Pampapansin",
+    "fr-FR": "Attire-attention",
+    "hi-IN": "ध्यान खींचने वाले",
+    "id-ID": "Pemancing Perhatian",
+    "pt-BR": "Chamar atenção",
+    "ru-RU": "Привлечь внимание",
+    "ja-JP": "注意を引く音",
+    "ko-KR": "관심 끌기",
+    "it-IT": "Richiami"
+  },
+  "image": "images/covers/attention.webp",
+  "image_credit": {
+    "title": "Black dog head tilt",
+    "author": "Reid Campbell",
+    "license": "CC0",
+    "source_url": "https://www.flickr.com/photos/195591092@N07/52066668594"
+  },
+  "sounds": [
+    {
+      "id": "attention-doorbell",
+      "file": "sounds/attention/doorbell.mp3",
+      "duration_ms": 5687,
+      "titles": {
+        "en": "Doorbell",
+        "en-US": "Doorbell",
+        "ar-EG": "جرس الباب",
+        "de-DE": "Türklingel",
+        "es-ES": "Timbre",
+        "fil-PH": "Doorbell",
+        "fr-FR": "Sonnette",
+        "hi-IN": "दरवाज़े की घंटी",
+        "id-ID": "Bel Pintu",
+        "pt-BR": "Campainha",
+        "ru-RU": "Дверной звонок",
+        "ja-JP": "玄関チャイム",
+        "ko-KR": "초인종",
+        "it-IT": "Campanello"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "shock"
+      },
+      "license": "CC0",
+      "author": "srorie2",
+      "source_url": "https://freesound.org/people/srorie2/sounds/786690/",
+      "image": "images/attention/attention-doorbell.webp",
+      "image_credit": {
+        "title": "Doorbell button (53244196905)",
+        "author": "Abdulla Al Muhairi from Abu Dhabi, UAE",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Doorbell_button_(53244196905).jpg"
+      }
+    }
+  ]
+}
