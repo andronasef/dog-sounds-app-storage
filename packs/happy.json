@@ -1,0 +1,333 @@
+{
+  "id": "happy",
+  "emoji": "🥰",
+  "color": "mint",
+  "locked": false,
+  "order": 6,
+  "titles": {
+    "en": "Happy & Playful",
+    "en-US": "Happy & Playful",
+    "ar-EG": "سعيد ومرح",
+    "de-DE": "Fröhlich & verspielt",
+    "es-ES": "Feliz y juguetón",
+    "fil-PH": "Masaya at Malaro",
+    "fr-FR": "Joyeux et joueur",
+    "hi-IN": "खुश और चंचल",
+    "id-ID": "Ceria & Lincah",
+    "pt-BR": "Feliz e brincalhão",
+    "ru-RU": "Весёлые и игривые",
+    "ja-JP": "ごきげん＆あそび",
+    "ko-KR": "신나고 장난스러운",
+    "it-IT": "Felice e giocherellone"
+  },
+  "sounds": [
+    {
+      "id": "happy-ball-chase",
+      "file": "sounds/happy/ball-chase.mp3",
+      "duration_ms": 4963,
+      "titles": {
+        "en": "Ball Chase",
+        "en-US": "Ball Chase",
+        "ar-EG": "مطاردة الكرة",
+        "de-DE": "Balljagd",
+        "es-ES": "A por la pelota",
+        "fil-PH": "Habulan ng Bola",
+        "fr-FR": "Chasse à la balle",
+        "hi-IN": "गेंद के पीछे",
+        "id-ID": "Kejar Bola",
+        "pt-BR": "Atrás da bola",
+        "ru-RU": "Погоня за мячом",
+        "ja-JP": "ボールを追いかけて",
+        "ko-KR": "공 쫓기",
+        "it-IT": "Caccia alla palla"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Ñado",
+      "source_url": "https://freesound.org/people/%C3%91ado/sounds/844670/"
+    },
+    {
+      "id": "happy-walk-time",
+      "file": "sounds/happy/walk-time.mp3",
+      "duration_ms": 5000,
+      "titles": {
+        "en": "Walk Time!",
+        "en-US": "Walk Time!",
+        "ar-EG": "وقت التمشية!",
+        "de-DE": "Gassi-Zeit!",
+        "es-ES": "¡Hora del paseo!",
+        "fil-PH": "Oras na ng Lakad!",
+        "fr-FR": "C'est l'heure de la balade !",
+        "hi-IN": "घूमने का समय!",
+        "id-ID": "Waktunya Jalan-jalan!",
+        "pt-BR": "Hora do passeio!",
+        "ru-RU": "Гулять!",
+        "ja-JP": "お散歩の時間！",
+        "ko-KR": "산책 시간이다!",
+        "it-IT": "Ora della passeggiata!"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "SuperStudioBR",
+      "source_url": "https://freesound.org/people/SuperStudioBR/sounds/180977/"
+    },
+    {
+      "id": "happy-excited-panting",
+      "file": "sounds/happy/excited-panting.mp3",
+      "duration_ms": 5000,
+      "titles": {
+        "en": "Excited Panting",
+        "en-US": "Excited Panting",
+        "ar-EG": "لهاث من الحماس",
+        "de-DE": "Aufgeregtes Hecheln",
+        "es-ES": "Jadeo emocionado",
+        "fil-PH": "Sabik na Hingal",
+        "fr-FR": "Halètement excité",
+        "hi-IN": "उत्साह भरी हाँफ",
+        "id-ID": "Terengah Gembira",
+        "pt-BR": "Ofegante de alegria",
+        "ru-RU": "Радостное пыхтение",
+        "ja-JP": "ワクワクのハァハァ",
+        "ko-KR": "신나서 헥헥",
+        "it-IT": "Ansimare eccitato"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "nataliabm09",
+      "source_url": "https://freesound.org/people/nataliabm09/sounds/532968/"
+    },
+    {
+      "id": "happy-wants-to-play",
+      "file": "sounds/happy/wants-to-play.mp3",
+      "duration_ms": 2484,
+      "titles": {
+        "en": "Wants to Play",
+        "en-US": "Wants to Play",
+        "ar-EG": "يريد أن يلعب",
+        "de-DE": "Will spielen",
+        "es-ES": "Quiere jugar",
+        "fil-PH": "Gustong Maglaro",
+        "fr-FR": "Veut jouer",
+        "hi-IN": "खेलना है!",
+        "id-ID": "Ingin Bermain",
+        "pt-BR": "Quer brincar",
+        "ru-RU": "Хочу играть",
+        "ja-JP": "遊ぼうよ",
+        "ko-KR": "놀고 싶어",
+        "it-IT": "Vuole giocare"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "randbsoundbites",
+      "source_url": "https://freesound.org/people/randbsoundbites/sounds/807270/"
+    },
+    {
+      "id": "happy-zoomies",
+      "file": "sounds/happy/zoomies.mp3",
+      "duration_ms": 4311,
+      "titles": {
+        "en": "Zoomies",
+        "en-US": "Zoomies",
+        "ar-EG": "جري بجنون",
+        "de-DE": "Flitzeanfall",
+        "es-ES": "Carreras locas",
+        "fil-PH": "Takbong Baliw",
+        "fr-FR": "Folles courses",
+        "hi-IN": "ज़ूमीज़",
+        "id-ID": "Lari-lari Heboh",
+        "pt-BR": "Corridinha maluca",
+        "ru-RU": "Носится как угорелый",
+        "ja-JP": "大はしゃぎダッシュ",
+        "ko-KR": "우다다",
+        "it-IT": "Corse pazze"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "qubodup",
+      "source_url": "https://freesound.org/people/qubodup/sounds/825209/"
+    },
+    {
+      "id": "happy-excited-barks",
+      "file": "sounds/happy/excited-barks.mp3",
+      "duration_ms": 5000,
+      "titles": {
+        "en": "Excited Barks",
+        "en-US": "Excited Barks",
+        "ar-EG": "نباح متحمس",
+        "de-DE": "Freudiges Bellen",
+        "es-ES": "Ladridos de emoción",
+        "fil-PH": "Sabik na Kahol",
+        "fr-FR": "Aboiements joyeux",
+        "hi-IN": "उत्साह की भौंक",
+        "id-ID": "Gonggongan Gembira",
+        "pt-BR": "Latidos animados",
+        "ru-RU": "Восторженный лай",
+        "ja-JP": "うれしい吠え声",
+        "ko-KR": "신난 멍멍",
+        "it-IT": "Abbai di gioia"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Filmscore",
+      "source_url": "https://freesound.org/people/Filmscore/sounds/823094/"
+    },
+    {
+      "id": "happy-tug-of-war",
+      "file": "sounds/happy/tug-of-war.mp3",
+      "duration_ms": 5000,
+      "titles": {
+        "en": "Tug of War",
+        "en-US": "Tug of War",
+        "ar-EG": "شد الحبل",
+        "de-DE": "Tauziehen",
+        "es-ES": "Tira y afloja",
+        "fil-PH": "Hilahan",
+        "fr-FR": "Tir à la corde",
+        "hi-IN": "रस्साकशी",
+        "id-ID": "Tarik Tambang",
+        "pt-BR": "Cabo de guerra",
+        "ru-RU": "Перетягивание",
+        "ja-JP": "引っぱりっこ",
+        "ko-KR": "줄다리기",
+        "it-IT": "Tiro alla fune"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "mudflea2",
+      "source_url": "https://freesound.org/people/mudflea2/sounds/708189/"
+    },
+    {
+      "id": "happy-morning-hello",
+      "file": "sounds/happy/morning-hello.mp3",
+      "duration_ms": 2718,
+      "titles": {
+        "en": "Morning Hello",
+        "en-US": "Morning Hello",
+        "ar-EG": "تحية الصباح",
+        "de-DE": "Guten-Morgen-Gruß",
+        "es-ES": "Hola matutino",
+        "fil-PH": "Magandang Umaga",
+        "fr-FR": "Bonjour du matin",
+        "hi-IN": "सुबह का हैलो",
+        "id-ID": "Halo Pagi",
+        "pt-BR": "Bom dia animado",
+        "ru-RU": "Утреннее приветствие",
+        "ja-JP": "おはようのあいさつ",
+        "ko-KR": "아침 인사",
+        "it-IT": "Saluto del mattino"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "qubodup",
+      "source_url": "https://freesound.org/people/qubodup/sounds/827539/"
+    },
+    {
+      "id": "happy-overexcited",
+      "file": "sounds/happy/overexcited.mp3",
+      "duration_ms": 5118,
+      "titles": {
+        "en": "Overexcited",
+        "en-US": "Overexcited",
+        "ar-EG": "متحمس جدًا",
+        "de-DE": "Völlig aus dem Häuschen",
+        "es-ES": "Superemocionado",
+        "fil-PH": "Sobrang Excited",
+        "fr-FR": "Surexcité",
+        "hi-IN": "बेहद उत्साहित",
+        "id-ID": "Kegirangan",
+        "pt-BR": "Superanimado",
+        "ru-RU": "Вне себя от радости",
+        "ja-JP": "大興奮",
+        "ko-KR": "흥분 폭발",
+        "it-IT": "Super eccitato"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "phonoflora",
+      "source_url": "https://freesound.org/people/phonoflora/sounds/863794/"
+    },
+    {
+      "id": "happy-play-fight",
+      "file": "sounds/happy/play-fight.mp3",
+      "duration_ms": 4983,
+      "titles": {
+        "en": "Play Fight",
+        "en-US": "Play Fight",
+        "ar-EG": "مصارعة للعب",
+        "de-DE": "Spielkampf",
+        "es-ES": "Pelea de juego",
+        "fil-PH": "Laro-laban",
+        "fr-FR": "Bagarre pour jouer",
+        "hi-IN": "खेल-खेल में लड़ाई",
+        "id-ID": "Gulat Main-main",
+        "pt-BR": "Lutinha de brincadeira",
+        "ru-RU": "Игровая борьба",
+        "ja-JP": "じゃれあい",
+        "ko-KR": "장난 싸움",
+        "it-IT": "Lotta per gioco"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Scottrex05",
+      "source_url": "https://freesound.org/people/Scottrex05/sounds/593476/"
+    },
+    {
+      "id": "happy-silly-awoo",
+      "file": "sounds/happy/silly-awoo.mp3",
+      "duration_ms": 6373,
+      "titles": {
+        "en": "Silly Awoo",
+        "en-US": "Silly Awoo",
+        "ar-EG": "عواء مضحك",
+        "de-DE": "Albernes Auuu",
+        "es-ES": "Auuu bromista",
+        "fil-PH": "Kalokohang Awoo",
+        "fr-FR": "Ahouuu rigolo",
+        "hi-IN": "मज़ेदार आऊ",
+        "id-ID": "Auuu Konyol",
+        "pt-BR": "Auuu bobinho",
+        "ru-RU": "Забавное «ау-у»",
+        "ja-JP": "おどけたアオーン",
+        "ko-KR": "장난스러운 아우우",
+        "it-IT": "Auuu buffo"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "drynetuk",
+      "source_url": "https://freesound.org/people/drynetuk/sounds/500254/"
+    }
+  ]
+}
