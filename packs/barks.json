@@ -62,6 +62,34 @@
         "license": "CC0",
         "source_url": "https://www.rawpixel.com/image/3296612/free-photo-image-dog-golden-retriever-animal"
       }
+    },
+    {
+      "id": "barks-tiny-yap",
+      "file": "sounds/barks/tiny-yap.mp3",
+      "duration_ms": 4509,
+      "titles": {
+        "en": "Tiny Yap",
+        "en-US": "Tiny Yap",
+        "ar-EG": "نباح صغير",
+        "de-DE": "Kleines Kläffen",
+        "es-ES": "Ladrido chiquito",
+        "fil-PH": "Maliit na Kahol",
+        "fr-FR": "Petit jappement",
+        "hi-IN": "नन्ही भौंक",
+        "id-ID": "Gonggongan Mungil",
+        "pt-BR": "Latidinho",
+        "ru-RU": "Тявканье",
+        "ja-JP": "キャンキャン",
+        "ko-KR": "작은 강아지 왈왈",
+        "it-IT": "Guaito"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "yunjish",
+      "source_url": "https://freesound.org/people/yunjish/sounds/608732/"
     }
   ]
 }
