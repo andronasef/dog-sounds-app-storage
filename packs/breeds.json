@@ -1,0 +1,417 @@
+{
+  "id": "breeds",
+  "emoji": "🐩",
+  "color": "peach",
+  "locked": true,
+  "order": 11,
+  "titles": {
+    "en": "Breeds",
+    "en-US": "Breeds",
+    "ar-EG": "سلالات",
+    "de-DE": "Rassen",
+    "es-ES": "Razas",
+    "fil-PH": "Mga Lahi",
+    "fr-FR": "Races",
+    "hi-IN": "नस्लें",
+    "id-ID": "Ras Anjing",
+    "pt-BR": "Raças",
+    "ru-RU": "Породы",
+    "ja-JP": "犬種",
+    "ko-KR": "견종",
+    "it-IT": "Razze"
+  },
+  "sounds": [
+    {
+      "id": "breeds-chihuahua",
+      "file": "sounds/breeds/chihuahua.mp3",
+      "duration_ms": 3010,
+      "titles": {
+        "en": "Chihuahua",
+        "en-US": "Chihuahua",
+        "ar-EG": "شيواوا",
+        "de-DE": "Chihuahua",
+        "es-ES": "Chihuahua",
+        "fil-PH": "Chihuahua",
+        "fr-FR": "Chihuahua",
+        "hi-IN": "चिहुआहुआ",
+        "id-ID": "Chihuahua",
+        "pt-BR": "Chihuahua",
+        "ru-RU": "Чихуахуа",
+        "ja-JP": "チワワ",
+        "ko-KR": "치와와",
+        "it-IT": "Chihuahua"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "TheKingOfGeeks360",
+      "source_url": "https://freesound.org/people/TheKingOfGeeks360/sounds/842355/"
+    },
+    {
+      "id": "breeds-pug",
+      "file": "sounds/breeds/pug.mp3",
+      "duration_ms": 1122,
+      "titles": {
+        "en": "Pug",
+        "en-US": "Pug",
+        "ar-EG": "بج",
+        "de-DE": "Mops",
+        "es-ES": "Pug",
+        "fil-PH": "Pug",
+        "fr-FR": "Carlin",
+        "hi-IN": "पग",
+        "id-ID": "Pug",
+        "pt-BR": "Pug",
+        "ru-RU": "Мопс",
+        "ja-JP": "パグ",
+        "ko-KR": "퍼그",
+        "it-IT": "Carlino"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "RICHERlandTV",
+      "source_url": "https://freesound.org/people/RICHERlandTV/sounds/273688/"
+    },
+    {
+      "id": "breeds-labrador",
+      "file": "sounds/breeds/labrador.mp3",
+      "duration_ms": 3169,
+      "titles": {
+        "en": "Labrador",
+        "en-US": "Labrador",
+        "ar-EG": "لابرادور",
+        "de-DE": "Labrador",
+        "es-ES": "Labrador",
+        "fil-PH": "Labrador",
+        "fr-FR": "Labrador",
+        "hi-IN": "लैब्राडोर",
+        "id-ID": "Labrador",
+        "pt-BR": "Labrador",
+        "ru-RU": "Лабрадор",
+        "ja-JP": "ラブラドール",
+        "ko-KR": "래브라도",
+        "it-IT": "Labrador"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "iccleste",
+      "source_url": "https://freesound.org/people/iccleste/sounds/260773/"
+    },
+    {
+      "id": "breeds-basset-hound",
+      "file": "sounds/breeds/basset-hound.mp3",
+      "duration_ms": 8280,
+      "titles": {
+        "en": "Basset Hound",
+        "en-US": "Basset Hound",
+        "ar-EG": "باسيت هاوند",
+        "de-DE": "Basset Hound",
+        "es-ES": "Basset hound",
+        "fil-PH": "Basset Hound",
+        "fr-FR": "Basset hound",
+        "hi-IN": "बैसेट हाउंड",
+        "id-ID": "Basset Hound",
+        "pt-BR": "Basset hound",
+        "ru-RU": "Бассет-хаунд",
+        "ja-JP": "バセット・ハウンド",
+        "ko-KR": "바셋 하운드",
+        "it-IT": "Basset hound"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "mshahen",
+      "source_url": "https://freesound.org/people/mshahen/sounds/640082/"
+    },
+    {
+      "id": "breeds-poodle",
+      "file": "sounds/breeds/poodle.mp3",
+      "duration_ms": 1440,
+      "titles": {
+        "en": "Poodle",
+        "en-US": "Poodle",
+        "ar-EG": "بودل",
+        "de-DE": "Pudel",
+        "es-ES": "Caniche",
+        "fil-PH": "Poodle",
+        "fr-FR": "Caniche",
+        "hi-IN": "पूडल",
+        "id-ID": "Pudel",
+        "pt-BR": "Poodle",
+        "ru-RU": "Пудель",
+        "ja-JP": "プードル",
+        "ko-KR": "푸들",
+        "it-IT": "Barboncino"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "fabiopx",
+      "source_url": "https://freesound.org/people/fabiopx/sounds/170015/"
+    },
+    {
+      "id": "breeds-pomeranian",
+      "file": "sounds/breeds/pomeranian.mp3",
+      "duration_ms": 8378,
+      "titles": {
+        "en": "Pomeranian",
+        "en-US": "Pomeranian",
+        "ar-EG": "بوميرانيان",
+        "de-DE": "Zwergspitz",
+        "es-ES": "Pomerania",
+        "fil-PH": "Pomeranian",
+        "fr-FR": "Spitz nain",
+        "hi-IN": "पॉमेरेनियन",
+        "id-ID": "Pomeranian",
+        "pt-BR": "Lulu da Pomerânia",
+        "ru-RU": "Шпиц",
+        "ja-JP": "ポメラニアン",
+        "ko-KR": "포메라니안",
+        "it-IT": "Volpino di Pomerania"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "TheKingOfGeeks360",
+      "source_url": "https://freesound.org/people/TheKingOfGeeks360/sounds/788960/"
+    },
+    {
+      "id": "breeds-shiba-inu",
+      "file": "sounds/breeds/shiba-inu.mp3",
+      "duration_ms": 8983,
+      "titles": {
+        "en": "Shiba Inu",
+        "en-US": "Shiba Inu",
+        "ar-EG": "شيبا إينو",
+        "de-DE": "Shiba Inu",
+        "es-ES": "Shiba inu",
+        "fil-PH": "Shiba Inu",
+        "fr-FR": "Shiba inu",
+        "hi-IN": "शीबा इनु",
+        "id-ID": "Shiba Inu",
+        "pt-BR": "Shiba inu",
+        "ru-RU": "Сиба-ину",
+        "ja-JP": "柴犬",
+        "ko-KR": "시바견",
+        "it-IT": "Shiba inu"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "NachtmahrTV",
+      "source_url": "https://freesound.org/people/NachtmahrTV/sounds/553189/"
+    },
+    {
+      "id": "breeds-golden-retriever",
+      "file": "sounds/breeds/golden-retriever.mp3",
+      "duration_ms": 5174,
+      "titles": {
+        "en": "Golden Retriever",
+        "en-US": "Golden Retriever",
+        "ar-EG": "جولدن ريتريفر",
+        "de-DE": "Golden Retriever",
+        "es-ES": "Golden retriever",
+        "fil-PH": "Golden Retriever",
+        "fr-FR": "Golden retriever",
+        "hi-IN": "गोल्डन रिट्रीवर",
+        "id-ID": "Golden Retriever",
+        "pt-BR": "Golden retriever",
+        "ru-RU": "Золотистый ретривер",
+        "ja-JP": "ゴールデン・レトリバー",
+        "ko-KR": "골든 리트리버",
+        "it-IT": "Golden retriever"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "RafaStone",
+      "source_url": "https://freesound.org/people/RafaStone/sounds/264332/"
+    },
+    {
+      "id": "breeds-husky",
+      "file": "sounds/breeds/husky.mp3",
+      "duration_ms": 8050,
+      "titles": {
+        "en": "Husky",
+        "en-US": "Husky",
+        "ar-EG": "هاسكي",
+        "de-DE": "Husky",
+        "es-ES": "Husky",
+        "fil-PH": "Husky",
+        "fr-FR": "Husky",
+        "hi-IN": "हस्की",
+        "id-ID": "Husky",
+        "pt-BR": "Husky",
+        "ru-RU": "Хаски",
+        "ja-JP": "ハスキー",
+        "ko-KR": "허스키",
+        "it-IT": "Husky"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "SoundsLikeYukon",
+      "source_url": "https://freesound.org/people/SoundsLikeYukon/sounds/795949/"
+    },
+    {
+      "id": "breeds-beagle",
+      "file": "sounds/breeds/beagle.mp3",
+      "duration_ms": 4542,
+      "titles": {
+        "en": "Beagle",
+        "en-US": "Beagle",
+        "ar-EG": "بيجل",
+        "de-DE": "Beagle",
+        "es-ES": "Beagle",
+        "fil-PH": "Beagle",
+        "fr-FR": "Beagle",
+        "hi-IN": "बीगल",
+        "id-ID": "Beagle",
+        "pt-BR": "Beagle",
+        "ru-RU": "Бигль",
+        "ja-JP": "ビーグル",
+        "ko-KR": "비글",
+        "it-IT": "Beagle"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "16G_Panska_Dolezal_Stepan",
+      "source_url": "https://freesound.org/people/16G_Panska_Dolezal_Stepan/sounds/498700/"
+    },
+    {
+      "id": "breeds-german-shepherd",
+      "file": "sounds/breeds/german-shepherd.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "German Shepherd",
+        "en-US": "German Shepherd",
+        "ar-EG": "جيرمن شيبرد",
+        "de-DE": "Deutscher Schäferhund",
+        "es-ES": "Pastor alemán",
+        "fil-PH": "German Shepherd",
+        "fr-FR": "Berger allemand",
+        "hi-IN": "जर्मन शेफर्ड",
+        "id-ID": "Gembala Jerman",
+        "pt-BR": "Pastor-alemão",
+        "ru-RU": "Немецкая овчарка",
+        "ja-JP": "ジャーマン・シェパード",
+        "ko-KR": "저먼 셰퍼드",
+        "it-IT": "Pastore tedesco"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "reg7783",
+      "source_url": "https://freesound.org/people/reg7783/sounds/431354/"
+    },
+    {
+      "id": "breeds-dachshund",
+      "file": "sounds/breeds/dachshund.mp3",
+      "duration_ms": 7596,
+      "titles": {
+        "en": "Dachshund",
+        "en-US": "Dachshund",
+        "ar-EG": "داشهند",
+        "de-DE": "Dackel",
+        "es-ES": "Teckel",
+        "fil-PH": "Dachshund",
+        "fr-FR": "Teckel",
+        "hi-IN": "डैशहुंड",
+        "id-ID": "Dachshund",
+        "pt-BR": "Dachshund",
+        "ru-RU": "Такса",
+        "ja-JP": "ダックスフント",
+        "ko-KR": "닥스훈트",
+        "it-IT": "Bassotto"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Ligidium",
+      "source_url": "https://freesound.org/people/Ligidium/sounds/192236/"
+    },
+    {
+      "id": "breeds-jack-russell",
+      "file": "sounds/breeds/jack-russell.mp3",
+      "duration_ms": 8988,
+      "titles": {
+        "en": "Jack Russell",
+        "en-US": "Jack Russell",
+        "ar-EG": "جاك راسل",
+        "de-DE": "Jack Russell",
+        "es-ES": "Jack Russell",
+        "fil-PH": "Jack Russell",
+        "fr-FR": "Jack Russell",
+        "hi-IN": "जैक रसेल",
+        "id-ID": "Jack Russell",
+        "pt-BR": "Jack Russell",
+        "ru-RU": "Джек-рассел",
+        "ja-JP": "ジャック・ラッセル",
+        "ko-KR": "잭 러셀",
+        "it-IT": "Jack Russell"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC-BY-4.0",
+      "author": "mpue76",
+      "source_url": "https://freesound.org/people/mpue76/sounds/649135/"
+    },
+    {
+      "id": "breeds-shih-tzu",
+      "file": "sounds/breeds/shih-tzu.mp3",
+      "duration_ms": 9000,
+      "titles": {
+        "en": "Shih Tzu",
+        "en-US": "Shih Tzu",
+        "ar-EG": "شيه تزو",
+        "de-DE": "Shih Tzu",
+        "es-ES": "Shih tzu",
+        "fil-PH": "Shih Tzu",
+        "fr-FR": "Shih tzu",
+        "hi-IN": "शिह त्ज़ु",
+        "id-ID": "Shih Tzu",
+        "pt-BR": "Shih-tzu",
+        "ru-RU": "Ши-тцу",
+        "ja-JP": "シー・ズー",
+        "ko-KR": "시추",
+        "it-IT": "Shih tzu"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Glitchedtones",
+      "source_url": "https://freesound.org/people/Glitchedtones/sounds/372570/"
+    }
+  ]
+}
