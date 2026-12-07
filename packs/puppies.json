@@ -1,0 +1,417 @@
+{
+  "id": "puppies",
+  "emoji": "🐶",
+  "color": "blush",
+  "locked": false,
+  "order": 4,
+  "titles": {
+    "en": "Puppies",
+    "en-US": "Puppies",
+    "ar-EG": "جراء",
+    "de-DE": "Welpen",
+    "es-ES": "Cachorros",
+    "fil-PH": "Mga Tuta",
+    "fr-FR": "Chiots",
+    "hi-IN": "पिल्ले",
+    "id-ID": "Anak Anjing",
+    "pt-BR": "Filhotes",
+    "ru-RU": "Щенки",
+    "ja-JP": "子犬",
+    "ko-KR": "강아지",
+    "it-IT": "Cuccioli"
+  },
+  "sounds": [
+    {
+      "id": "puppies-puppy-whine",
+      "file": "sounds/puppies/puppy-whine.mp3",
+      "duration_ms": 5274,
+      "titles": {
+        "en": "Puppy Whine",
+        "en-US": "Puppy Whine",
+        "ar-EG": "أنين جرو",
+        "de-DE": "Welpenfiepen",
+        "es-ES": "Gemido de cachorro",
+        "fil-PH": "Ungol ng Tuta",
+        "fr-FR": "Chiot qui gémit",
+        "hi-IN": "पिल्ले की कूँ-कूँ",
+        "id-ID": "Rengekan Anak Anjing",
+        "pt-BR": "Chorinho de filhote",
+        "ru-RU": "Скулёж щенка",
+        "ja-JP": "子犬のクンクン",
+        "ko-KR": "강아지 낑낑",
+        "it-IT": "Guaito di cucciolo"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "johnnypanic",
+      "source_url": "https://freesound.org/people/johnnypanic/sounds/728030/"
+    },
+    {
+      "id": "puppies-lonely-puppy",
+      "file": "sounds/puppies/lonely-puppy.mp3",
+      "duration_ms": 6000,
+      "titles": {
+        "en": "Lonely Puppy",
+        "en-US": "Lonely Puppy",
+        "ar-EG": "جرو وحيد",
+        "de-DE": "Einsamer Welpe",
+        "es-ES": "Cachorro solito",
+        "fil-PH": "Malungkot na Tuta",
+        "fr-FR": "Chiot tout seul",
+        "hi-IN": "अकेला पिल्ला",
+        "id-ID": "Anak Anjing Kesepian",
+        "pt-BR": "Filhote sozinho",
+        "ru-RU": "Одинокий щенок",
+        "ja-JP": "ひとりぼっちの子犬",
+        "ko-KR": "외로운 강아지",
+        "it-IT": "Cucciolo solo"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "bsperan",
+      "source_url": "https://freesound.org/people/bsperan/sounds/110817/"
+    },
+    {
+      "id": "puppies-puppy-tantrum",
+      "file": "sounds/puppies/puppy-tantrum.mp3",
+      "duration_ms": 2998,
+      "titles": {
+        "en": "Puppy Tantrum",
+        "en-US": "Puppy Tantrum",
+        "ar-EG": "نوبة غضب جرو",
+        "de-DE": "Welpen-Wutanfall",
+        "es-ES": "Berrinche de cachorro",
+        "fil-PH": "Tantrum ng Tuta",
+        "fr-FR": "Caprice de chiot",
+        "hi-IN": "पिल्ले का नखरा",
+        "id-ID": "Anak Anjing Ngambek",
+        "pt-BR": "Birra de filhote",
+        "ru-RU": "Щенячья истерика",
+        "ja-JP": "子犬のかんしゃく",
+        "ko-KR": "강아지 떼쓰기",
+        "it-IT": "Capriccio da cucciolo"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Alejandrodiaz17",
+      "source_url": "https://freesound.org/people/Alejandrodiaz17/sounds/610540/"
+    },
+    {
+      "id": "puppies-tiny-whimper",
+      "file": "sounds/puppies/tiny-whimper.mp3",
+      "duration_ms": 819,
+      "titles": {
+        "en": "Tiny Whimper",
+        "en-US": "Tiny Whimper",
+        "ar-EG": "أنين خفيف",
+        "de-DE": "Leises Winseln",
+        "es-ES": "Gemidito",
+        "fil-PH": "Munting Ungol",
+        "fr-FR": "Petit gémissement",
+        "hi-IN": "हल्की कूँ",
+        "id-ID": "Rintihan Kecil",
+        "pt-BR": "Gemidinho",
+        "ru-RU": "Тихий писк",
+        "ja-JP": "小さなクーン",
+        "ko-KR": "작은 낑낑",
+        "it-IT": "Piccolo uggiolio"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "AustinXYZ",
+      "source_url": "https://freesound.org/people/AustinXYZ/sounds/350593/"
+    },
+    {
+      "id": "puppies-cute-squeal",
+      "file": "sounds/puppies/cute-squeal.mp3",
+      "duration_ms": 3559,
+      "titles": {
+        "en": "Cute Squeal",
+        "en-US": "Cute Squeal",
+        "ar-EG": "صرخة لطيفة",
+        "de-DE": "Süßes Quieken",
+        "es-ES": "Chillido tierno",
+        "fil-PH": "Cute na Irit",
+        "fr-FR": "Petit cri mignon",
+        "hi-IN": "प्यारी चीख",
+        "id-ID": "Cicitan Lucu",
+        "pt-BR": "Gritinho fofo",
+        "ru-RU": "Милый визг",
+        "ja-JP": "かわいい鳴き声",
+        "ko-KR": "귀여운 끽끽",
+        "it-IT": "Squittio tenero"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "kyles",
+      "source_url": "https://freesound.org/people/kyles/sounds/454121/"
+    },
+    {
+      "id": "puppies-fussy-puppy",
+      "file": "sounds/puppies/fussy-puppy.mp3",
+      "duration_ms": 3908,
+      "titles": {
+        "en": "Fussy Puppy",
+        "en-US": "Fussy Puppy",
+        "ar-EG": "جرو نكدي",
+        "de-DE": "Quengelnder Welpe",
+        "es-ES": "Cachorro quejica",
+        "fil-PH": "Maarteng Tuta",
+        "fr-FR": "Chiot grognon",
+        "hi-IN": "चिड़चिड़ा पिल्ला",
+        "id-ID": "Anak Anjing Rewel",
+        "pt-BR": "Filhote manhoso",
+        "ru-RU": "Капризный щенок",
+        "ja-JP": "ぐずる子犬",
+        "ko-KR": "투정 부리는 강아지",
+        "it-IT": "Cucciolo capriccioso"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "YUXUANZHAO",
+      "source_url": "https://freesound.org/people/YUXUANZHAO/sounds/625282/"
+    },
+    {
+      "id": "puppies-puppy-woof",
+      "file": "sounds/puppies/puppy-woof.mp3",
+      "duration_ms": 487,
+      "titles": {
+        "en": "Puppy Woof",
+        "en-US": "Puppy Woof",
+        "ar-EG": "نبحة جرو",
+        "de-DE": "Welpen-Wuff",
+        "es-ES": "Guau de cachorro",
+        "fil-PH": "Kahol ng Tuta",
+        "fr-FR": "Wouf de chiot",
+        "hi-IN": "पिल्ले की भौंक",
+        "id-ID": "Guk Anak Anjing",
+        "pt-BR": "Au de filhote",
+        "ru-RU": "Щенячий гав",
+        "ja-JP": "子犬のワン",
+        "ko-KR": "강아지 멍",
+        "it-IT": "Bau di cucciolo"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "YUXUANZHAO",
+      "source_url": "https://freesound.org/people/YUXUANZHAO/sounds/625274/"
+    },
+    {
+      "id": "puppies-newborn-litter",
+      "file": "sounds/puppies/newborn-litter.mp3",
+      "duration_ms": 6000,
+      "titles": {
+        "en": "Newborn Litter",
+        "en-US": "Newborn Litter",
+        "ar-EG": "جراء حديثة الولادة",
+        "de-DE": "Neugeborener Wurf",
+        "es-ES": "Camada recién nacida",
+        "fil-PH": "Bagong Silang na Tuta",
+        "fr-FR": "Portée nouveau-née",
+        "hi-IN": "नवजात पिल्ले",
+        "id-ID": "Anak Anjing Baru Lahir",
+        "pt-BR": "Ninhada recém-nascida",
+        "ru-RU": "Новорождённые щенки",
+        "ja-JP": "生まれたての子犬たち",
+        "ko-KR": "갓 태어난 강아지들",
+        "it-IT": "Cucciolata appena nata"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "calm"
+      },
+      "license": "CC0",
+      "author": "Taika",
+      "source_url": "https://freesound.org/people/Taika/sounds/148450/"
+    },
+    {
+      "id": "puppies-baby-bulldog",
+      "file": "sounds/puppies/baby-bulldog.mp3",
+      "duration_ms": 3301,
+      "titles": {
+        "en": "Baby Bulldog",
+        "en-US": "Baby Bulldog",
+        "ar-EG": "بولدوج صغير",
+        "de-DE": "Bulldoggen-Baby",
+        "es-ES": "Bulldog bebé",
+        "fil-PH": "Batang Bulldog",
+        "fr-FR": "Bébé bouledogue",
+        "hi-IN": "नन्हा बुलडॉग",
+        "id-ID": "Bayi Bulldog",
+        "pt-BR": "Bulldog bebê",
+        "ru-RU": "Малыш-бульдог",
+        "ja-JP": "ブルドッグの赤ちゃん",
+        "ko-KR": "아기 불독",
+        "it-IT": "Bulldog cucciolo"
+      },
+      "face": {
+        "fur": 2,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "poodaddy69",
+      "source_url": "https://freesound.org/people/poodaddy69/sounds/519127/"
+    },
+    {
+      "id": "puppies-chihuahua-pup",
+      "file": "sounds/puppies/chihuahua-pup.mp3",
+      "duration_ms": 5152,
+      "titles": {
+        "en": "Chihuahua Pup",
+        "en-US": "Chihuahua Pup",
+        "ar-EG": "جرو شيواوا",
+        "de-DE": "Chihuahua-Welpe",
+        "es-ES": "Chihuahua cachorro",
+        "fil-PH": "Tutang Chihuahua",
+        "fr-FR": "Chiot chihuahua",
+        "hi-IN": "चिहुआहुआ पिल्ला",
+        "id-ID": "Anak Chihuahua",
+        "pt-BR": "Filhote de chihuahua",
+        "ru-RU": "Щенок чихуахуа",
+        "ja-JP": "チワワの子犬",
+        "ko-KR": "치와와 강아지",
+        "it-IT": "Cucciolo di chihuahua"
+      },
+      "face": {
+        "fur": 3,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "Mewsel",
+      "source_url": "https://freesound.org/people/Mewsel/sounds/208030/"
+    },
+    {
+      "id": "puppies-puppy-growl",
+      "file": "sounds/puppies/puppy-growl.mp3",
+      "duration_ms": 4398,
+      "titles": {
+        "en": "Puppy Growl",
+        "en-US": "Puppy Growl",
+        "ar-EG": "زمجرة جرو",
+        "de-DE": "Welpenknurren",
+        "es-ES": "Gruñido de cachorro",
+        "fil-PH": "Ungol-galit ng Tuta",
+        "fr-FR": "Grognement de chiot",
+        "hi-IN": "पिल्ले की गुर्राहट",
+        "id-ID": "Geraman Anak Anjing",
+        "pt-BR": "Rosnado de filhote",
+        "ru-RU": "Щенячий рык",
+        "ja-JP": "子犬のうなり声",
+        "ko-KR": "강아지 으르렁",
+        "it-IT": "Ringhio di cucciolo"
+      },
+      "face": {
+        "fur": 4,
+        "mood": "angry"
+      },
+      "license": "CC0",
+      "author": "YUXUANZHAO",
+      "source_url": "https://freesound.org/people/YUXUANZHAO/sounds/625279/"
+    },
+    {
+      "id": "puppies-puppy-playtime",
+      "file": "sounds/puppies/puppy-playtime.mp3",
+      "duration_ms": 5000,
+      "titles": {
+        "en": "Puppy Playtime",
+        "en-US": "Puppy Playtime",
+        "ar-EG": "وقت لعب الجراء",
+        "de-DE": "Welpen beim Spielen",
+        "es-ES": "Hora de jugar",
+        "fil-PH": "Laro ng mga Tuta",
+        "fr-FR": "Chiots qui jouent",
+        "hi-IN": "पिल्लों की मस्ती",
+        "id-ID": "Waktu Bermain",
+        "pt-BR": "Hora da brincadeira",
+        "ru-RU": "Щенки играют",
+        "ja-JP": "子犬の遊び時間",
+        "ko-KR": "강아지 놀이 시간",
+        "it-IT": "Cuccioli che giocano"
+      },
+      "face": {
+        "fur": 5,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "maaaks",
+      "source_url": "https://freesound.org/people/maaaks/sounds/521143/"
+    },
+    {
+      "id": "puppies-backyard-play",
+      "file": "sounds/puppies/backyard-play.mp3",
+      "duration_ms": 4546,
+      "titles": {
+        "en": "Backyard Play",
+        "en-US": "Backyard Play",
+        "ar-EG": "لعب في الحديقة",
+        "de-DE": "Spiel im Garten",
+        "es-ES": "Juego en el jardín",
+        "fil-PH": "Laro sa Bakuran",
+        "fr-FR": "Jeu au jardin",
+        "hi-IN": "आँगन में खेल",
+        "id-ID": "Main di Halaman",
+        "pt-BR": "Brincadeira no quintal",
+        "ru-RU": "Игра во дворе",
+        "ja-JP": "庭で遊ぼう",
+        "ko-KR": "마당 놀이",
+        "it-IT": "Gioco in giardino"
+      },
+      "face": {
+        "fur": 0,
+        "mood": "happy"
+      },
+      "license": "CC0",
+      "author": "cribbler",
+      "source_url": "https://freesound.org/people/cribbler/sounds/396312/"
+    },
+    {
+      "id": "puppies-rottie-pups",
+      "file": "sounds/puppies/rottie-pups.mp3",
+      "duration_ms": 5000,
+      "titles": {
+        "en": "Rottie Pups",
+        "en-US": "Rottie Pups",
+        "ar-EG": "جراء روت وايلر",
+        "de-DE": "Rottweiler-Welpen",
+        "es-ES": "Cachorros rottweiler",
+        "fil-PH": "Mga Tutang Rottweiler",
+        "fr-FR": "Chiots rottweilers",
+        "hi-IN": "रॉटवाइलर पिल्ले",
+        "id-ID": "Anak Rottweiler",
+        "pt-BR": "Filhotes de rottweiler",
+        "ru-RU": "Щенки ротвейлера",
+        "ja-JP": "ロットワイラーの子犬",
+        "ko-KR": "로트와일러 강아지들",
+        "it-IT": "Cuccioli di rottweiler"
+      },
+      "face": {
+        "fur": 1,
+        "mood": "happy"
+      },
+      "license": "CC-BY-4.0",
+      "author": "designerschoice",
+      "source_url": "https://freesound.org/people/designerschoice/sounds/803716/"
+    }
+  ]
+}
